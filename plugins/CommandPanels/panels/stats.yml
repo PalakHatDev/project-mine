@@ -1,0 +1,115 @@
+panels:
+  stats-menu:
+    title: '&8Player Stats'
+    rows: 6
+    perm: default
+    empty: BLACK_STAINED_GLASS_PANE
+    commands:
+      - player-stats
+      - stats-info
+      - stats
+    item:
+      '13':
+        material: cps= self
+        stack: 1
+        name: '&#00cc66⭐ Player Level'
+        lore:
+          - '&8Progression Overview'
+          - ''
+          - '&#00cc66Stat Info'
+          - '&fLevel: &#00cc66%bw1058_player_level%'
+          - '&fRaw: &#00cc66%bw1058_player_level_raw%'
+          - '&fProgress: &#00cc66%bw1058_player_progress%'
+          - ''
+          - ' &#00cc66➤ Track your growth'
+
+      '19':
+        material: EMERALD
+        name: '&#55ff55💠 Experience'
+        lore:
+          - '&8XP Tracking'
+          - ''
+          - '&#55ff55Stat Info'
+          - '&fXP: &#55ff55%bw1058_player_xp_formatted%'
+          - '&fRaw XP: &#55ff55%bw1058_player_xp%'
+          - '&fNext Rank: &#55ff55%bw1058_player_rerq_xp_formatted%'
+          - '&fRaw Needed: &#55ff55%bw1058_player_rerq_xp%'
+          - ''
+          - ' &#55ff55➤ Monitor your XP'
+
+      '21':
+        material: CLOCK
+        name: '&#00ccff⏳ Play History'
+        lore:
+          - '&8Timeline'
+          - ''
+          - '&#00ccffStat Info'
+          - '&fFirst Play: &#00ccff%bw1058_stats_firstplay%'
+          - '&fLast Play: &#00ccff%bw1058_stats_lastplay%'
+          - ''
+          - ' &#00ccff➤ View your history'
+
+      '23':
+        material: IRON_SWORD
+        name: '&#ff3333⚔ Kills & Deaths'
+        lore:
+          - '&8Combat Records'
+          - ''
+          - '&#ff3333Stat Info'
+          - '&fKills: &#ff3333%bw1058_stats_kills%'
+          - '&fTotal Kills: &#ff3333%bw1058_stats_total_kills%'
+          - '&fDeaths: &#ff3333%bw1058_stats_deaths%'
+          - '&fFinal Deaths: &#ff3333%bw1058_stats_finaldeaths%'
+          - ''
+          - ' &#ff3333➤ Combat performance'
+
+      '25':
+        material: SHIELD
+        name: '&#ffaa00🏆 Wins & Losses'
+        lore:
+          - '&8Game Results'
+          - ''
+          - '&#ffaa00Stat Info'
+          - '&fWins: &#ffaa00%bw1058_stats_wins%'
+          - '&fLosses: &#ffaa00%bw1058_stats_losses%'
+          - '&fFinal Kills: &#ffaa00%bw1058_stats_finalkills%'
+          - ''
+          - ' &#ffaa00➤ Victory records'
+
+      '29':
+        material: RED_BED
+        name: '&#b266ff🛏 Objectives'
+        lore:
+          - '&8Game Goals'
+          - ''
+          - '&#b266ffStat Info'
+          - '&fBeds Broken: &#b266ff%bw1058_stats_bedsdestroyed%'
+          - '&fGames Played: &#b266ff%bw1058_stats_gamesplayed%'
+          - ''
+          - ' &#b266ff➤ Objective progress'
+
+      '33':
+        material: COMPASS
+        name: '&#00e6e6🌍 Server Stats'
+        lore:
+          - '&8Global Info'
+          - ''
+          - '&#00e6e6Stat Info'
+          - '&fActive Players: &#00e6e6%bw1058_current_playing%'
+          - '&fArenas: &#00e6e6%bw1058_current_arenas%'
+          - ''
+          - ' &#00e6e6➤ Server overview'
+
+      '40':
+        material: BARRIER
+        name: '&#ff3333❌ Close'
+        lore:
+          - '&8Exit Menu'
+          - ''
+          - '&#ff3333Action Info'
+          - '&fUse this to &#ff3333exit&f the menu.'
+          - '&fCloses the menu &#ff3333instantly&f.'
+          - ''
+          - ' &#ff3333➤ Click to close menu'
+        commands:
+          - cpc

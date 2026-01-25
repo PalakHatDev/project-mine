@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 185.38.176.229
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1666375744759
+  login: 1666374400998
+money: '225.0'
+last-account-name: Wayturns
+lastlocation:
+  world: 79b4ae4d-dbc4-4ba4-9779-4416fe3d7ca5
+  world-name: bwlobby
+  x: -16.019875791223424
+  y: 16.5
+  z: 15.023784834461692
+  yaw: -143.786376953125
+  pitch: 55.20206832885742
+logoutlocation:
+  world: 79b4ae4d-dbc4-4ba4-9779-4416fe3d7ca5
+  world-name: bwlobby
+  x: 8.76254517032872
+  y: 7.0
+  z: 23.35790125296288
+  yaw: 69.412353515625
+  pitch: 2.708388566970825

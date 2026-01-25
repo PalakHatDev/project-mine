@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 156.204.7.49
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1679322496378
+  login: 1679321418808
+money: '25.0'
+last-account-name: Itz_JackSlayer
+logoutlocation:
+  world: 79b4ae4d-dbc4-4ba4-9779-4416fe3d7ca5
+  world-name: bwlobby
+  x: -5.0811924696819535
+  y: 7.0
+  z: 1.3330065473532695
+  yaw: 145.54556274414062
+  pitch: 9.961645126342773

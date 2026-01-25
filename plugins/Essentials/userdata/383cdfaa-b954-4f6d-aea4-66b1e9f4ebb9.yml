@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1769275737586
+  login: 1769275679666
+money: '0'
+last-account-name: Nubbelium
+logoutlocation:
+  world: 79b4ae4d-dbc4-4ba4-9779-4416fe3d7ca5
+  world-name: bwlobby
+  x: 519.4430690729132
+  y: 55.0
+  z: 520.9495121208495
+  yaw: -66.05701446533203
+  pitch: 1.7775509357452393

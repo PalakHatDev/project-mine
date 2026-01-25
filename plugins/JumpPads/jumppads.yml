@@ -1,0 +1,61 @@
+JumpPads:
+  bwlobby, 0, 11, 55:
+    owners:
+    - bda819af-dfac-435f-b0e5-f7bc99542271
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 20.0
+    angle: 30.0
+  bwlobby, -1, 11, 55:
+    owners:
+    - bda819af-dfac-435f-b0e5-f7bc99542271
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 20.0
+    angle: 30.0
+  bwlobby, 1, 11, 55:
+    owners:
+    - bda819af-dfac-435f-b0e5-f7bc99542271
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 20.0
+    angle: 30.0
+  bwlobby, 0, 7, 39:
+    owners:
+    - bda819af-dfac-435f-b0e5-f7bc99542271
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 15.0
+    angle: 30.0
+  bwlobby, 1, 7, 39:
+    owners:
+    - bda819af-dfac-435f-b0e5-f7bc99542271
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 15.0
+    angle: 30.0
+  bwlobby, -1, 7, 39:
+    owners:
+    - bda819af-dfac-435f-b0e5-f7bc99542271
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 15.0
+    angle: 30.0
+  bwlobby, 499, 60, 508:
+    owners:
+    - bda819af-dfac-435f-b0e5-f7bc99542271
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 12.0
+    angle: 25.0
+  bwlobby, 500, 60, 508:
+    owners:
+    - bda819af-dfac-435f-b0e5-f7bc99542271
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 12.0
+    angle: 25.0
+  bwlobby, 501, 60, 508:
+    owners:
+    - bda819af-dfac-435f-b0e5-f7bc99542271
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 12.0
+    angle: 25.0
+  bwlobby, 498, 60, 508:
+    owners:
+    - bda819af-dfac-435f-b0e5-f7bc99542271
+    plate: LIGHT_WEIGHTED_PRESSURE_PLATE
+    power: 12.0
+    angle: 25.0

@@ -1,0 +1,619 @@
+rewards:
+  # EARLY LEVELS (1-10) - Basic Colors & Glows
+  level-1:
+    commands:
+      - '[console] lp user {player} permission set glows.unlocked'
+      - '[console] lp user {player} permission set chatcolor.unlocked'
+      - '[console] eco give {player} 100'
+    messages:
+      - '[player] [title] &b&lLEVEL UP!<n>&7You are now level &b{level}&7!'
+      - '[player] &b&l❄ &7Congratulations! You unlocked &bcosmetics &7and received &6100 coins&7!'
+      - '[player] &b&l✨ &7Open the &b/cosmetics &7menu to customize!'
+      - '[C] &b{player} &7reached level &b{level}&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '1'
+
+
+  level-2:
+    commands:
+      - '[console] eco give {player} 100'
+    messages:
+      - '[player] [actionbar] &7Level &b{level} &7- &6+100 Coins&7!'
+      - '[player] &b&l❄ &7You earned &6100 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '2'
+
+  level-3:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.color.gray'
+      - '[console] eco give {player} 100'
+    messages:
+      - '[player] [actionbar] &7Level &b{level} &7- &7Gray Chat &7unlocked!'
+      - '[player] &b&l❄ &7You unlocked &7Gray &fchat color and &6100 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '3'
+
+  level-4:
+    commands:
+      - '[console] eco give {player} 150'
+    messages:
+      - '[player] [actionbar] &7Level &b{level} &7- &6+150 Coins&7!'
+      - '[player] &b&l❄ &7You earned &6150 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '4'
+
+  level-5:
+    commands:
+      - '[console] lp user {player} permission set fancyglow.white'
+      - '[console] eco give {player} 500'
+    messages:
+      - '[player] [title] &b&lLEVEL 5!<n>&fWhite Glow &7unlocked!'
+      - '[player] &b&l❄ &7Milestone reached! You unlocked &fWhite Glow &7and &6500 coins&7!'
+      - '[C] &b{player} &7reached level &b5 &7milestone!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.5
+    levels: '5'
+
+  # LEVELS 6-15 - More Colors & Coins
+  level-6:
+    commands:
+      - '[console] eco give {player} 150'
+    messages:
+      - '[player] [actionbar] &7Level &b{level} &7- &6+150 Coins&7!'
+      - '[player] &b&l❄ &7You earned &6150 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '6'
+
+  level-7:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.color.green'
+      - '[console] eco give {player} 200'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &aGreen &7chat color and &6200 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '7'
+
+  level-8:
+    commands:
+      - '[console] lp user {player} permission set fancyglow.gray'
+      - '[console] eco give {player} 200'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &7Gray Glow &7and &6200 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '8'
+
+  level-9:
+    commands:
+      - '[console] eco give {player} 250'
+    messages:
+      - '[player] &b&l❄ &7You earned &6250 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '9'
+
+  level-10:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.color.aqua'
+      - '[console] eco give {player} 750'
+    messages:
+      - '[player] [title] &b&lLEVEL 10!<n>&bAqua Chat &7unlocked!'
+      - '[player] &b&l❄ &7Milestone reached! You unlocked &bAqua &7chat and &6750 coins&7!'
+      - '[C] &b{player} &7reached level &b10 &7milestone!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.5
+    levels: '10'
+
+  # LEVELS 11-20 - Better Glow Colors & More Coins
+  level-11:
+    commands:
+      - '[console] eco give {player} 250'
+    messages:
+      - '[player] &b&l❄ &7You earned &6250 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '11'
+
+  level-12:
+    commands:
+      - '[console] lp user {player} permission set fancyglow.green'
+      - '[console] eco give {player} 300'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &aGreen Glow &7and &6300 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '12'
+
+  level-13:
+    commands:
+      - '[console] eco give {player} 300'
+    messages:
+      - '[player] &b&l❄ &7You earned &6300 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '13'
+
+  level-14:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.color.yellow'
+      - '[console] eco give {player} 350'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &eYellow &7chat color and &6350 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '14'
+
+  level-15:
+    commands:
+      - '[console] eco give {player} 1000'
+    messages:
+      - '[player] [title] &b&lLEVEL 15!<n>&6+1000 Coins!'
+      - '[player] &b&l❄ &7Milestone! You earned &61000 coins&7!'
+      - '[C] &b{player} &7reached level &b15&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.5
+    levels: '15'
+
+  level-16:
+    commands:
+      - '[console] lp user {player} permission set fancyglow.aqua'
+      - '[console] eco give {player} 350'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &bAqua Glow &7and &6350 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '16'
+
+  level-17:
+    commands:
+      - '[console] eco give {player} 400'
+    messages:
+      - '[player] &b&l❄ &7You earned &6400 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '17'
+
+  level-18:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.color.red'
+      - '[console] eco give {player} 400'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &cRed &7chat color and &6400 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '18'
+
+  level-19:
+    commands:
+      - '[console] eco give {player} 450'
+    messages:
+      - '[player] &b&l❄ &7You earned &6450 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '19'
+
+  level-20:
+    commands:
+      - '[console] lp user {player} permission set fancyglow.red'
+      - '[console] eco give {player} 1250'
+    messages:
+      - '[player] [title] &b&lLEVEL 20!<n>&cRed Glow &7unlocked!'
+      - '[player] &b&l❄ &7Major milestone! &cRed Glow &7and &61250 coins &7unlocked!'
+      - '[C] &b{player} &7reached level &b20&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.5
+    levels: '20'
+
+  # LEVELS 21-30 - Premium Colors, Text Styles & More Coins
+  level-21:
+    commands:
+      - '[console] eco give {player} 450'
+    messages:
+      - '[player] &b&l❄ &7You earned &6450 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '21'
+
+  level-22:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.color.gold'
+      - '[console] eco give {player} 500'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &6Gold &7chat color and &6500 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '22'
+
+  level-23:
+    commands:
+      - '[console] eco give {player} 500'
+    messages:
+      - '[player] &b&l❄ &7You earned &6500 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '23'
+
+  level-24:
+    commands:
+      - '[console] lp user {player} permission set fancyglow.gold'
+      - '[console] eco give {player} 550'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &6Gold Glow &7and &6550 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '24'
+
+  level-25:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.modifier.bold'
+      - '[console] eco give {player} 1500'
+    messages:
+      - '[player] [title] &b&lLEVEL 25!<n>&l&6Bold Text &7unlocked!'
+      - '[player] &b&l❄ &7Half-way there! &lBold &7text style and &61500 coins &7unlocked!'
+      - '[C] &6&l{player} &7reached level &625 &7- HALFWAY!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.8
+    levels: '25'
+
+  level-26:
+    commands:
+      - '[console] eco give {player} 550'
+    messages:
+      - '[player] &b&l❄ &7You earned &6550 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '26'
+
+  level-27:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.color.light.purple'
+      - '[console] eco give {player} 600'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &dLight Purple &7chat color and &6600 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '27'
+
+  level-28:
+    commands:
+      - '[console] eco give {player} 600'
+    messages:
+      - '[player] &b&l❄ &7You earned &6600 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '28'
+
+  level-29:
+    commands:
+      - '[console] lp user {player} permission set fancyglow.light_purple'
+      - '[console] eco give {player} 650'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &dPink Glow &7and &6650 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '29'
+
+  level-30:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.modifier.italic'
+      - '[console] eco give {player} 1750'
+    messages:
+      - '[player] [title] &b&lLEVEL 30!<n>&o&dItalic Text &7unlocked!'
+      - '[player] &b&l❄ &7Great progress! &oItalic &7text style and &61750 coins &7unlocked!'
+      - '[C] &d{player} &7reached level &d30&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.5
+    levels: '30'
+
+  # LEVELS 31-40 - Gradients & Big Coin Rewards
+  level-31:
+    commands:
+      - '[console] eco give {player} 650'
+    messages:
+      - '[player] &b&l❄ &7You earned &6650 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '31'
+
+  level-32:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.custom.ice'
+      - '[console] eco give {player} 700'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &bIce Gradient &7chat color and &6700 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '32'
+
+  level-33:
+    commands:
+      - '[console] eco give {player} 700'
+    messages:
+      - '[player] &b&l❄ &7You earned &6700 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '33'
+
+  level-34:
+    commands:
+      - '[console] lp user {player} permission set fancyglow.dark_red'
+      - '[console] eco give {player} 750'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &4Dark Red Glow &7and &6750 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '34'
+
+  level-35:
+    commands:
+      - '[console] eco give {player} 2000'
+    messages:
+      - '[player] [title] &b&lLEVEL 35!<n>&6+2000 Coins!'
+      - '[player] &b&l❄ &7Epic milestone! You earned &62000 coins&7!'
+      - '[C] &c{player} &7reached level &c35&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.5
+    levels: '35'
+
+  level-36:
+    commands:
+      - '[console] eco give {player} 750'
+    messages:
+      - '[player] &b&l❄ &7You earned &6750 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '36'
+
+  level-37:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.custom.sunset'
+      - '[console] eco give {player} 800'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &6Sunset Gradient &7chat color and &6800 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '37'
+
+  level-38:
+    commands:
+      - '[console] lp user {player} permission set fancyglow.dark_purple'
+      - '[console] eco give {player} 800'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &5Purple Glow &7and &6800 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '38'
+
+  level-39:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.modifier.underlined'
+      - '[console] eco give {player} 850'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &nUnderlined &7text style and &6850 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '39'
+
+  level-40:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.custom.magic'
+      - '[console] eco give {player} 1500'
+    messages:
+      - '[player] [title] &b&lLEVEL 40!<n>&5Magic Unlocked!'
+      - '[player] &b&l❄ &7Legendary! &5Magic Gradient &7and &61500 coins &7unlocked!'
+      - '[C] &5&l{player} &7reached level &540&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.8
+    levels: '40'
+
+  # LEVELS 41-50 - Ultimate Rewards
+  level-41:
+    commands:
+      - '[console] eco give {player} 850'
+    messages:
+      - '[player] &b&l❄ &7You earned &6850 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '41'
+
+  level-42:
+    commands:
+      - '[console] lp user {player} permission set fancyglow.rainbow'
+      - '[console] eco give {player} 900'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &cR&6a&ei&an&bb&do&5w Glow &7and &6900 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '42'
+
+  level-43:
+    commands:
+      - '[console] eco give {player} 900'
+    messages:
+      - '[player] &b&l❄ &7You earned &6900 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '43'
+
+  level-44:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.special'
+      - '[console] eco give {player} 950'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &5Special Color Codes &7and &6950 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '44'
+
+  level-45:
+    commands:
+      - '[console] eco give {player} 1750'
+    messages:
+      - '[player] [title] &b&lLEVEL 45!<n>&6+1750 Coins!'
+      - '[player] &b&l❄ &7Almost there! You earned &61750 coins&7!'
+      - '[C] &c&l{player} &7reached level &c45&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 2.0
+    levels: '45'
+
+  level-46:
+    commands:
+      - '[console] lp user {player} permission set fancyglow.flashing'
+      - '[console] eco give {player} 950'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &bFlashing Glow &7and &6950 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '46'
+
+  level-47:
+    commands:
+      - '[console] eco give {player} 1000'
+    messages:
+      - '[player] &b&l❄ &7You earned &61000 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '47'
+
+  level-48:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.modifier.obfuscated'
+      - '[console] eco give {player} 1000'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &kMagic &7Text and &61000 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '48'
+
+  level-49:
+    commands:
+      - '[console] lp user {player} permission set chatcolor.custom.vibrant-rainbow-gradient'
+      - '[console] eco give {player} 1000'
+    messages:
+      - '[player] &b&l❄ &7You unlocked &cR&6a&ei&an&bb&do&5w &7Gradient and &61000 coins&7!'
+    sound:
+      sound-effect: 'ENTITY_PLAYER_LEVELUP'
+      volume: 1.0
+      pitch: 1.2
+    levels: '49'
+
+  level-50:
+    commands:
+      - '[console] eco give {player} 2000'
+      - '[console] broadcast &6&l⚡ &e{player} &6has reached &c&lMAX LEVEL 50&6! ⚡'
+    messages:
+      - '[player] [title] &6&l✨ MAX LEVEL ✨<n>&7You are a &dLEGEND&7!'
+      - '[player] &6&l✨ &7LEGENDARY STATUS! All ultimate cosmetics unlocked!'
+      - '[player] &7• &bFlashing Glow &7- Show off your achievement!'
+      - '[player] &7• &kMagic&r &7Text - Mystery modifier unlocked!'
+      - '[player] &7• &cR&6a&ei&an&bb&do&5w &7Gradient - Ultimate chat style!'
+      - '[player] &7• &62000 Coins &7- Maximum reward!'
+      - '[player] &7• &7Maximum dedication to Bedwars!'
+      - '[C] &6&l⚡ &e&l{player} &6&lREACHED MAX LEVEL! ⚡'
+    sound:
+      sound-effect: 'UI_TOAST_CHALLENGE_COMPLETE'
+      volume: 1.0
+      pitch: 1.0
+    levels: '50'

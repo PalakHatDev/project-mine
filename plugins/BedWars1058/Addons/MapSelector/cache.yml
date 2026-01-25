@@ -1,0 +1,32 @@
+# BedWars1058-MapSelector v1.5.0 made by [itz_leoo].
+# Dependencies: [].
+# SoftDependencies: [BedWarsProxy, BedWars1058, PlaceholderAPI].
+# Join my discord for support: https://pixelstudios.dev/discord
+
+bda819af-dfac-435f-b0e5-f7bc99542271:
+  favorite-maps:
+    lemurs: false
+    knaul: false
+    fishnchips: false
+    thecave2: false
+    knaul2: true
+    lemurs2: true
+  per-map-times-joined:
+    thecave: 1
+    clozey: 3
+    newwheat: 1
+    brickhome: 1
+    hillground: 1
+    lemurs2: 1
+    techno2: 1
+    thecave2: 1
+    brickhome2: 1
+    grassy4v4: 2
+    castlesiege4v4: 2
+    space4v4: 1
+    mushroom4v4: 1
+    newwheat2: 1
+383cdfaa-b954-4f6d-aea4-66b1e9f4ebb9:
+  favorite-maps: []
+  per-map-times-joined:
+    thecave: 1

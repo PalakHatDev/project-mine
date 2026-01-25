@@ -1,0 +1,15 @@
+# This is the config.yml file for EZChatReplacer plugin
+
+# List of messages to replace instances of "ez" with
+replaceable_messages:
+  - "That was fun!"
+  - "This game is soo amazing!"
+  - "You are soo good at this game!"
+  - "I love this server man!"
+  - "I enjoyed that."
+  - "Lets do it again!"
+  - "Close fight, good luck next time!"
+
+# Works only on restarts
+debug_mode: false
+

@@ -1,0 +1,355 @@
+version: 2 # DO NOT CHANGE
+holograms:
+  solo:
+    type: TEXT
+    location:
+      world: bwlobby
+      x: 510.5
+      y: 58.119998931884766
+      z: 531.5
+      yaw: 178.84828
+      pitch: 5.14791
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: vertical
+    text:
+    - '&#FFD700&l⏵ RIGHT CLICK TO JOIN ⏴'
+    - '&#00cc66Solo Bedwars'
+    - '&#00ccff&l%bw1058_group_count_Solo% &fPlayers'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 20
+    linkedNpc: Solo
+    background: transparent
+  doubles:
+    type: TEXT
+    location:
+      world: bwlobby
+      x: 505.5
+      y: 58.119998931884766
+      z: 532.5
+      yaw: -178.88734
+      pitch: 0.8352808
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: vertical
+    text:
+    - '&#FFD700&l⏵ RIGHT CLICK TO JOIN ⏴'
+    - '&#00ccffDoubles Bedwars'
+    - '&#ff9900&l%bw1058_group_count_Doubles% &fPlayers'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 20
+    linkedNpc: Doubles
+    background: transparent
+  trios:
+    type: TEXT
+    location:
+      world: bwlobby
+      x: 500.5
+      y: 58.119998931884766
+      z: 533.5
+      yaw: -178.02473
+      pitch: 3.5306735
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: vertical
+    text:
+    - '&#FFD700&l⏵ RIGHT CLICK TO JOIN ⏴'
+    - '&#ff9900Trios Bedwars'
+    - '&#00ccff&l%bw1058_group_count_3v3v3v3% &fPlayers'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 20
+    linkedNpc: Triples
+    background: transparent
+  stats:
+    type: TEXT
+    location:
+      world: bwlobby
+      x: 519.5
+      y: 58.119998931884766
+      z: 533.5
+      yaw: 142.62189
+      pitch: 0.9430428
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: vertical
+    text:
+    - '&#FFD700&l⏵ Stats of &#00ccff%player_name% ⏴'
+    - ''
+    - '&#FF5555⚔ &fLevel: &#55FF55%bw1058_player_level%'
+    - '&#FF5555🏆 &fWins: &#55FF55%bw1058_stats_wins%'
+    - '&#FF5555⚡ &fKills: &#55FF55%bw1058_stats_total_kills%'
+    - '&#FF5555🎮 &fPlayed: &#55FF55%bw1058_stats_gamesplayed%'
+    - '&#FF5555🔥 &fWin Streak: &#55FF55%winstreak_streak%'
+    - ''
+    - '&7⏵ Right-Click for &fMore &7⏴'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 20
+    linkedNpc: Stats
+    background: transparent
+  Squads:
+    type: TEXT
+    location:
+      world: bwlobby
+      x: 495.5
+      y: 58.119998931884766
+      z: 532.5
+      yaw: -178.67159
+      pitch: 2.1290748
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: vertical
+    text:
+    - '&#FFD700&l⏵ RIGHT CLICK TO JOIN ⏴'
+    - '&#b266ffSquads Bedwars'
+    - '&#f1c40f&l%bw1058_group_count_4v4v4v4% &fPlayers'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 20
+    linkedNpc: Squads
+    background: transparent
+  4v4:
+    type: TEXT
+    location:
+      world: bwlobby
+      x: 490.5
+      y: 58.119998931884766
+      z: 530.5
+      yaw: 178.84691
+      pitch: 1.5899298
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    linkedNpc: 4v4
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: vertical
+    text:
+    - '&#FFD700&l⏵ RIGHT CLICK TO JOIN ⏴'
+    - '&e4v4 Bedwars'
+    - '&#00cc66&l%bw1058_group_count_4v4% &fPlayers'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 20
+    background: transparent
+  Cosmetics:
+    type: TEXT
+    location:
+      world: bwlobby
+      x: 481.5
+      y: 58.119998931884766
+      z: 533.5
+      yaw: -155.71309
+      pitch: 3.6384976
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    linkedNpc: Cosmetics
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#FFD700&l⏵ RIGHT CLICK TO OPEN ⏴'
+    - '&#FF55FFCosmetics Menu'
+    - '&#55FFFF✨ Customize Your Look'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: vertical
+  RanksMenu:
+    type: TEXT
+    location:
+      world: bwlobby
+      x: 481.5
+      y: 58.119998931884766
+      z: 526.5
+      yaw: -90.524765
+      pitch: 0.6483011
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    linkedNpc: Ranks
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#FFD700&l⏵ RIGHT CLICK TO OPEN ⏴'
+    - '&#F1C40F👑 Ranks Menu'
+    - '&#00E6E6Unlock perks & boosts'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: vertical
+  Welcome:
+    type: TEXT
+    location:
+      world: bwlobby
+      x: 500.05841064453125
+      y: 61.0
+      z: 507.4927062988281
+      yaw: 0.0
+      pitch: 0.0
+    visibility_distance: 48
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: vertical
+    text:
+    - '&#FBAF08&l✦ BedWars Server ✦'
+    - ''
+    - '&#9CA3AFHello &#FBAF08%player_name%&#9CA3AF!'
+    - '&#9CA3AFThis is a brand new style of &#FBAF08BedWars&#9CA3AF server'
+    - '&#9CA3AFwith a unique &#F97316PvP&#9CA3AF experience!'
+    - ''
+    - '&#9CA3AFEnjoy &#22C55E1.20.4 &#9CA3AFBedWars with &#F973161.9 PvP&#9CA3AF combat!'
+    - ''
+    - '&#6BABFFwww.minecraftserver.com'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 20
+    background: transparent
+  RewardsNPC:
+    type: TEXT
+    location:
+      world: bwlobby
+      x: 494.5
+      y: 62.119998931884766
+      z: 507.5
+      yaw: -138.24901
+      pitch: 0.005848363
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    linkedNpc: Rewards
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: vertical
+    text:
+    - '&#FFD700&l⏵ RIGHT CLICK TO OPEN ⏴'
+    - '&#FFAA00🎁 Daily Rewards'
+    - '&#4DA6FFClaim your daily bonus'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  ShopNPC:
+    type: TEXT
+    location:
+      world: bwlobby
+      x: 481.5
+      y: 58.119998931884766
+      z: 518.5
+      yaw: -87.90626
+      pitch: 1.8742357
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    linkedNpc: ShopNPC
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: vertical
+    text:
+    - '&#FFD700&l⏵ RIGHT CLICK TO OPEN ⏴'
+    - '&#9C7CFF✨ Cosmetics Shop'
+    - '&#7DB8FFSpend coins on styles'
+    
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent

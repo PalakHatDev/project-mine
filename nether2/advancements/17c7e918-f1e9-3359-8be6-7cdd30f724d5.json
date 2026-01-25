@@ -1,0 +1,19 @@
+{
+  "minecraft:recipes/misc/nether_brick": {
+    "criteria": {
+      "has_netherrack": "2021-01-31 19:24:21 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:forest": "2021-01-31 19:24:11 +0200",
+      "minecraft:jungle": "2021-01-31 19:24:18 +0200",
+      "minecraft:river": "2021-01-31 19:23:15 +0200",
+      "minecraft:wooded_hills": "2021-01-31 19:27:01 +0200",
+      "minecraft:plains": "2021-01-31 19:23:21 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 2584
+}

@@ -1,0 +1,1 @@
+java -Xms128M -Xmx8G --add-modules=jdk.incubator.vector -jar pufferfish-paperclip-1.20.4-R0.1-SNAPSHOT-reobf.jar

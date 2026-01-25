@@ -1,0 +1,970 @@
+panels:
+  # ==================================================
+  # HEX COLORS SHOP
+  # ==================================================
+  shop_chatcolors_hex:
+    perm: default
+    rows: 5
+    title: '&8Hex Colors'
+    empty: BLACK_STAINED_GLASS_PANE
+    item:
+      # DECORATION - Top Row
+      '0':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '1':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '2':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '3':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '4':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '5':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '6':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '7':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '8':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # DECORATION - Bottom Row
+      '36':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '37':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '38':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '39':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '41':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '42':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '43':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '44':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # BACK BUTTON
+      '40':
+        material: ARROW
+        stack: 1
+        name: '&#4da6ff← Back to Colors'
+        lore:
+          - '&8Return to categories'
+          - ''
+          - '&#4da6ffNavigation'
+          - '&fGo back to &#5eb0ffchat&f &#6fbaffcolors&f category menu.'
+          - '&fBrowse &#5eb0ffother&f &#6fbaffcolor&f categories available.'
+          - ''
+          - '&#4da6ff➥ &#5eb0ffClick &#6fbaffto &#80c4ffgo &#91ceffback'
+        commands:
+          - sound= UI_BUTTON_CLICK 1.0 1.0
+          - cp shop_chatcolors
+
+      # ==================== ROW 2: STANDARD HEX COLORS ====================
+
+      # RED HEX - 2000
+      '10':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Red Hex (#FF0000)'
+        lore:
+          - '&8Rare hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_2000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &62000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &62000 &7coins! You need &6$%math_2000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.ff0000'
+          material: RED_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Red Hex'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this red hex color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '1999'
+          material: RED_DYE
+          stack: 1
+          name: '&#ff0000💬 Red Hex (#FF0000)'
+          lore:
+            - '&8Rare hex color'
+            - ''
+            - '&#ff0000Color Preview'
+            - '&fPure vivid &#ff1919red&f &#ff3333hex&f color code.'
+            - '&fClassic bold &#ff4d4dcrimson&f with &#ff6666precise&f RGB styling.'
+            - ''
+            - '&#ffd700💰 Price: &62000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ff0000➥ &#ff1919Click &#ff3333to &#ff4d4dpurchase &#ff6666color'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 2000
+            - console= lp user %cp-player-name% permission set chatcolor.color.ff0000
+            - msg= &a&l[Shop] &7Purchased Red Hex Color! -2000 coins
+            - cpc
+
+      # ORANGE HEX - 2000
+      '11':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Orange Hex (#FFA500)'
+        lore:
+          - '&8Rare hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_2000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &62000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &62000 &7coins! You need &6$%math_2000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.ffa500'
+          material: ORANGE_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Orange Hex'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this orange hex color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '1999'
+          material: ORANGE_DYE
+          stack: 1
+          name: '&#ffa500💬 Orange Hex (#FFA500)'
+          lore:
+            - '&8Rare hex color'
+            - ''
+            - '&#ffa500Color Preview'
+            - '&fBright vibrant &#ffae19orange&f &#ffb733hex&f color code.'
+            - '&fWarm energetic &#ffc04damber&f with &#ffc966sunset&f toned styling.'
+            - ''
+            - '&#ffd700💰 Price: &62000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ffa500➥ &#ffae19Click &#ffb733to &#ffc04dpurchase &#ffc966color'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 2000
+            - console= lp user %cp-player-name% permission set chatcolor.color.ffa500
+            - msg= &a&l[Shop] &7Purchased Orange Hex Color! -2000 coins
+            - cpc
+
+      # YELLOW HEX - 2000
+      '12':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Yellow Hex (#FFFF00)'
+        lore:
+          - '&8Rare hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_2000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &62000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &62000 &7coins! You need &6$%math_2000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.ffff00'
+          material: YELLOW_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Yellow Hex'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this yellow hex color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '1999'
+          material: YELLOW_DYE
+          stack: 1
+          name: '&#ffff00💬 Yellow Hex (#FFFF00)'
+          lore:
+            - '&8Rare hex color'
+            - ''
+            - '&#ffff00Color Preview'
+            - '&fPure bright &#ffff19yellow&f &#ffff33hex&f color code.'
+            - '&fSunshine radiant &#ffff4dgold&f with &#ffff66brilliant&f luminous styling.'
+            - ''
+            - '&#ffd700💰 Price: &62000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ffff00➥ &#ffff19Click &#ffff33to &#ffff4dpurchase &#ffff66color'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 2000
+            - console= lp user %cp-player-name% permission set chatcolor.color.ffff00
+            - msg= &a&l[Shop] &7Purchased Yellow Hex Color! -2000 coins
+            - cpc
+
+      # GREEN HEX - 2000
+      '13':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Green Hex (#008000)'
+        lore:
+          - '&8Rare hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_2000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &62000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &62000 &7coins! You need &6$%math_2000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.008000'
+          material: GREEN_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Green Hex'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this green hex color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '1999'
+          material: GREEN_DYE
+          stack: 1
+          name: '&#008000💬 Green Hex (#008000)'
+          lore:
+            - '&8Rare hex color'
+            - ''
+            - '&#008000Color Preview'
+            - '&fRich deep &#198619green&f &#338c33hex&f color code.'
+            - '&fNatural forest &#4d994demerald&f with &#66a666earthy&f styling.'
+            - ''
+            - '&#ffd700💰 Price: &62000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#008000➥ &#198619Click &#338c33to &#4d994dpurchase &#66a666color'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 2000
+            - console= lp user %cp-player-name% permission set chatcolor.color.008000
+            - msg= &a&l[Shop] &7Purchased Green Hex Color! -2000 coins
+            - cpc
+
+      # BLUE HEX - 2000
+      '14':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Blue Hex (#0000FF)'
+        lore:
+          - '&8Rare hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_2000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &62000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &62000 &7coins! You need &6$%math_2000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.0000ff'
+          material: BLUE_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Blue Hex'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this blue hex color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '1999'
+          material: BLUE_DYE
+          stack: 1
+          name: '&#0000ff💬 Blue Hex (#0000FF)'
+          lore:
+            - '&8Rare hex color'
+            - ''
+            - '&#0000ffColor Preview'
+            - '&fPure electric &#1919ffblue&f &#3333ffhex&f color code.'
+            - '&fVibrant royal &#4d4dffsapphire&f with &#6666ffbold&f azure styling.'
+            - ''
+            - '&#ffd700💰 Price: &62000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#0000ff➥ &#1919ffClick &#3333ffto &#4d4dffpurchase &#6666ffcolor'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 2000
+            - console= lp user %cp-player-name% permission set chatcolor.color.0000ff
+            - msg= &a&l[Shop] &7Purchased Blue Hex Color! -2000 coins
+            - cpc
+
+      # PURPLE HEX - 2500
+      '15':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Purple Hex (#4B0082)'
+        lore:
+          - '&8Epic hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_2500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &62500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &62500 &7coins! You need &6$%math_2500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.4b0082'
+          material: PURPLE_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Purple Hex'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this purple hex color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2499'
+          material: PURPLE_DYE
+          stack: 1
+          name: '&#4b0082💬 Purple Hex (#4B0082)'
+          lore:
+            - '&8Epic hex color'
+            - ''
+            - '&#4b0082Color Preview'
+            - '&fDeep rich &#551991indigo&f &#5f33a0purple&f hex code.'
+            - '&fRoyal mysterious &#694dafviolet&f with &#7366beimperial&f styling.'
+            - ''
+            - '&#ffd700💰 Price: &62500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#4b0082➥ &#551991Click &#5f33a0to &#694dafpurchase &#7366becolor'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 2500
+            - console= lp user %cp-player-name% permission set chatcolor.color.4b0082
+            - msg= &a&l[Shop] &7Purchased Purple Hex Color! -2500 coins
+            - cpc
+
+      # VIOLET HEX - 2500
+      '16':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Violet Hex (#EE82EE)'
+        lore:
+          - '&8Epic hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_2500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &62500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &62500 &7coins! You need &6$%math_2500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.ee82ee'
+          material: MAGENTA_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Violet Hex'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this violet hex color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2499'
+          material: MAGENTA_DYE
+          stack: 1
+          name: '&#ee82ee💬 Violet Hex (#EE82EE)'
+          lore:
+            - '&8Epic hex color'
+            - ''
+            - '&#ee82eeColor Preview'
+            - '&fBright elegant &#ee8feeviolet&f &#ee9ceehex&f color code.'
+            - '&fStylish floral &#eea9eemagenta&f with &#eeb6eevibrant&f lavender styling.'
+            - ''
+            - '&#ffd700💰 Price: &62500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ee82ee➥ &#ee8feeClick &#ee9ceeto &#eea9eepurchase &#eeb6eecolor'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 2500
+            - console= lp user %cp-player-name% permission set chatcolor.color.ee82ee
+            - msg= &a&l[Shop] &7Purchased Violet Hex Color! -2500 coins
+            - cpc
+
+      # ==================== ROW 3: PASTEL HEX COLORS ====================
+
+      # PASTEL RED - 3000
+      '19':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Pastel Red (#FFADAD)'
+        lore:
+          - '&8Epic hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_3000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &63000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &63000 &7coins! You need &6$%math_3000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.ffadad'
+          material: PINK_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Pastel Red'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this pastel red color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2999'
+          material: PINK_DYE
+          stack: 1
+          name: '&#ffadad💬 Pastel Red (#FFADAD)'
+          lore:
+            - '&8Epic hex color'
+            - ''
+            - '&#ffadadColor Preview'
+            - '&fSoft gentle &#ffb5b5pastel&f &#ffbdbdred&f hex code.'
+            - '&fDelicate sweet &#ffc5c5coral&f with &#ffcdcdblush&f pink styling.'
+            - ''
+            - '&#ffd700💰 Price: &63000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ffadad➥ &#ffb5b5Click &#ffbdbdto &#ffc5c5purchase &#ffcdcdcolor'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 3000
+            - console= lp user %cp-player-name% permission set chatcolor.color.ffadad
+            - msg= &a&l[Shop] &7Purchased Pastel Red Hex! -3000 coins
+            - cpc
+
+      # PASTEL ORANGE - 3000
+      '20':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Pastel Orange (#FFD6A5)'
+        lore:
+          - '&8Epic hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_3000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &63000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &63000 &7coins! You need &6$%math_3000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.ffd6a5'
+          material: ORANGE_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Pastel Orange'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this pastel orange color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2999'
+          material: ORANGE_DYE
+          stack: 1
+          name: '&#ffd6a5💬 Pastel Orange (#FFD6A5)'
+          lore:
+            - '&8Epic hex color'
+            - ''
+            - '&#ffd6a5Color Preview'
+            - '&fWarm gentle &#ffdab0pastel&f &#ffdebborange&f hex code.'
+            - '&fCozy sweet &#ffe2c6peach&f with &#ffe6d1apricot&f creamy styling.'
+            - ''
+            - '&#ffd700💰 Price: &63000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ffd6a5➥ &#ffdab0Click &#ffdebbto &#ffe2c6purchase &#ffe6d1color'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 3000
+            - console= lp user %cp-player-name% permission set chatcolor.color.ffd6a5
+            - msg= &a&l[Shop] &7Purchased Pastel Orange Hex! -3000 coins
+            - cpc
+
+      # PASTEL YELLOW - 3000
+      '21':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Pastel Yellow (#FDFFB6)'
+        lore:
+          - '&8Epic hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_3000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &63000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &63000 &7coins! You need &6$%math_3000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.fdffb6'
+          material: YELLOW_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Pastel Yellow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this pastel yellow color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2999'
+          material: YELLOW_DYE
+          stack: 1
+          name: '&#fdffb6💬 Pastel Yellow (#FDFFB6)'
+          lore:
+            - '&8Epic hex color'
+            - ''
+            - '&#fdffb6Color Preview'
+            - '&fBright gentle &#fdffbepastel&f &#fdffc6yellow&f hex code.'
+            - '&fSunny cheerful &#fdffcelemon&f with &#fdffd6butter&f soft styling.'
+            - ''
+            - '&#ffd700💰 Price: &63000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#fdffb6➥ &#fdffbeClick &#fdffc6to &#fdffcepurchase &#fdffd6color'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 3000
+            - console= lp user %cp-player-name% permission set chatcolor.color.fdffb6
+            - msg= &a&l[Shop] &7Purchased Pastel Yellow Hex! -3000 coins
+            - cpc
+
+      # PASTEL GREEN - 3000
+      '22':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Pastel Green (#CAFFBF)'
+        lore:
+          - '&8Epic hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_3000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &63000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &63000 &7coins! You need &6$%math_3000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.caffbf'
+          material: LIME_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Pastel Green'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this pastel green color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2999'
+          material: LIME_DYE
+          stack: 1
+          name: '&#caffbf💬 Pastel Green (#CAFFBF)'
+          lore:
+            - '&8Epic hex color'
+            - ''
+            - '&#caffbfColor Preview'
+            - '&fFresh gentle &#ceffc5pastel&f &#d2ffcbgreen&f hex code.'
+            - '&fNatural spring &#d6ffd1mint&f with &#daffd7meadow&f soft styling.'
+            - ''
+            - '&#ffd700💰 Price: &63000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#caffbf➥ &#ceffc5Click &#d2ffcbto &#d6ffd1purchase &#daffd7color'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 3000
+            - console= lp user %cp-player-name% permission set chatcolor.color.caffbf
+            - msg= &a&l[Shop] &7Purchased Pastel Green Hex! -3000 coins
+            - cpc
+
+      # PASTEL BLUE - 3000
+      '23':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Pastel Blue (#9BD6FF)'
+        lore:
+          - '&8Epic hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_3000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &63000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &63000 &7coins! You need &6$%math_3000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.9bd6ff'
+          material: LIGHT_BLUE_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Pastel Blue'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this pastel blue color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2999'
+          material: LIGHT_BLUE_DYE
+          stack: 1
+          name: '&#9bd6ff💬 Pastel Blue (#9BD6FF)'
+          lore:
+            - '&8Epic hex color'
+            - ''
+            - '&#9bd6ffColor Preview'
+            - '&fCalming gentle &#a8dcffpastel&f &#b5e1ffblue&f hex code.'
+            - '&fSky soft &#c2e7ffcyan&f with &#cfecffheaven&f dreamy styling.'
+            - ''
+            - '&#ffd700💰 Price: &63000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#9bd6ff➥ &#a8dcffClick &#b5e1ffto &#c2e7ffpurchase &#cfecffcolor'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 3000
+            - console= lp user %cp-player-name% permission set chatcolor.color.9bd6ff
+            - msg= &a&l[Shop] &7Purchased Pastel Blue Hex! -3000 coins
+            - cpc
+
+      # PASTEL PURPLE - 3000
+      '24':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Pastel Purple (#BDB2FF)'
+        lore:
+          - '&8Epic hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_3000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &63000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &63000 &7coins! You need &6$%math_3000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.bdb2ff'
+          material: PURPLE_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Pastel Purple'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this pastel purple color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2999'
+          material: PURPLE_DYE
+          stack: 1
+          name: '&#bdb2ff💬 Pastel Purple (#BDB2FF)'
+          lore:
+            - '&8Epic hex color'
+            - ''
+            - '&#bdb2ffColor Preview'
+            - '&fGentle mystical &#c5bcffpastel&f &#cdc6ffpurple&f hex code.'
+            - '&fLavender soft &#d5cfffviolet&f with &#ddd9ffdreamy&f styling.'
+            - ''
+            - '&#ffd700💰 Price: &63000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#bdb2ff➥ &#c5bcffClick &#cdc6ffto &#d5cfffpurchase &#ddd9ffcolor'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 3000
+            - console= lp user %cp-player-name% permission set chatcolor.color.bdb2ff
+            - msg= &a&l[Shop] &7Purchased Pastel Purple Hex! -3000 coins
+            - cpc
+
+      # PASTEL VIOLET - 3000
+      '25':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Pastel Violet (#FFC6FF)'
+        lore:
+          - '&8Epic hex color'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_3000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &63000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &63000 &7coins! You need &6$%math_3000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.color.ffc6ff'
+          material: MAGENTA_CONCRETE
+          stack: 1
+          name: '&#00ff88✓ Pastel Violet'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this pastel violet color.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2999'
+          material: MAGENTA_DYE
+          stack: 1
+          name: '&#ffc6ff💬 Pastel Violet (#FFC6FF)'
+          lore:
+            - '&8Epic hex color'
+            - ''
+            - '&#ffc6ffColor Preview'
+            - '&fSweet gentle &#ffccffpastel&f &#ffd2ffviolet&f hex code.'
+            - '&fFloral soft &#ffd8ffmagenta&f with &#ffdeffcandy&f styling.'
+            - ''
+            - '&#ffd700💰 Price: &63000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ffc6ff➥ &#ffccffClick &#ffd2ffto &#ffd8ffpurchase &#ffdeffcolor'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 3000
+            - console= lp user %cp-player-name% permission set chatcolor.color.ffc6ff
+            - msg= &a&l[Shop] &7Purchased Pastel Violet Hex! -3000 coins
+            - cpc

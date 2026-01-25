@@ -1,0 +1,940 @@
+[11:29:17] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[11:29:19] [ServerMain/INFO]: Loaded 1174 recipes
+[11:29:19] [ServerMain/INFO]: Loaded 1271 advancements
+[11:29:20] [Server thread/INFO]: Starting minecraft server version 1.20.4
+[11:29:20] [Server thread/INFO]: Loading properties
+[11:29:20] [Server thread/INFO]: This server is running Pufferfish version git-Pufferfish-52 (MC: 1.20.4) (Implementing API version 1.20.4-R0.1-SNAPSHOT) (Git: b1ab664 on HEAD)
+[11:29:21] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:29:21] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:29:21] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 4 worker threads, and gen parallelism of 4 threads
+[11:29:21] [Server thread/INFO]: [Pufferfish] Max SIMD vector size on this system is 512 bits (int)
+[11:29:21] [Server thread/INFO]: [Pufferfish] Max SIMD vector size on this system is 512 bits (float)
+[11:29:21] [Server thread/INFO]: [Pufferfish] SIMD operations detected as functional. Will replace some operations with faster versions.
+[11:29:21] [Server thread/INFO]: Default game type: SURVIVAL
+[11:29:21] [Server thread/INFO]: Generating keypair
+[11:29:21] [Server thread/INFO]: Starting Minecraft server on *:25565
+[11:29:21] [Server thread/INFO]: Using default channel type
+[11:29:21] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[11:29:21] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[11:29:21] [Server thread/WARN]: [org.bukkit.craftbukkit.v1_20_R3.legacy.CraftLegacy] Initializing Legacy Material Support. Unless you have legacy plugins and/or data this is a bug!
+[11:29:23] [Server thread/WARN]: Legacy plugin BedWars1058-Cmds v1.4.2 does not specify an api-version.
+[11:29:23] [Server thread/WARN]: Legacy plugin GoldenGG v1.9.18 does not specify an api-version.
+[11:29:23] [Server thread/INFO]: [SpigotLibraryLoader] [CLV] Loading 6 libraries... please wait
+[11:29:23] [Server thread/INFO]: [SpigotLibraryLoader] [CLV] Loaded library E:\Server\Bedwars Setup -  Modern Series v7\SETUP FILES\libraries\ch\obermuhlner\big-math\2.3.2\big-math-2.3.2.jar
+[11:29:23] [Server thread/INFO]: [SpigotLibraryLoader] [CLV] Loaded library E:\Server\Bedwars Setup -  Modern Series v7\SETUP FILES\libraries\com\zaxxer\HikariCP\3.4.5\HikariCP-3.4.5.jar
+[11:29:23] [Server thread/INFO]: [SpigotLibraryLoader] [CLV] Loaded library E:\Server\Bedwars Setup -  Modern Series v7\SETUP FILES\libraries\org\slf4j\slf4j-api\1.7.25\slf4j-api-1.7.25.jar
+[11:29:23] [Server thread/INFO]: [SpigotLibraryLoader] [CLV] Loaded library E:\Server\Bedwars Setup -  Modern Series v7\SETUP FILES\libraries\mysql\mysql-connector-java\8.0.21\mysql-connector-java-8.0.21.jar
+[11:29:23] [Server thread/INFO]: [SpigotLibraryLoader] [CLV] Loaded library E:\Server\Bedwars Setup -  Modern Series v7\SETUP FILES\libraries\com\google\protobuf\protobuf-java\3.11.4\protobuf-java-3.11.4.jar
+[11:29:23] [Server thread/INFO]: [SpigotLibraryLoader] [CLV] Loaded library E:\Server\Bedwars Setup -  Modern Series v7\SETUP FILES\libraries\org\xerial\sqlite-jdbc\3.36.0.3\sqlite-jdbc-3.36.0.3.jar
+[11:29:23] [Server thread/INFO]: [SpigotLibraryLoader] [CLV] Loaded library E:\Server\Bedwars Setup -  Modern Series v7\SETUP FILES\libraries\org\postgresql\postgresql\42.7.7\postgresql-42.7.7.jar
+[11:29:23] [Server thread/INFO]: [SpigotLibraryLoader] [CLV] Loaded library E:\Server\Bedwars Setup -  Modern Series v7\SETUP FILES\libraries\org\checkerframework\checker-qual\3.49.3\checker-qual-3.49.3.jar
+[11:29:23] [Server thread/INFO]: [SpigotLibraryLoader] [CLV] Loaded library E:\Server\Bedwars Setup -  Modern Series v7\SETUP FILES\libraries\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar
+[11:29:23] [Server thread/WARN]: Legacy plugin BedWars1058-RewardSummary v1.0.4 does not specify an api-version.
+[11:29:23] [Server thread/WARN]: Legacy plugin BedWars1058-PopUpTowers v0.7 does not specify an api-version.
+[11:29:23] [Server thread/WARN]: Legacy plugin BedWars1058-MapSelector v1.5.0 does not specify an api-version.
+[11:29:23] [Server thread/WARN]: Legacy plugin BedWars1058-GenSplit v0.3 does not specify an api-version.
+[11:29:23] [Server thread/WARN]: Legacy plugin Bedwars1058-ArenaStartMessage v1.5.2 does not specify an api-version.
+[11:29:23] [Server thread/WARN]: Legacy plugin BedWars1058-AntiDrop v1.2.1 does not specify an api-version.
+[11:29:24] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.5.2-SNAPSHOT
+[11:29:24] [Server thread/INFO]: [ViaVersion] ViaVersion 5.5.2-SNAPSHOT is now loaded. Registering protocol transformers and injecting...
+[11:29:24] [Via-Mappingloader-1/INFO]: [ViaVersion] Loading block connection mappings ...
+[11:29:24] [Via-Mappingloader-1/INFO]: [ViaVersion] Using FastUtil Long2ObjectOpenHashMap for block connections
+[11:29:24] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[11:29:24] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[11:29:25] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.9
+[11:29:25] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[11:29:25] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.3.0
+[11:29:25] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.11.6
+[11:29:25] [Server thread/INFO]: [Vault] Loading server plugin Vault v1.7.3-b131
+[11:29:25] [Server thread/INFO]: [Citizens] Loading server plugin Citizens v2.0.33-SNAPSHOT (build 3382)
+[11:29:25] [Server thread/INFO]: [NBTAPI] Loading server plugin NBTAPI v2.15.3
+[11:29:25] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: v1_20_R3! Trying to find NMS support
+[11:29:25] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC1_20_R3' loaded!
+[11:29:25] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'NBTAPI' to create a bStats instance!
+[11:29:25] [Server thread/INFO]: [BedWars1058] Loading server plugin BedWars1058 v25.2
+[11:29:25] [Server thread/INFO]: [BedWars1058] Loading support for paper/spigot: v1_20_R3
+[11:29:26] [Thread-10/WARN]: [NBTAPI] [NBTAPI] The NBT-API in 'NBTAPI' seems to be outdated!
+[11:29:26] [Thread-10/WARN]: [NBTAPI] [NBTAPI] Current Version: '2.15.3' Newest Version: 2.15.5'
+[11:29:26] [Thread-10/WARN]: [NBTAPI] [NBTAPI] Please update the NBTAPI or the plugin that contains the api(nag the mod author when the newest release has an old version, not the NBTAPI dev)!
+[11:29:26] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.21.2
+[11:29:26] [Server thread/INFO]: [FancyNpcs] Loading server plugin FancyNpcs v2.7.0
+[11:29:26] [Server thread/INFO]: [TAB] Loading server plugin TAB v5.5.0
+[11:29:26] [Server thread/INFO]: [FastAsyncWorldEdit] Loading server plugin FastAsyncWorldEdit v2.13.2-SNAPSHOT-1150;84d143a
+[11:29:27] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@61b865c9]
+[11:29:27] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.5.2-SNAPSHOT
+[11:29:27] [Server thread/INFO]: [UltraStaff] Loading server plugin UltraStaff v1.8-BETA
+[11:29:27] [Server thread/INFO]: [BedWars1058-TeamSelector] Loading server plugin BedWars1058-TeamSelector v0.7
+[11:29:27] [Server thread/INFO]: [BedWars1058-Cmds] Loading server plugin BedWars1058-Cmds v1.4.2
+[11:29:27] [Server thread/INFO]: [RankRewarder] Loading server plugin RankRewarder v1.0.0
+[11:29:27] [Server thread/INFO]: [PlugManX] Loading server plugin PlugManX v2.4.1
+[11:29:27] [Server thread/INFO]: [Multiverse-Core] Loading server plugin Multiverse-Core v4.3.1-b861
+[11:29:27] [Server thread/INFO]: [JumpPads] Loading server plugin JumpPads v1.26.0
+[11:29:27] [Server thread/INFO]: [GoldenGG] Loading server plugin GoldenGG v1.9.18
+[11:29:27] [Server thread/INFO]: [FancyHolograms] Loading server plugin FancyHolograms v2.7.0
+[11:29:27] [Server thread/INFO]: [FancyGlow] Loading server plugin FancyGlow v2.10.3
+[11:29:27] [Server thread/INFO]: [EZChatReplacer] Loading server plugin EZChatReplacer v1.2
+[11:29:27] [Server thread/INFO]: [DecentHolograms] Loading server plugin DecentHolograms v2.9.8
+[11:29:27] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully loaded FancyHolograms version 2.7.0
+[11:29:27] [Server thread/INFO]: [CLV] Loading server plugin CyberLevels v1.0.3
+[11:29:27] [Server thread/INFO]: [ConsoleSpamFixReborn] Loading server plugin ConsoleSpamFixReborn v1.11.6
+[11:29:27] [Server thread/INFO]: [CommandPanels] Loading server plugin CommandPanels v3.23.4
+[11:29:27] [Server thread/INFO]: [CommandDefender] Loading server plugin CommandDefender v2.1.6 b34
+[11:29:27] [Server thread/INFO]: [ChatColor2] Loading server plugin ChatColor2 v1.16.1
+[11:29:27] [Server thread/INFO]: [BedWars1058-WinStreak] Loading server plugin BedWars1058-WinStreak v1.1.0
+[11:29:27] [Server thread/INFO]: [BedWars1058-Sponge] Loading server plugin BedWars1058-Sponge v1.0.2
+[11:29:27] [Server thread/INFO]: [BedWars1058-RewardSummary] Loading server plugin BedWars1058-RewardSummary v1.0.4
+[11:29:27] [Server thread/INFO]: [BedWars1058-PopUpTowers] Loading server plugin BedWars1058-PopUpTowers v0.7
+[11:29:27] [Server thread/INFO]: [BedWars1058-PlayAgain] Loading server plugin BedWars1058-PlayAgain v2.0.1
+[11:29:27] [Server thread/INFO]: [BedWars1058-MapSelector] Loading server plugin BedWars1058-MapSelector v1.5.0
+[11:29:27] [Server thread/INFO]: [Bedwars1058-Leave-Delay] Loading server plugin Bedwars1058-Leave-Delay v1.0.5
+[11:29:27] [Server thread/INFO]: [BedWars1058-HypixelMigrator] Loading server plugin BedWars1058-HypixelMigrator v1.0.0
+[11:29:27] [Server thread/INFO]: [BedWars1058-GenSplit] Loading server plugin BedWars1058-GenSplit v0.3
+[11:29:27] [Server thread/INFO]: [BedWars1058-Compass] Loading server plugin BedWars1058-Compass v1.4.3
+[11:29:27] [Server thread/INFO]: [Bedwars1058-ArenaStartMessage] Loading server plugin Bedwars1058-ArenaStartMessage v1.5.2
+[11:29:27] [Server thread/INFO]: [BedWars1058-AntiDrop] Loading server plugin BedWars1058-AntiDrop v1.2.1
+[11:29:27] [Server thread/INFO]: [BedWars-Cosmetics] Loading server plugin Cosmetics v1.4.9
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Loading server plugin ajLeaderboards v2.10.1
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for gson
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for gson
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for jar-relocator
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for jar-relocator
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for asm
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for asm
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for asm-commons
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for asm-commons
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for gson
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for gson
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for HikariCP
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for HikariCP
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for slf4j-api
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for slf4j-api
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for h2
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for h2
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for okhttp
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for okhttp
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for okio
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for okio
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for okio-jvm
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for okio-jvm
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for kotlin-stdlib-jdk8
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for kotlin-stdlib-jdk8
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for kotlin-stdlib
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for kotlin-stdlib
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for kotlin-stdlib-common
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for kotlin-stdlib-common
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for annotations
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for annotations
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for kotlin-stdlib-jdk7
+[11:29:27] [Server thread/INFO]: [ajLeaderboards] Checksum matched for kotlin-stdlib-jdk7
+[11:29:27] [Server thread/INFO]: [AdvancedBan] Loading server plugin AdvancedBan v2.3.0
+[11:29:27] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:29:27] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.9
+[11:29:27] [Server thread/INFO]:         __    
+[11:29:27] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.9
+[11:29:27] [Server thread/INFO]:   |___ |      Running on Bukkit - Pufferfish
+[11:29:27] [Server thread/INFO]: 
+[11:29:28] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[11:29:28] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[11:29:28] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[11:29:28] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1334ms)
+[11:29:28] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.3.0
+[11:29:28] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[11:29:28] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[11:29:28] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[11:29:28] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[11:29:28] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[11:29:28] [Server thread/INFO]: [FastAsyncWorldEdit] Enabling FastAsyncWorldEdit v2.13.2-SNAPSHOT-1150;84d143a
+[11:29:29] [Server thread/WARN]: [com.fastasyncworldedit.core.Fawe] !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[11:29:29] [Server thread/WARN]: [com.fastasyncworldedit.core.Fawe] !!!                                                                !!!
+[11:29:29] [Server thread/WARN]: [com.fastasyncworldedit.core.Fawe] !!!    Using history database whilst deleting disk history!        !!!
+[11:29:29] [Server thread/WARN]: [com.fastasyncworldedit.core.Fawe] !!!    You will not be able to rollback edits after a user logs    !!!
+[11:29:29] [Server thread/WARN]: [com.fastasyncworldedit.core.Fawe] !!!    out, recommended to disable delete-disk-on-logout if you    !!!
+[11:29:29] [Server thread/WARN]: [com.fastasyncworldedit.core.Fawe] !!!    you want to have full history rollback functionality.       !!!
+[11:29:29] [Server thread/WARN]: [com.fastasyncworldedit.core.Fawe] !!!    Disable use-database if you do not need to have rollback    !!!
+[11:29:29] [Server thread/WARN]: [com.fastasyncworldedit.core.Fawe] !!!    functionality and wish to disable this warning.             !!!
+[11:29:29] [Server thread/WARN]: [com.fastasyncworldedit.core.Fawe] !!!                                                                !!!
+[11:29:29] [Server thread/WARN]: [com.fastasyncworldedit.core.Fawe] !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[11:29:29] [Server thread/INFO]: [com.fastasyncworldedit.core.Fawe] LZ4 Compression Binding loaded successfully
+[11:29:29] [Server thread/INFO]: [com.fastasyncworldedit.core.Fawe] ZSTD Compression Binding loaded successfully
+[11:29:29] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[11:29:29] [Server thread/INFO]: WEPIF: Vault detected! Using Vault for permissions
+[11:29:29] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.fawe.v1_20_R3.PaperweightFaweAdapter as the Bukkit adapter
+[11:29:29] [Server thread/INFO]: [PlugManX] Enabling PlugManX v2.4.1
+[11:29:29] [Server thread/WARN]: [PlugManX] ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[11:29:29] [Server thread/WARN]: [PlugManX] It seems like you're running on paper.
+[11:29:29] [Server thread/WARN]: [PlugManX] PlugManX cannot interact with paper-plugins, yet.
+[11:29:29] [Server thread/WARN]: [PlugManX] Also, if you encounter any issues, please join my discord: https://discord.gg/GxEFhVY6ff
+[11:29:29] [Server thread/WARN]: [PlugManX] Or create an issue on GitHub: https://github.com/TheBlackEntity/PlugMan
+[11:29:29] [Server thread/WARN]: [PlugManX] ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[11:29:30] [Server thread/INFO]: [ConsoleSpamFixReborn] Enabling ConsoleSpamFixReborn v1.11.6
+[11:29:30] [Server thread/INFO]: [ConsoleSpamFixReborn] Initializing ConsoleSpamFixReborn
+[11:29:30] [Server thread/INFO]: [ConsoleSpamFixReborn] Server version detected: 1.20.4
+[11:29:30] [Server thread/INFO]: [ConsoleSpamFixReborn] Loading the config file...
+[11:29:30] [Server thread/INFO]: [ConsoleSpamFixReborn] Config file loaded!
+[11:29:30] [Server thread/INFO]: [ConsoleSpamFixReborn] Attempting to register command executor for 'csf'
+[11:29:30] [Server thread/INFO]: [ConsoleSpamFixReborn] Command 'csf' found. Setting executor...
+[11:29:30] [Server thread/INFO]: [ConsoleSpamFixReborn] Command executor for 'csf' set successfully.
+[11:29:30] [Server thread/INFO]: [ConsoleSpamFixReborn] ConsoleSpamFixReborn loaded successfully!
+[11:29:30] [Server thread/INFO]: Preparing level "bwlobby"
+[11:29:30] [ForkJoinPool.commonPool-worker-1/WARN]: [com.fastasyncworldedit.core.util.UpdateNotification] A new release for FastAsyncWorldEdit is available: 2.15.0. You are currently on 2.13.2.
+Download from https://modrinth.com/plugin/fastasyncworldedit, https://hangar.papermc.io/IntellectualSites/FastAsyncWorldEdit or https://www.spigotmc.org/resources/13932
+[11:29:30] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[11:29:30] [ForkJoinPool.commonPool-worker-1/WARN]: [com.fastasyncworldedit.core.util.UpdateNotification] An update for FastAsyncWorldEdit is available. You are 118 build(s) out of date.
+You are running build 1150, the latest version is build 1268.
+Update at https://ci.athion.net/job/FastAsyncWorldEdit
+[11:29:30] [Server thread/INFO]: Time elapsed: 351 ms
+[11:29:30] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.5.2-SNAPSHOT
+[11:29:30] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.20.3-1.20.4 (765)
+[11:29:30] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.11.6
+[11:29:31] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[11:29:31] [Server thread/INFO]: [Citizens] Enabling Citizens v2.0.33-SNAPSHOT (build 3382)
+[11:29:31] [Server thread/INFO]: [Citizens] Loading external libraries
+[11:29:31] [Server thread/INFO]: [Citizens] Loaded 0 templates.
+[11:29:31] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: citizensplaceholder [1.0.0]
+[11:29:31] [Server thread/INFO]: [Citizens] Loaded economy handling via Vault.
+[11:29:31] [Server thread/INFO]: [NBTAPI] Enabling NBTAPI v2.15.3
+[11:29:31] [Server thread/INFO]: [NBTAPI] Checking bindings...
+[11:29:31] [Server thread/INFO]: [NBTAPI] All Classes were able to link!
+[11:29:31] [Server thread/INFO]: [NBTAPI] All Methods were able to link!
+[11:29:31] [Server thread/INFO]: [NBTAPI] Running NBT reflection test...
+[11:29:31] [Server thread/INFO]: [NBTAPI] Success! This version of NBT-API is compatible with your server.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Enabling BedWars1058 v25.2
+[11:29:31] [Server thread/INFO]: [BedWars1058] Using internal world restore system.
+[11:29:31] [Server thread/INFO]: Registering /party command..
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena ancienttower was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Loading arena: ancienttower
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena ancienttower2 was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena brickhome was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena brickhome2 was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena carlin was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena carlin2 was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena castlesiege4v4 was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena clozey was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena clozey2 was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena fishnchips was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena fishnchips2 was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena grassy4v4 was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena hillground was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena hillground2 was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena knaul was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena knaul2 was added to the enable queue.
+[11:29:31] [Server thread/INFO]: [BedWars1058] Arena lemurs was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena lemurs2 was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena mushroom4v4 was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena nether was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena nether2 was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena newwheat was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena newwheat2 was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena space4v4 was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena techno was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena techno2 was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena thecave was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena thecave2 was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena villas was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Arena villas2 was added to the enable queue.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Hooked into PlaceholderAPI support!
+[11:29:32] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: bw1058 [25.2]
+[11:29:32] [Server thread/INFO]: Scoreboard Tab header-footer refresh is disabled.
+[11:29:32] [Server thread/INFO]: [BedWars1058] Initializing SidebarLib by andrei1058
+[11:29:32] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2
+[11:29:32] [Server thread/ERROR]: [Essentials] You are running an unsupported server version!
+[11:29:32] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[11:29:32] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Paper Biome Key Provider as the provider for BiomeKeyProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Legacy InventoryView Abstract Class ABI Provider as the provider for InventoryViewProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected 1.9-1.20.4 Potion Meta Provider as the provider for PotionMetaProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Reflection Sync Commands Provider as the provider for SyncCommandsProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[11:29:32] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[11:29:33] [Server thread/INFO]: [Essentials] Loaded 43880 items from items.json.
+[11:29:33] [Server thread/INFO]: [Essentials] Using locale en_US
+[11:29:33] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[11:29:33] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[11:29:33] [Server thread/INFO]: [Vault] [Economy] Essentials Economy hooked.
+[11:29:33] [Server thread/INFO]: [Essentials] Using Vault based permissions (LuckPerms)
+[11:29:33] [Server thread/INFO]: [FancyNpcs] Enabling FancyNpcs v2.7.0
+[11:29:33] [Server thread/WARN]: [org.mineskin.MineSkinClient] Creating MineSkinClient without API key
+[11:29:33] [ForkJoinPool.commonPool-worker-1/WARN]: [FancyNpcs] 
+-------------------------------------------------------
+You are not using the latest version of the FancyNpcs plugin.
+Please update to the newest version (2.9.1).
+https://modrinth.com/plugin/FancyNpcs
+-------------------------------------------------------
+
+[11:29:33] [FancyLogger/INFO]: [FancyNpcs] (ForkJoinPool.commonPool-worker-1) WARN: You are not using the latest version of the FancyNpcs plugin.
+[11:29:33] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs (2.7.0) has been enabled.
+[11:29:33] [Server thread/INFO]: [TAB] Enabling TAB v5.5.0
+[11:29:33] [Server thread/INFO]: [TAB] [WARN] [groups.yml] Unknown property "header" defined for group "example_group". Valid properties: [tagprefix, tagsuffix, tabprefix, customtabname, tabsuffix]
+[11:29:33] [Server thread/INFO]: [TAB] [WARN] [groups.yml] Unknown property "footer" defined for group "example_group". Valid properties: [tagprefix, tagsuffix, tabprefix, customtabname, tabsuffix]
+[11:29:33] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[11:29:33] [Server thread/INFO]: [TAB] Enabled in 218ms
+[11:29:33] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.5.2-SNAPSHOT
+[11:29:33] [Server thread/INFO]: [UltraStaff] Enabling UltraStaff v1.8-BETA
+[11:29:33] [Server thread/INFO]: ░██████╗████████╗░█████╗░███████╗███████╗
+[11:29:33] [Server thread/INFO]: ██╔════╝╚══██╔══╝██╔══██╗██╔════╝██╔════╝
+[11:29:33] [Server thread/INFO]: ╚█████╗░░░░██║░░░███████║█████╗░░█████╗░░
+[11:29:33] [Server thread/INFO]: ░╚═══██╗░░░██║░░░██╔══██║██╔══╝░░██╔══╝░░
+[11:29:33] [Server thread/INFO]: ██████╔╝░░░██║░░░██║░░██║██║░░░░░██║░░░░░
+[11:29:33] [Server thread/INFO]: ╚═════╝░░░░╚═╝░░░╚═╝░░╚═╝╚═╝░░░░░╚═╝░░░░░
+[11:29:33] [Server thread/INFO]: Plugin created by: LostString
+[11:29:33] [Server thread/INFO]: -----------------------------------------
+[11:29:33] [Server thread/INFO]: Name: [UltraStaff]
+[11:29:33] [Server thread/INFO]: Version: [1.8-BETA]
+[11:29:33] [Server thread/INFO]: Core: Spigot
+[11:29:33] [Server thread/INFO]: -----------------------------------------
+[11:29:33] [Server thread/INFO]: [UltraStaff] Connected to database
+[11:29:33] [Server thread/INFO]: [UltraStaff] Table created or already exists
+[11:29:33] [Server thread/INFO]: Report System: Enabled
+[11:29:33] [Server thread/INFO]: 0 reports loaded
+[11:29:34] [Server thread/INFO]: [UltraStaff] There is a new version available. (2.3.2)
+[11:29:34] [Server thread/INFO]: You can download it at: https://www.spigotmc.org/resources/108913/
+[11:29:34] [Server thread/INFO]: [BedWars1058-TeamSelector] Enabling BedWars1058-TeamSelector v0.7
+[11:29:34] [Server thread/INFO]: [BedWars1058-TeamSelector] Hook into BedWars1058!
+[11:29:34] [Server thread/INFO]: [BedWars1058-Cmds] Enabling BedWars1058-Cmds v1.4.2*
+[11:29:34] [Server thread/INFO]: [RankRewarder] Enabling RankRewarder v1.0.0
+[11:29:34] [Server thread/INFO]: [RankRewarder] Loaded 3 commands for group: default
+[11:29:34] [Server thread/INFO]: [RankRewarder] Loaded 3 commands for group: vip
+[11:29:34] [Server thread/INFO]: [RankRewarder] Loaded 3 commands for group: mvp
+[11:29:34] [Server thread/INFO]: [RankRewarder] Configuration loaded with 3 groups.
+[11:29:34] [Server thread/INFO]: [RankRewarder] RankRewarder has been enabled successfully!
+[11:29:34] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v4.3.1-b861
+[11:29:34] [Server thread/WARN]: [Multiverse-Core] "Multiverse-Core v4.3.1-b861" has registered a listener for org.bukkit.event.entity.EntityCreatePortalEvent on method "public void com.onarandombox.MultiverseCore.listeners.MVPortalListener.entityPortalCreate(org.bukkit.event.entity.EntityCreatePortalEvent)", but the event is Deprecated. "Server performance will be affected"; please notify the authors [dumptruckman, Rigby, fernferret, lithium3141, main--].
+[11:29:34] [Server thread/INFO]: [Multiverse-Core] §aWe are aware of the warning about the deprecated event. There is no alternative that allows us to do what we need to do and performance impact is negligible. It is safe to ignore.
+[11:29:34] [Server thread/INFO]: Preparing start region for dimension minecraft:villas
+[11:29:34] [Server thread/INFO]: Time elapsed: 161 ms
+[11:29:34] [Server thread/INFO]: [BedWars1058] Loading arena: ancienttower
+[11:29:34] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: villas
+[11:29:34] [Server thread/INFO]: [BedWars1058] Load done: villas
+[11:29:34] [Server thread/INFO]: Preparing start region for dimension minecraft:brickhome
+[11:29:35] [Server thread/INFO]: Time elapsed: 59 ms
+[11:29:35] [Server thread/INFO]: [BedWars1058] Loading arena: ancienttower
+[11:29:35] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: brickhome
+[11:29:35] [Server thread/INFO]: [BedWars1058] Load done: brickhome
+[11:29:35] [Server thread/INFO]: [Multiverse-Core] 3 - World(s) loaded.
+[11:29:35] [Server thread/WARN]: [Multiverse-Core] Buscript failed to load! The script command will be disabled! If you would like not to see this message, use `/mv conf enablebuscript false` to disable Buscript from loading.
+[11:29:35] [Server thread/INFO]: [Multiverse-Core] Version 4.3.1-b861 (API v24) Enabled - By dumptruckman, Rigby, fernferret, lithium3141 and main--
+[11:29:35] [Server thread/INFO]: [JumpPads] Enabling JumpPads v1.26.0
+[11:29:35] [Server thread/INFO]: [GoldenGG] Enabling GoldenGG v1.9.18*
+[11:29:35] [Server thread/INFO]: [FancyHolograms] Enabling FancyHolograms v2.7.0
+[11:29:35] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully enabled FancyHolograms version 2.7.0
+[11:29:35] [Server thread/INFO]: [FancyGlow] Enabling FancyGlow v2.10.3
+[11:29:35] [FancyLogger/INFO]: [FancyHolograms] (ForkJoinPool.commonPool-worker-1) WARN: 
+[11:29:35] [FancyLogger/INFO]: -------------------------------------------------------
+[11:29:35] [FancyLogger/INFO]: You are not using the latest version of the FancyHolograms plugin.
+[11:29:35] [FancyLogger/INFO]: Please update to the newest version (2.9.1).
+[11:29:35] [FancyLogger/INFO]: https://modrinth.com/plugin/FancyHolograms
+[11:29:35] [FancyLogger/INFO]: -------------------------------------------------------
+[11:29:35] [FancyLogger/INFO]: 
+[11:29:35] [Server thread/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[11:29:35] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: fancyglow [1.4.1]
+[11:29:35] [Server thread/INFO]: [EZChatReplacer] Enabling EZChatReplacer v1.2
+[11:29:35] [Server thread/INFO]: [DecentHolograms] Enabling DecentHolograms v2.9.8
+[11:29:35] [Server thread/INFO]: [DecentHolograms] Initialized NMS adapter for v1_20_R3 (1.20.4).
+[11:29:35] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: v1_20_R3! Trying to find NMS support
+[11:29:35] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC1_20_R3' loaded!
+[11:29:35] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'DecentHolograms' to create a bStats instance!
+[11:29:35] [Server thread/INFO]: [DecentHolograms] NBT-API loaded successfully.
+[11:29:35] [Server thread/INFO]: [CLV] Enabling CyberLevels v1.0.3
+[11:29:36] [Server thread/INFO]: [CyberLevels] ――――――――――――――――――――――――――――――――――――――――――――――――
+[11:29:36] [Server thread/INFO]: [CyberLevels] ╭━━━╮╱╱╱╭╮╱╱╱╱╱╱╭╮╱╱╱╱╱╱╱╱╱╱╱╭╮
+[11:29:36] [Server thread/INFO]: [CyberLevels] ┃╭━╮┃╱╱╱┃┃╱╱╱╱╱╱┃┃╱╱╱╱╱╱╱╱╱╱╱┃┃
+[11:29:36] [Server thread/INFO]: [CyberLevels] ┃┃╱╰╋╮╱╭┫╰━┳━━┳━┫┃╱╱╭━━┳╮╭┳━━┫┃╭━━╮
+[11:29:36] [Server thread/INFO]: [CyberLevels] ┃┃╱╭┫┃╱┃┃╭╮┃┃━┫╭┫┃╱╭┫┃━┫╰╯┃┃━┫┃┃━━┫
+[11:29:36] [Server thread/INFO]: [CyberLevels] ┃╰━╯┃╰━╯┃╰╯┃┃━┫┃┃╰━╯┃┃━╋╮╭┫┃━┫╰╋━━┃
+[11:29:36] [Server thread/INFO]: [CyberLevels] ╰━━━┻━╮╭┻━━┻━━┻╯╰━━━┻━━╯╰╯╰━━┻━┻━━╯
+[11:29:36] [Server thread/INFO]: [CyberLevels] ╱╱╱╱╭━╯┃  Authors: Kihsomray, CroaBeast
+[11:29:36] [Server thread/INFO]: [CyberLevels] ╱╱╱╱╰━━╯  Version: 1.0.3
+[11:29:36] [Server thread/INFO]: [CyberLevels] ――――――――――――――――――――――――――――――――――――――――――――――――
+[11:29:36] [Server thread/INFO]: [CyberLevels] 
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loading main files...
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loaded 50 rewards in 14ms.
+[11:29:36] [Server thread/INFO]: [CyberLevels] 
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loaded 4 main files in 47ms.
+[11:29:36] [Server thread/INFO]: [CyberLevels] 
+[11:29:36] [Server thread/INFO]: [CyberLevels] Checking level system type...
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loaded DoubleLevelSystem in 8ms.
+[11:29:36] [Server thread/INFO]: [CyberLevels] 
+[11:29:36] [Server thread/INFO]: [CyberLevels] Attempting to connect to SQLite...
+[11:29:36] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] CLV-SQLite - Starting...
+[11:29:36] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] CLV-SQLite - Start completed.
+[11:29:36] [Server thread/INFO]: [CyberLevels] Connected to SQLite successfully in 57ms.
+[11:29:36] [Server thread/INFO]: [CyberLevels] 
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loading data for offline players...
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loaded data for 6 offline player(s) in 9ms.
+[11:29:36] [Server thread/INFO]: [CyberLevels] 
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loading anti-abuse...
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loaded 2 anti-abuse settings in 7ms.
+[11:29:36] [Server thread/INFO]: [CyberLevels] 
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loading earn-exp events...
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loaded 21 earn-exp events in 12ms.
+[11:29:36] [Server thread/INFO]: [CyberLevels] 
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loading plugin hooks...
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loaded PlaceholderAPI plugin hook in 1ms.
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loaded 1 plugin hook in 11ms.
+[11:29:36] [Server thread/INFO]: [CyberLevels] 
+[11:29:36] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: clv [1.0.3]
+[11:29:36] [Server thread/INFO]: [CyberLevels] Loaded CLV v1.0.3 in 230ms.
+[11:29:36] [Server thread/INFO]: [CyberLevels] ――――――――――――――――――――――――――――――――――――――――――――――――
+[11:29:36] [Server thread/INFO]: [CommandPanels] Enabling CommandPanels v3.23.4
+[11:29:36] [Server thread/INFO]: [CommandPanels] RockyHawk's CommandPanels v3.23.4 Plugin Loading...
+[11:29:36] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: v1_20_R3! Trying to find NMS support
+[11:29:36] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC1_20_R3' loaded!
+[11:29:36] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'CommandPanels' to create a bStats instance!
+[11:29:36] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: commandpanels [3.23.4]
+[11:29:36] [Server thread/INFO]: [CommandPanels] RockyHawk's CommandPanels v3.23.4 Plugin Loaded!
+[11:29:36] [Server thread/INFO]: [CommandDefender] Enabling CommandDefender v2.1.6 b34
+[11:29:36] [Server thread/INFO]: CommandDefender: File Loader: Loading files...
+[11:29:36] [Server thread/INFO]: CommandDefender: Start-up: Registering listeners...
+[11:29:36] [Server thread/INFO]: CommandDefender: Start-up: Registering commands...
+[11:29:36] [Server thread/INFO]: CommandDefender: Start-up complete (took 24ms).
+[11:29:36] [Server thread/INFO]: [ChatColor2] Enabling ChatColor2 v1.16.1
+[11:29:36] [Server thread/INFO]: ChatColor > ChatColor 2 Version 1.16.1 has been enabled.
+[11:29:36] [Server thread/INFO]: ChatColor > Current update: SQL support tweaks & bug fixes.
+[11:29:36] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: cc [1.16.1]
+[11:29:36] [Server thread/INFO]: ChatColor > PlaceholderAPI has been hooked.
+[11:29:36] [Server thread/INFO]: ChatColor > Metrics is enabled for this plugin. Stats sent to https://bstats.org/plugin/bukkit/ChatColor2
+[11:29:36] [Server thread/INFO]: [BedWars1058-WinStreak] Enabling BedWars1058-WinStreak v1.1.0
+[11:29:36] [Server thread/INFO]:  ----------------------------------------------
+[11:29:36] [Server thread/INFO]:   Enabling BedWars1058-WinStreak v1.1.0 ...
+[11:29:36] [Server thread/INFO]:  
+[11:29:36] [Server thread/INFO]:   Developed by reussy
+[11:29:36] [Server thread/INFO]:   Running Java 21.0.9
+[11:29:36] [Server thread/INFO]:   Running Pufferfish fork v1.20.4-R0.1-SNAPSHOT
+[11:29:36] [Server thread/INFO]:  
+[11:29:36] [Server thread/INFO]:   BedWars1058 found and hooked successfully.
+[11:29:36] [Server thread/INFO]:  
+[11:29:36] [Server thread/INFO]:  
+[11:29:36] [Server thread/INFO]:   PlaceholderAPI found and hooked successfully.
+[11:29:36] [Server thread/INFO]:  
+[11:29:36] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: winstreak [1.0.1]
+[11:29:36] [Server thread/INFO]:  ----------------------------------------------
+[11:29:36] [Server thread/INFO]: [BedWars1058-Sponge] Enabling BedWars1058-Sponge v1.0.2
+[11:29:36] [Server thread/INFO]: [BedWars1058-Sponge] Successfully loaded in 5ms
+[11:29:36] [Server thread/INFO]: [BedWars1058-RewardSummary] Enabling BedWars1058-RewardSummary v1.0.4*
+[11:29:36] [Server thread/INFO]: BedWars1058 Reward Summary addon has been successfully enabled.
+[11:29:36] [Server thread/INFO]: [BedWars1058-PopUpTowers] Enabling BedWars1058-PopUpTowers v0.7*
+[11:29:36] [Server thread/INFO]:  
+[11:29:36] [Server thread/INFO]: BedWars1058 Pop-Up Towers
+[11:29:36] [Server thread/INFO]: by kimoVoid
+[11:29:36] [Server thread/INFO]:  
+[11:29:36] [Server thread/INFO]: [BedWars1058-PlayAgain] Enabling BedWars1058-PlayAgain v2.0.1
+[11:29:36] [Server thread/INFO]: [BedWars1058-MapSelector] Enabling BedWars1058-MapSelector v1.5.0*
+[11:29:36] [Server thread/INFO]: Hooked into BedWars1058
+[11:29:36] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] MapSelector-Pool - Starting...
+[11:29:36] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] MapSelector-Pool - Start completed.
+[11:29:36] [Server thread/INFO]: [BedWars1058-MapSelector] Connected to the database
+[11:29:36] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: mapselector [1.5.0]
+[11:29:37] [Server thread/INFO]: [BedWars1058-MapSelector] BedWars1058-MapSelector plugin by itz_leoo has been successfully enabled.
+[11:29:37] [Server thread/INFO]: [Bedwars1058-Leave-Delay] Enabling Bedwars1058-Leave-Delay v1.0.5
+[11:29:37] [Server thread/INFO]: [Bedwars1058-Leave-Delay] Plugin enabled successfully!
+[11:29:37] [Server thread/INFO]: [BedWars1058-HypixelMigrator] Enabling BedWars1058-HypixelMigrator v1.0.0
+[11:29:37] [Server thread/INFO]: [BedWars1058-GenSplit] Enabling BedWars1058-GenSplit v0.3*
+[11:29:37] [Server thread/INFO]:  
+[11:29:37] [Server thread/INFO]: BedWars1058 Generator Split
+[11:29:37] [Server thread/INFO]: by kimoVoid
+[11:29:37] [Server thread/INFO]:  
+[11:29:37] [Server thread/INFO]: [BedWars1058-Compass] Enabling BedWars1058-Compass v1.4.3
+[11:29:37] [Server thread/INFO]: [BedWars1058-Compass] Hook into Vault chat support
+[11:29:37] [Server thread/INFO]: [BedWars1058-Compass] Successfully loaded in 122ms
+[11:29:37] [Server thread/INFO]: [Bedwars1058-ArenaStartMessage] Enabling Bedwars1058-ArenaStartMessage v1.5.2*
+[11:29:37] [Server thread/INFO]:  
+[11:29:37] [Server thread/INFO]:  
+[11:29:37] [Server thread/INFO]: --------------------------------------------------------------------
+[11:29:37] [Server thread/INFO]:  
+[11:29:37] [Server thread/INFO]: Bedwars1058-ArenaStartMessage v1.5.2
+[11:29:37] [Server thread/INFO]:  
+[11:29:37] [Server thread/INFO]: Successfully Loaded
+[11:29:37] [Server thread/INFO]:  
+[11:29:37] [Server thread/INFO]: BedWars1058 found and hooked successfully.
+[11:29:37] [Server thread/INFO]:  
+[11:29:37] [Server thread/INFO]: Author - Pro_Nil
+[11:29:37] [Server thread/INFO]:  
+[11:29:37] [Server thread/INFO]: Running Java 21.0.9
+[11:29:37] [Server thread/INFO]: Running Pufferfish fork v1.20.4-R0.1-SNAPSHOT
+[11:29:37] [Server thread/INFO]: --------------------------------------------------------------------
+[11:29:37] [Server thread/INFO]:  
+[11:29:37] [Server thread/INFO]:  
+[11:29:37] [Server thread/INFO]: [BedWars1058-AntiDrop] Enabling BedWars1058-AntiDrop v1.2.1*
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] Enabling Cosmetics v1.4.9
+[11:29:37] [Server thread/INFO]: Found PlaceholderAPI, loading placeholders!
+[11:29:37] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: bwc [1.2]
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] Loading libraries...
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] All dependencies found, continuing with plugin startup.
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] Loading data from resources in jar...
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] Cosmetics list successfully loaded.
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] Saving data to configs...
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] Creating folders...
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] Configuration file successfully loaded.
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] Loading SQLite database...
+[11:29:37] [Server thread/INFO]: [xyz.iamthedefender.cosmetics.support.hikari.HikariDataSource] COSMETICS-SQLITE - Starting...
+[11:29:37] [Server thread/INFO]: [xyz.iamthedefender.cosmetics.support.hikari.pool.HikariPool] COSMETICS-SQLITE - Added connection org.sqlite.jdbc4.JDBC4Connection@265e976e
+[11:29:37] [Server thread/INFO]: [xyz.iamthedefender.cosmetics.support.hikari.HikariDataSource] COSMETICS-SQLITE - Start completed.
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] Registering event listeners...
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] Registering commands...
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] [ACF] Enabled Asynchronous Tab Completion Support!
+[11:29:37] [Server thread/INFO]: [BedWars-Cosmetics] Loading cosmetics...
+[11:29:38] [Server thread/INFO]: [BedWars-Cosmetics] Addon have been loaded and enabled!
+[11:29:38] [Server thread/INFO]: [ajLeaderboards] Enabling ajLeaderboards v2.10.1
+[11:29:38] [Server thread/INFO]: [ajLeaderboards] Using H2 flatfile for board cache. (h2)
+[11:29:38] [Server thread/INFO]: [ajLeaderboards] Loaded 5 boards
+[11:29:38] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: ajlb [2.10.1]
+[11:29:38] [Server thread/INFO]: [ajLeaderboards] PAPI placeholders successfully registered!
+[11:29:38] [Server thread/INFO]: [ajLeaderboards] LuckPerms position context calculator registered!
+[11:29:38] [Server thread/WARN]: [ajLeaderboards] Luckperms Contexts are enabled, but only-register-lpc-for has not been configured! Configuring only-register-lpc-for is strongly recommended to improve performance!
+[11:29:38] [Server thread/INFO]: [ajLeaderboards] ajLeaderboards v2.10.1 by ajgeiss0702 enabled!
+[11:29:38] [Server thread/INFO]: [AdvancedBan] Enabling AdvancedBan v2.3.0
+[11:29:38] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Starting...
+[11:29:39] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.pool.PoolBase] HikariPool-1 - Driver does not support get/set network timeout for connections. (feature not supported)
+[11:29:39] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Start completed.
+[11:29:39] [Server thread/INFO]: 
+ 
+[]=====[Enabling AdvancedBan]=====[]
+| Information:
+|   Name: AdvancedBan
+|   Developer: Leoko
+|   Version: 2.3.0
+|   Storage: HSQLDB (local)
+| Support:
+|   Github: https://github.com/DevLeoko/AdvancedBan/issues
+|   Discord: https://discord.gg/ycDG6rS
+| Twitter: @LeokoGar
+| Update:
+|   You have the newest version
+[]================================[]
+ 
+[11:29:39] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[11:29:39] [Server thread/INFO]: Running delayed init tasks
+[11:29:39] [Craft Scheduler Thread - 16 - DecentHolograms/INFO]: [DecentHolograms] Loading holograms... 
+[11:29:39] [Craft Scheduler Thread - 2 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[11:29:39] [Craft Scheduler Thread - 6 - Essentials/INFO]: [Essentials] Fetching version information...
+[11:29:39] [Craft Scheduler Thread - 20 - Vault/INFO]: [Vault] Checking for Updates ... 
+[11:29:39] [Craft Scheduler Thread - 5 - FancyGlow/INFO]: [FancyGlow] Compatible version of TAB has been found.
+[11:29:39] [Craft Scheduler Thread - 5 - FancyGlow/INFO]: [FancyGlow] You can enable the Auto_Tag option in your config to use it.
+[11:29:39] [Craft Scheduler Thread - 12 - CommandDefender/INFO]: [WARN] CommandDefender: Update Checker: A new update is available on SpigotMC! (You are running v2.1.6, but the latest version is v2.1.8).
+[11:29:39] [Craft Scheduler Thread - 10 - DecentHolograms/INFO]: 
+A newer version of DecentHolograms is available. Download it from: 
+- https://www.spigotmc.org/resources/96927/
+- https://modrinth.com/plugin/decentholograms
+[11:29:39] [Craft Scheduler Thread - 20 - Vault/INFO]: [Vault] No new version available
+[11:29:39] [Craft Scheduler Thread - 16 - DecentHolograms/INFO]: [DecentHolograms] Loaded 5 holograms!
+[11:29:39] [Server thread/INFO]: [BedWars1058] Hooked into vault chat support!
+[11:29:39] [Server thread/INFO]: [BedWars1058] Hooked into vault economy support!
+[11:29:39] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v1.7.3-b131)!
+[11:29:39] [Server thread/INFO]: [JumpPads] CleanUp found no JumpPads to delete!
+[11:29:39] [Server thread/INFO]: [Citizens] Loaded 0 NPCs.
+[11:29:39] [Server thread/INFO]: [PlaceholderAPI] An update for PlaceholderAPI (v2.11.7) is available at:
+[11:29:39] [Server thread/INFO]: [PlaceholderAPI] https://www.spigotmc.org/resources/placeholderapi.6245/
+[11:29:39] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.7.1, you're on: 5.5.2-SNAPSHOT
+[11:29:39] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: bw1058plus [1.2]
+[11:29:39] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: essentials [1.5.2]
+[11:29:39] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+[11:29:39] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: math [2.0.2]
+[11:29:39] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.8]
+[11:29:39] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+[11:29:39] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: vault [1.8.3]
+[11:29:39] [Server thread/INFO]: 7 placeholder hook(s) registered! 2 placeholder hook(s) have an update available.
+[11:29:39] [Server thread/INFO]: Done (19.513s)! For help, type "help"
+[11:29:39] [Server thread/INFO]: Timings Reset
+[11:29:39] [Server thread/INFO]: [BedWars1058] Hook into Citizens support. /bw npc
+[11:29:39] [Craft Scheduler Thread - 12 - BedWars1058/WARN]: [BedWars1058] Could not delete: .\ancienttower\level.dat_old
+[11:29:39] [Craft Scheduler Thread - 12 - BedWars1058/WARN]: [BedWars1058] This may cause issues!
+[11:29:39] [Craft Scheduler Thread - 12 - BedWars1058/WARN]: [BedWars1058] Could not delete: .\ancienttower\session.lock
+[11:29:39] [Craft Scheduler Thread - 12 - BedWars1058/WARN]: [BedWars1058] This may cause issues!
+[11:29:39] [Craft Scheduler Thread - 10 - BedWars1058/WARN]: [BedWars1058] Could not delete: .\ancienttower\uid.dat
+[11:29:39] [Craft Scheduler Thread - 10 - BedWars1058/WARN]: [BedWars1058] This may cause issues!
+[11:29:39] [Server thread/INFO]: [BedWars1058] Loading internal Party system. /party
+[11:29:40] [Server thread/INFO]: Preparing start region for dimension minecraft:ancienttower
+[11:29:40] [Server thread/INFO]: Time elapsed: 163 ms
+[11:29:40] [Server thread/INFO]: [BedWars1058] Loading arena: ancienttower2
+[11:29:40] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: ancienttower
+[11:29:40] [Server thread/INFO]: [BedWars1058] Load done: ancienttower
+[11:29:40] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world ancienttower
+[11:29:40] [Server thread/INFO]: Preparing start region for dimension minecraft:ancienttower2
+[11:29:40] [Server thread/INFO]: Time elapsed: 38 ms
+[11:29:40] [Server thread/INFO]: [BedWars1058] Loading arena: brickhome2
+[11:29:40] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: ancienttower2
+[11:29:40] [Server thread/INFO]: [BedWars1058] Load done: ancienttower2
+[11:29:40] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world ancienttower2
+[11:29:41] [pool-47-thread-1/INFO]: [ajLeaderboards] You are up to date! (2.10.1)
+[11:29:41] [Server thread/INFO]: Preparing start region for dimension minecraft:brickhome2
+[11:29:41] [Server thread/INFO]: Time elapsed: 28 ms
+[11:29:41] [Server thread/INFO]: [BedWars1058] Loading arena: carlin
+[11:29:41] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: brickhome2
+[11:29:41] [Server thread/INFO]: [BedWars1058] Load done: brickhome2
+[11:29:41] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world brickhome2
+[11:29:41] [Server thread/INFO]: Preparing start region for dimension minecraft:carlin
+[11:29:41] [Server thread/INFO]: Time elapsed: 49 ms
+[11:29:41] [Server thread/INFO]: [BedWars1058] Loading arena: carlin2
+[11:29:41] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: carlin
+[11:29:41] [Server thread/INFO]: [BedWars1058] Load done: carlin
+[11:29:41] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world carlin
+[11:29:41] [Server thread/INFO]: Preparing start region for dimension minecraft:carlin2
+[11:29:41] [Server thread/INFO]: Time elapsed: 47 ms
+[11:29:41] [Server thread/INFO]: [BedWars1058] Loading arena: castlesiege4v4
+[11:29:41] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: carlin2
+[11:29:41] [Server thread/INFO]: [BedWars1058] Load done: carlin2
+[11:29:41] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world carlin2
+[11:29:42] [Server thread/INFO]: Preparing start region for dimension minecraft:castlesiege4v4
+[11:29:42] [Server thread/INFO]: Time elapsed: 23 ms
+[11:29:42] [Server thread/INFO]: [BedWars1058] Loading arena: clozey
+[11:29:42] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: castlesiege4v4
+[11:29:42] [Server thread/INFO]: [BedWars1058] Load done: castlesiege4v4
+[11:29:42] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world castlesiege4v4
+[11:29:42] [Server thread/INFO]: Preparing start region for dimension minecraft:clozey
+[11:29:42] [Server thread/INFO]: Time elapsed: 73 ms
+[11:29:42] [Server thread/INFO]: [BedWars1058] Loading arena: clozey2
+[11:29:42] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: clozey
+[11:29:42] [Server thread/INFO]: [BedWars1058] Load done: clozey
+[11:29:42] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world clozey
+[11:29:42] [Server thread/INFO]: Preparing start region for dimension minecraft:clozey2
+[11:29:43] [Server thread/INFO]: Time elapsed: 49 ms
+[11:29:43] [Server thread/INFO]: [BedWars1058] Loading arena: fishnchips
+[11:29:43] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: clozey2
+[11:29:43] [Server thread/INFO]: [BedWars1058] Load done: clozey2
+[11:29:43] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world clozey2
+[11:29:43] [Server thread/INFO]: Preparing start region for dimension minecraft:fishnchips
+[11:29:43] [Server thread/INFO]: Time elapsed: 23 ms
+[11:29:43] [Server thread/INFO]: [BedWars1058] Loading arena: fishnchips2
+[11:29:43] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: fishnchips
+[11:29:43] [Server thread/INFO]: [BedWars1058] Load done: fishnchips
+[11:29:43] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world fishnchips
+[11:29:43] [Server thread/INFO]: Preparing start region for dimension minecraft:fishnchips2
+[11:29:43] [Server thread/INFO]: Time elapsed: 7 ms
+[11:29:43] [Server thread/INFO]: [BedWars1058] Loading arena: grassy4v4
+[11:29:43] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: fishnchips2
+[11:29:43] [Server thread/INFO]: [BedWars1058] Load done: fishnchips2
+[11:29:43] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world fishnchips2
+[11:29:44] [Server thread/INFO]: Preparing start region for dimension minecraft:grassy4v4
+[11:29:44] [Server thread/INFO]: Time elapsed: 15 ms
+[11:29:44] [Server thread/INFO]: [BedWars1058] Loading arena: hillground
+[11:29:44] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: grassy4v4
+[11:29:44] [Server thread/INFO]: [BedWars1058] Load done: grassy4v4
+[11:29:44] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world grassy4v4
+[11:29:44] [Server thread/INFO]: Preparing start region for dimension minecraft:hillground
+[11:29:44] [Server thread/INFO]: Time elapsed: 28 ms
+[11:29:44] [Server thread/INFO]: [BedWars1058] Loading arena: hillground2
+[11:29:44] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: hillground
+[11:29:44] [Server thread/INFO]: [BedWars1058] Load done: hillground
+[11:29:44] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world hillground
+[11:29:44] [Server thread/INFO]: Preparing start region for dimension minecraft:hillground2
+[11:29:44] [Server thread/INFO]: Time elapsed: 39 ms
+[11:29:44] [Server thread/INFO]: [BedWars1058] Loading arena: knaul
+[11:29:44] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: hillground2
+[11:29:44] [Server thread/INFO]: [BedWars1058] Load done: hillground2
+[11:29:44] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world hillground2
+[11:29:44] [Server thread/INFO]: Preparing start region for dimension minecraft:knaul
+[11:29:44] [Server thread/INFO]: Time elapsed: 26 ms
+[11:29:44] [Server thread/INFO]: [BedWars1058] Loading arena: knaul2
+[11:29:44] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: knaul
+[11:29:44] [Server thread/INFO]: [BedWars1058] Load done: knaul
+[11:29:44] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world knaul
+[11:29:45] [Server thread/INFO]: Preparing start region for dimension minecraft:knaul2
+[11:29:45] [Server thread/INFO]: Time elapsed: 26 ms
+[11:29:45] [Server thread/INFO]: [BedWars1058] Loading arena: lemurs
+[11:29:45] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: knaul2
+[11:29:45] [Server thread/INFO]: [BedWars1058] Load done: knaul2
+[11:29:45] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world knaul2
+[11:29:45] [Server thread/INFO]: Preparing start region for dimension minecraft:lemurs
+[11:29:45] [Server thread/INFO]: Time elapsed: 17 ms
+[11:29:45] [Server thread/INFO]: [BedWars1058] Loading arena: lemurs2
+[11:29:45] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: lemurs
+[11:29:45] [Server thread/INFO]: [BedWars1058] Load done: lemurs
+[11:29:45] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world lemurs
+[11:29:45] [Server thread/INFO]: Preparing start region for dimension minecraft:lemurs2
+[11:29:45] [Server thread/INFO]: Time elapsed: 11 ms
+[11:29:45] [Server thread/INFO]: [BedWars1058] Loading arena: mushroom4v4
+[11:29:45] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: lemurs2
+[11:29:45] [Server thread/INFO]: [BedWars1058] Load done: lemurs2
+[11:29:45] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world lemurs2
+[11:29:46] [Server thread/INFO]: Preparing start region for dimension minecraft:mushroom4v4
+[11:29:46] [Server thread/INFO]: Time elapsed: 15 ms
+[11:29:46] [Server thread/INFO]: [BedWars1058] Loading arena: nether
+[11:29:46] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: mushroom4v4
+[11:29:46] [Server thread/INFO]: [BedWars1058] Load done: mushroom4v4
+[11:29:46] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world mushroom4v4
+[11:29:46] [Server thread/INFO]: [BedWars1058] This server is running in MULTIARENA with auto-scale false
+[11:29:46] [Server thread/INFO]: Preparing start region for dimension minecraft:nether
+[11:29:46] [Server thread/INFO]: Time elapsed: 270 ms
+[11:29:46] [Server thread/INFO]: [BedWars1058] Loading arena: nether2
+[11:29:46] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: nether
+[11:29:46] [Server thread/INFO]: [BedWars1058] Load done: nether
+[11:29:46] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world nether
+[11:29:47] [Server thread/INFO]: Preparing start region for dimension minecraft:nether2
+[11:29:47] [Server thread/INFO]: Time elapsed: 10 ms
+[11:29:47] [Server thread/INFO]: [BedWars1058] Loading arena: newwheat
+[11:29:47] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: nether2
+[11:29:47] [Server thread/INFO]: [BedWars1058] Load done: nether2
+[11:29:47] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world nether2
+[11:29:47] [Server thread/INFO]: Preparing start region for dimension minecraft:newwheat
+[11:29:47] [Server thread/INFO]: Time elapsed: 32 ms
+[11:29:47] [Server thread/INFO]: [BedWars1058] Loading arena: newwheat2
+[11:29:47] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: newwheat
+[11:29:47] [Server thread/INFO]: [BedWars1058] Load done: newwheat
+[11:29:47] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world newwheat
+[11:29:47] [Server thread/INFO]: Preparing start region for dimension minecraft:newwheat2
+[11:29:47] [Server thread/INFO]: Time elapsed: 39 ms
+[11:29:47] [Server thread/INFO]: [BedWars1058] Loading arena: space4v4
+[11:29:47] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: newwheat2
+[11:29:47] [Server thread/INFO]: [BedWars1058] Load done: newwheat2
+[11:29:47] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world newwheat2
+[11:29:47] [Server thread/INFO]: Preparing start region for dimension minecraft:space4v4
+[11:29:47] [Server thread/INFO]: Time elapsed: 30 ms
+[11:29:47] [Server thread/INFO]: [BedWars1058] Loading arena: techno
+[11:29:47] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: space4v4
+[11:29:47] [Server thread/INFO]: [BedWars1058] Load done: space4v4
+[11:29:47] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world space4v4
+[11:29:48] [Server thread/INFO]: Preparing start region for dimension minecraft:techno
+[11:29:48] [Server thread/INFO]: Time elapsed: 23 ms
+[11:29:48] [Server thread/INFO]: [BedWars1058] Loading arena: techno2
+[11:29:48] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: techno
+[11:29:48] [Server thread/INFO]: [BedWars1058] Load done: techno
+[11:29:48] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world techno
+[11:29:48] [Server thread/INFO]: Preparing start region for dimension minecraft:techno2
+[11:29:48] [Server thread/INFO]: Time elapsed: 13 ms
+[11:29:48] [Server thread/INFO]: [BedWars1058] Loading arena: thecave
+[11:29:48] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: techno2
+[11:29:48] [Server thread/INFO]: [BedWars1058] Load done: techno2
+[11:29:48] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world techno2
+[11:29:48] [Server thread/INFO]: Preparing start region for dimension minecraft:thecave
+[11:29:48] [Server thread/INFO]: Time elapsed: 17 ms
+[11:29:48] [Server thread/INFO]: [BedWars1058] Loading arena: thecave2
+[11:29:48] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: thecave
+[11:29:48] [Server thread/INFO]: [BedWars1058] Load done: thecave
+[11:29:48] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world thecave
+[11:29:49] [Server thread/INFO]: Preparing start region for dimension minecraft:thecave2
+[11:29:49] [Server thread/INFO]: Time elapsed: 23 ms
+[11:29:49] [Server thread/INFO]: [BedWars1058] Loading arena: villas2
+[11:29:49] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: thecave2
+[11:29:49] [Server thread/INFO]: [BedWars1058] Load done: thecave2
+[11:29:49] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world thecave2
+[11:29:49] [Server thread/INFO]: Preparing start region for dimension minecraft:villas2
+[11:29:49] [Server thread/INFO]: Time elapsed: 18 ms
+[11:29:49] [Server thread/WARN]: [BedWars1058] Using TeamSelectorAssigner team assigner on arena: villas2
+[11:29:49] [Server thread/INFO]: [BedWars1058] Load done: villas2
+[11:29:49] [FancyLogger/INFO]: [FancyHolograms] (FancyHolograms-Holograms) INFO: Loading holograms for world villas2
+[11:31:33] [Server thread/INFO]: Stopping the server
+[11:31:33] [Server thread/INFO]: Stopping server
+[11:31:33] [Server thread/INFO]: [AdvancedBan] Disabling AdvancedBan v2.3.0
+[11:31:33] [Server thread/INFO]: [hsqldb.db.HSQLDB9A91D85403.ENGINE] Database closed
+[11:31:33] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Shutdown initiated...
+[11:31:33] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Shutdown completed.
+[11:31:33] [Server thread/INFO]: 
+ 
+[]=====[Disabling AdvancedBan]=====[]
+| Information:
+|   Name: AdvancedBan
+|   Developer: Leoko
+|   Version: 2.3.0
+|   Storage: HSQLDB (local)
+| Support:
+|   Github: https://github.com/DevLeoko/AdvancedBan/issues
+|   Discord: https://discord.gg/ycDG6rS
+| Twitter: @LeokoGar
+[]================================[]
+ 
+[11:31:33] [Server thread/INFO]: [ajLeaderboards] Disabling ajLeaderboards v2.10.1
+[11:31:33] [pool-76-thread-1/INFO]: [ajLeaderboards] Shutting down cache method..
+[11:31:33] [pool-76-thread-1/INFO]: [ajLeaderboards] Cache method shut down
+[11:31:33] [Server thread/INFO]: [ajLeaderboards] Killing remaining workers
+[11:31:33] [Server thread/INFO]: [ajLeaderboards] Remaining workers killed
+[11:31:33] [Server thread/INFO]: [ajLeaderboards] ajLeaderboards v2.10.1 disabled.
+[11:31:33] [Server thread/INFO]: [BedWars-Cosmetics] Disabling Cosmetics v1.4.9
+[11:31:33] [Server thread/INFO]: [BedWars-Cosmetics] Saving player data to SQLite database...
+[11:31:33] [Server thread/INFO]: [BedWars-Cosmetics] Please wait it may take some time!
+[11:31:33] [Server thread/INFO]: [BedWars-Cosmetics] Player data saved to SQLite database!
+[11:31:33] [Server thread/INFO]: [BedWars1058-AntiDrop] Disabling BedWars1058-AntiDrop v1.2.1
+[11:31:33] [Server thread/INFO]: [Bedwars1058-ArenaStartMessage] Disabling Bedwars1058-ArenaStartMessage v1.5.2
+[11:31:33] [Server thread/INFO]: [BedWars1058-Compass] Disabling BedWars1058-Compass v1.4.3
+[11:31:33] [Server thread/INFO]: [BedWars1058-GenSplit] Disabling BedWars1058-GenSplit v0.3
+[11:31:33] [Server thread/INFO]: [BedWars1058-HypixelMigrator] Disabling BedWars1058-HypixelMigrator v1.0.0
+[11:31:33] [Server thread/INFO]: [Bedwars1058-Leave-Delay] Disabling Bedwars1058-Leave-Delay v1.0.5
+[11:31:33] [Server thread/INFO]: [BedWars1058-MapSelector] Disabling BedWars1058-MapSelector v1.5.0
+[11:31:33] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] MapSelector-Pool - Shutdown initiated...
+[11:31:33] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] MapSelector-Pool - Shutdown completed.
+[11:31:33] [Server thread/INFO]: [BedWars1058-MapSelector] Closed the database connection
+[11:31:33] [Server thread/INFO]: [BedWars1058-MapSelector] BedWars1058-MapSelector plugin by itz_leoo has been successfully disabled.
+[11:31:33] [Server thread/INFO]: [BedWars1058-PlayAgain] Disabling BedWars1058-PlayAgain v2.0.1
+[11:31:33] [Server thread/INFO]: [BedWars1058-PopUpTowers] Disabling BedWars1058-PopUpTowers v0.7
+[11:31:33] [Server thread/INFO]: [BedWars1058-RewardSummary] Disabling BedWars1058-RewardSummary v1.0.4
+[11:31:33] [Server thread/INFO]: BedWars1058 Reward Summary addon has been successfully disabled.
+[11:31:33] [Server thread/INFO]: [BedWars1058-Sponge] Disabling BedWars1058-Sponge v1.0.2
+[11:31:33] [Server thread/INFO]: [BedWars1058-WinStreak] Disabling BedWars1058-WinStreak v1.1.0
+[11:31:33] [Server thread/INFO]: [ChatColor2] Disabling ChatColor2 v1.16.1
+[11:31:33] [Server thread/INFO]: ChatColor > ChatColor 2 Version 1.16.1 has been disabled.
+[11:31:33] [Server thread/INFO]: [CommandDefender] Disabling CommandDefender v2.1.6 b34
+[11:31:33] [Server thread/INFO]: [CommandPanels] Disabling CommandPanels v3.23.4
+[11:31:33] [Server thread/INFO]: RockyHawk's CommandPanels Plugin Disabled, aww man.
+[11:31:33] [Server thread/INFO]: [ConsoleSpamFixReborn] Disabling ConsoleSpamFixReborn v1.11.6
+[11:31:33] [Server thread/INFO]: [ConsoleSpamFixReborn] Messages hidden since the server started: 0
+[11:31:33] [Server thread/INFO]: [ConsoleSpamFixReborn] ConsoleSpamFixReborn is disabled!
+[11:31:33] [Server thread/INFO]: [CLV] Disabling CyberLevels v1.0.3
+[11:31:33] [Server thread/INFO]: [CyberLevels] Attempting to disconnect from SQLite...
+[11:31:33] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] CLV-SQLite - Shutdown initiated...
+[11:31:33] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] CLV-SQLite - Shutdown completed.
+[11:31:33] [Server thread/INFO]: [CyberLevels] Disconnected from SQLite successfully in 1ms.
+[11:31:33] [Server thread/INFO]: [CyberLevels] 
+[11:31:33] [Server thread/INFO]: [DecentHolograms] Disabling DecentHolograms v2.9.8
+[11:31:33] [Server thread/INFO]: [EZChatReplacer] Disabling EZChatReplacer v1.2
+[11:31:33] [Server thread/INFO]: [FancyGlow] Disabling FancyGlow v2.10.3
+[11:31:33] [Server thread/INFO]: [FancyHolograms] Disabling FancyHolograms v2.7.0
+[11:31:33] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully disabled FancyHolograms version 2.7.0
+[11:31:33] [Server thread/INFO]: [GoldenGG] Disabling GoldenGG v1.9.18
+[11:31:33] [Server thread/INFO]: [JumpPads] Disabling JumpPads v1.26.0
+[11:31:33] [Server thread/INFO]: [Multiverse-Core] Disabling Multiverse-Core v4.3.1-b861
+[11:31:33] [Server thread/INFO]: [PlugManX] Disabling PlugManX v2.4.1
+[11:31:33] [Server thread/INFO]: [RankRewarder] Disabling RankRewarder v1.0.0
+[11:31:33] [Server thread/INFO]: [RankRewarder] RankRewarder has been disabled.
+[11:31:33] [Server thread/INFO]: [BedWars1058-Cmds] Disabling BedWars1058-Cmds v1.4.2
+[11:31:33] [Server thread/INFO]: [BedWars1058-TeamSelector] Disabling BedWars1058-TeamSelector v0.7
+[11:31:33] [Server thread/INFO]: [UltraStaff] Disabling UltraStaff v1.8-BETA
+[11:31:33] [Server thread/INFO]: ░██████╗████████╗░█████╗░███████╗███████╗
+[11:31:33] [Server thread/INFO]: ██╔════╝╚══██╔══╝██╔══██╗██╔════╝██╔════╝
+[11:31:33] [Server thread/INFO]: ╚█████╗░░░░██║░░░███████║█████╗░░█████╗░░
+[11:31:33] [Server thread/INFO]: ░╚═══██╗░░░██║░░░██╔══██║██╔══╝░░██╔══╝░░
+[11:31:33] [Server thread/INFO]: ██████╔╝░░░██║░░░██║░░██║██║░░░░░██║░░░░░
+[11:31:33] [Server thread/INFO]: ╚═════╝░░░░╚═╝░░░╚═╝░░╚═╝╚═╝░░░░░╚═╝░░░░░
+[11:31:33] [Server thread/INFO]: [UltraStaff] Database connection closed
+[11:31:33] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.5.2-SNAPSHOT
+[11:31:33] [Server thread/INFO]: [FastAsyncWorldEdit] Disabling FastAsyncWorldEdit v2.13.2-SNAPSHOT-1150;84d143a
+[11:31:33] [Server thread/INFO]: Unregistering com.sk89q.worldedit.bukkit.BukkitServerInterface from WorldEdit
+[11:31:33] [Server thread/INFO]: [TAB] Disabling TAB v5.5.0
+[11:31:33] [Server thread/INFO]: [TAB] Disabled in 0ms
+[11:31:33] [Server thread/INFO]: [FancyNpcs] Disabling FancyNpcs v2.7.0
+[11:31:33] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs has been disabled.
+[11:31:33] [Server thread/INFO]: [Essentials] Disabling Essentials v2.21.2
+[11:31:33] [Server thread/INFO]: [Vault] [Economy] Essentials Economy unhooked.
+[11:31:33] [Server thread/INFO]: [BedWars1058] Disabling BedWars1058 v25.2
+[11:31:33] [Server thread/INFO]: [PlaceholderAPI] Unregistered placeholder expansion bw1058plus
+[11:31:33] [Server thread/INFO]: [PlaceholderAPI] Reason: required plugin BedWars1058 was disabled.
+[11:31:33] [Server thread/WARN]: [BedWars1058] Disabling arena: villas
+[11:31:33] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'villas'
+[11:31:33] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'villas'
+[11:31:33] [Server thread/WARN]: [BedWars1058] Disabling arena: brickhome
+[11:31:33] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'brickhome'
+[11:31:33] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'brickhome'
+[11:31:34] [Server thread/WARN]: [BedWars1058] Disabling arena: ancienttower
+[11:31:34] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'ancienttower'
+[11:31:34] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'ancienttower'
+[11:31:34] [Server thread/WARN]: [BedWars1058] Disabling arena: ancienttower2
+[11:31:34] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'ancienttower2'
+[11:31:34] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'ancienttower2'
+[11:31:34] [Server thread/WARN]: [BedWars1058] Disabling arena: brickhome2
+[11:31:34] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'brickhome2'
+[11:31:34] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'brickhome2'
+[11:31:34] [Server thread/WARN]: [BedWars1058] Disabling arena: carlin
+[11:31:34] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'carlin'
+[11:31:34] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'carlin'
+[11:31:34] [Server thread/WARN]: [BedWars1058] Disabling arena: carlin2
+[11:31:34] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'carlin2'
+[11:31:34] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'carlin2'
+[11:31:35] [Server thread/WARN]: [BedWars1058] Disabling arena: castlesiege4v4
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'castlesiege4v4'
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'castlesiege4v4'
+[11:31:35] [Server thread/WARN]: [BedWars1058] Disabling arena: clozey
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'clozey'
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'clozey'
+[11:31:35] [Server thread/WARN]: [BedWars1058] Disabling arena: clozey2
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'clozey2'
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'clozey2'
+[11:31:35] [Server thread/WARN]: [BedWars1058] Disabling arena: fishnchips
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'fishnchips'
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'fishnchips'
+[11:31:35] [Server thread/WARN]: [BedWars1058] Disabling arena: fishnchips2
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'fishnchips2'
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'fishnchips2'
+[11:31:35] [Server thread/WARN]: [BedWars1058] Disabling arena: grassy4v4
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'grassy4v4'
+[11:31:35] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'grassy4v4'
+[11:31:36] [Server thread/WARN]: [BedWars1058] Disabling arena: hillground
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'hillground'
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'hillground'
+[11:31:36] [Server thread/WARN]: [BedWars1058] Disabling arena: hillground2
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'hillground2'
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'hillground2'
+[11:31:36] [Server thread/WARN]: [BedWars1058] Disabling arena: knaul
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'knaul'
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'knaul'
+[11:31:36] [Server thread/WARN]: [BedWars1058] Disabling arena: knaul2
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'knaul2'
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'knaul2'
+[11:31:36] [Server thread/WARN]: [BedWars1058] Disabling arena: lemurs
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'lemurs'
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'lemurs'
+[11:31:36] [Server thread/WARN]: [BedWars1058] Disabling arena: lemurs2
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'lemurs2'
+[11:31:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'lemurs2'
+[11:31:37] [Server thread/WARN]: [BedWars1058] Disabling arena: mushroom4v4
+[11:31:37] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'mushroom4v4'
+[11:31:37] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'mushroom4v4'
+[11:31:37] [Server thread/WARN]: [BedWars1058] Disabling arena: nether
+[11:31:37] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'nether'
+[11:31:37] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'nether'
+[11:31:37] [Server thread/WARN]: [BedWars1058] Disabling arena: nether2
+[11:31:37] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'nether2'
+[11:31:37] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'nether2'
+[11:31:37] [Server thread/WARN]: [BedWars1058] Disabling arena: newwheat
+[11:31:37] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'newwheat'
+[11:31:37] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'newwheat'
+[11:31:37] [Server thread/WARN]: [BedWars1058] Disabling arena: newwheat2
+[11:31:37] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'newwheat2'
+[11:31:37] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'newwheat2'
+[11:31:38] [Server thread/WARN]: [BedWars1058] Disabling arena: space4v4
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'space4v4'
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'space4v4'
+[11:31:38] [Server thread/WARN]: [BedWars1058] Disabling arena: techno
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'techno'
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'techno'
+[11:31:38] [Server thread/WARN]: [BedWars1058] Disabling arena: techno2
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'techno2'
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'techno2'
+[11:31:38] [Server thread/WARN]: [BedWars1058] Disabling arena: thecave
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'thecave'
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'thecave'
+[11:31:38] [Server thread/WARN]: [BedWars1058] Disabling arena: thecave2
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'thecave2'
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'thecave2'
+[11:31:38] [Server thread/WARN]: [BedWars1058] Disabling arena: villas2
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'villas2'
+[11:31:38] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'villas2'
+[11:31:39] [Server thread/INFO]: [NBTAPI] Disabling NBTAPI v2.15.3
+[11:31:39] [Server thread/INFO]: [Citizens] Disabling Citizens v2.0.33-SNAPSHOT (build 3382)
+[11:31:39] [Server thread/INFO]: [Vault] Disabling Vault v1.7.3-b131
+[11:31:39] [Server thread/INFO]: [PlaceholderAPI] Unregistered placeholder expansion vault
+[11:31:39] [Server thread/INFO]: [PlaceholderAPI] Reason: required plugin Vault was disabled.
+[11:31:39] [Server thread/INFO]: [PlaceholderAPI] Disabling PlaceholderAPI v2.11.6
+[11:31:39] [Server thread/INFO]: [ProtocolLib] Disabling ProtocolLib v5.3.0
+[11:31:39] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.9
+[11:31:39] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[11:31:39] [Server thread/INFO]: [LuckPerms] Closing storage...
+[11:31:39] [Server thread/INFO]: [LuckPerms] Goodbye!
+[11:31:39] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.5.2-SNAPSHOT
+[11:31:39] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[11:31:39] [Server thread/INFO]: Saving players
+[11:31:39] [Server thread/INFO]: Saving worlds
+[11:31:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[bwlobby]'/minecraft:overworld
+[11:31:39] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'bwlobby'
+[11:31:39] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'bwlobby'
+[11:31:39] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'bwlobby'
+[11:31:39] [Server thread/INFO]: [ChunkHolderManager] Saved 529 block chunks, 529 entity chunks, 0 poi chunks in world 'bwlobby' in 0.23s
+[11:31:40] [Server thread/INFO]: ThreadedAnvilChunkStorage (bwlobby): All chunks are saved
+[11:31:40] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[11:31:40] [Server thread/INFO]: Flushing Chunk IO
+[11:31:40] [Server thread/INFO]: Closing Thread Pool
+[11:31:40] [Server thread/INFO]: Closing Server

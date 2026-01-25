@@ -1,0 +1,89 @@
+panels:
+  ranks:
+    perm: default
+    rows: '5'
+    title: '&8Ranks'
+    empty: BLACK_STAINED_GLASS_PANE
+    commands:
+      - ranks
+      - perks
+      - rank
+      - perk
+    item:
+
+      # ==================== VIP RANK ====================
+      '11':
+        material: LIGHT_BLUE_SHULKER_BOX
+        stack: 1
+        name: '&#00ccff⭐ VIP Rank'
+        lore:
+          - '&8Exclusive perks overview'
+          - ''
+          - '&f✨ &#808080COSMETICS'
+          - '  &#00ccffBed Destroy&f, &#00ccffDeath Cry&f'
+          - '  &#00ccffWood Skins&f & &#00ccffFinal Kill Effect'
+          - ''
+          - '&f🎁 &#808080REWARDS'
+          - '  &#00ccffEnhanced daily rewards'
+          - '  &#00ccffUse &f/rewards &ffor bonuses'
+          - ''
+          - '&f🎭 &#808080GAMEPLAY'
+          - '  &#00ccff/nick&f command to disguise'
+          - '  &#00ccffBonus XP&f for winning games'
+          - ''
+          - '&#00ccffℹ More VIP perks soon'
+
+
+      # ==================== MVP RANK ====================
+      '13':
+        material: EMERALD_BLOCK
+        stack: 1
+        name: '&#00ff88👑 MVP Rank'
+        lore:
+          - '&8Ultimate perks bundle'
+          - ''
+          - '&f⭐ &#808080INCLUDES VIP'
+          - '  &#00ff88All VIP perks&f included'
+          - ''
+          - '&f✨ &#808080COSMETICS'
+          - '  &#00ff88Flashy player glow'
+          - '  &#00ff88Rainbow player glow'
+          - ''
+          - '&f🎁 &#808080REWARDS'
+          - '  &#00ff88Enhanced daily rewards'
+          - '  &#00ff88Higher XP&f on victories'
+          - ''
+          - '&#00ff88ℹ Top-tier BedWars experience'
+
+      # ==================== STORE ====================
+      '15':
+        material: GREEN_CANDLE
+        stack: 1
+        name: '&#55ff55🛒 Store'
+        lore:
+          - '&8Support the server'
+          - ''
+          - '&#55ff55Buy Ranks'
+          - '&fSecure &#55ff55payments&f with instant &#55ff55delivery&f service.'
+          - '&fSupport the &#55ff55server&f and &#55ff55devs&f.'
+          - ''
+          - '&#55ff55➤ Click to open store'
+        commands:
+          - 'msg= &8[&aSTORE&8] &7Visit our store: &astore.server.com'
+          - cpc
+
+      # ==================== CLOSE ====================
+      '31':
+        material: BARRIER
+        stack: 1
+        name: '&#ff5555❌ Close'
+        lore:
+          - '&8Return to previous menu'
+          - ''
+          - '&#ff5555Menu Action'
+          - '&fExit this &#ff5555menu&f and &#ff5555return&f.'
+          - '&fProgress &#ff5555saves&f &#ff5555automatically&f on close.'
+          - ''
+          - '&#ff5555➥ Click to close menu'
+        commands:
+          - 'cpc'

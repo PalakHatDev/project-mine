@@ -1,0 +1,24 @@
+location: bwlobby:-11.500:11.103:11.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&a&lStats of %player_name%'
+    height: 0.3
+  - content: '&cLevel &7- &a%bw1058_player_level%'
+    height: 0.3
+  - content: '&cWins &7- &a%bw1058_stats_wins%'
+    height: 0.3
+  - content: '&cKills &7- &a%bw1058_stats_total_kills%'
+    height: 0.3
+  - content: '&cPlayed &7- &a%bw1058_stats_gamesplayed%'
+    height: 0.3
+  - content: '&cWin Streak &7- &a%winstreak_streak%'
+    height: 0.3
+  - content: '&7(Right-Click For More)'
+    height: 0.3
+  actions: {}

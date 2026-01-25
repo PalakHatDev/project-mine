@@ -1,0 +1,347 @@
+# |------------------------------------------------------------------------
+# |                       CommandPanels Template File
+# |                          Official Panel v1.1
+# | https://www.spigotmc.org/resources/command-panels-custom-guis.67788/
+# |------------------------------------------------------------------------
+panels:
+  dailyrewards:
+    perm: default
+    rows: 4
+    title: '&8Daily Rewards'
+    empty: BLACK_STAINED_GLASS_PANE
+    commands:
+      - rewards
+      - dailyrewards
+      - daily
+
+    item:
+      # ==================================================
+      # DECORATION - Top Row (Gold/Yellow/Orange stable palette)
+      # ==================================================
+      '0':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '1':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '2':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '3':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '4':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '5':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '6':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '7':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '8':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # ==================================================
+      # DECORATION - Side Borders
+      # ==================================================
+      '9':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '17':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '18':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '26':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # ==================================================
+      # DECORATION - Bottom Row
+      # ==================================================
+      '27':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '28':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '29':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '30':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '32':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '33':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '34':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '35':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      ####################################################################
+      #  DEFAULT DAILY REWARD – SLOT 11
+      ####################################################################
+      '11':
+        material: CHEST
+        stack: 1
+        name: '&#ffd700🎁 Daily Reward'
+        lore:
+          - '&8Available for everyone'
+          - ''
+          - '&#ffd700Reward Contents'
+          - '&fClaim your &#ffdd33daily&f &#ffdd33bonus&f &#ffdd33XP&f &#ffdd33reward&f.'
+          - '&fCome back every &#ffe666twenty-four&f &#ffe666hours&f &#ffe666for&f &#ffe666more&f.'
+          - ''
+          - '&#ffd700• 🎁 &f30 XP Reward'
+          - '&#ffd700• 💰 &f200 Coins'
+          - '&#ffd700• ⏰ &fResets in 24 Hours'
+          - ''
+          - '&#ffd700➥ &#ffdd19Click &#ffe333to &#ffe94dclaim &#ffef66reward'
+        commands:
+          - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+          - console= clv addExp 30 %cp-player-name%
+          - console= eco give %cp-player-name% 200
+          - console= lp user %cp-player-name% permission settemp rewards.daily true 24h
+          - msg= &e&l[Daily Rewards]
+          - "msg= &r"
+          - msg= &7You claimed your &e&lDaily Reward&7!
+          - msg= &a+30 XP &7and &6+200 Coins
+          - cpc
+
+        # CLAIMED SECTION
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'rewards.daily'
+          material: CLOCK
+          stack: 1
+          name: '&#ffd700⏳ Daily Reward'
+          lore:
+            - '&8Already claimed today'
+            - ''
+            - '&#ffd700Next Available'
+            - '&fYou have &#ffdd33already&f &#ffdd33claimed&f &#ffdd33this&f &#ffdd33reward&f.'
+            - '&fCheck back in &#ffe666twenty-four&f &#ffe666hours&f &#ffe666for&f &#ffe666more&f.'
+            - ''
+            - '&#ffd700• ⏰ &fResets: %luckperms_expiry_time_rewards.daily%'
+            - ''
+            - '&#ffd700ℹ &#ffdd19Come &#ffe333back &#ffe94dtomorrow'
+          commands:
+            - sound= BLOCK_NOTE_BLOCK_BASS 1.0 0.5
+            - msg= &e&l[Daily Rewards]
+            - "msg= &r"
+            - msg= &7You already claimed this reward!
+            - msg= &7Come back in 24 hours.
+            - cpc
+
+      ####################################################################
+      #  VIP DAILY REWARD – SLOT 13
+      ####################################################################
+      '13':
+        material: DIAMOND
+        stack: 1
+        name: '&#4da6ff💎 VIP Reward'
+        lore:
+          - '&8Exclusive to VIP members'
+          - ''
+          - '&#4da6ffReward Contents'
+          - '&fClaim your &#66b3ffexclusive&f &#66b3ffVIP&f &#66b3ffdaily&f &#66b3ffreward&f.'
+          - '&fEnjoy enhanced rewards &#80c0ffevery&f &#80c0ffsingle&f &#80c0ffday&f.'
+          - ''
+          - '&#4da6ff• 💎 &f50 XP Reward'
+          - '&#4da6ff• 💰 &f400 Coins'
+          - '&#4da6ff• ⏰ &fResets in 24 Hours'
+          - ''
+          - '&#4da6ff➥ &#5eb0ffClick &#6fbaffto &#80c4ffclaim &#91ceffreward'
+        commands:
+          - sound= ENTITY_PLAYER_LEVELUP 1.0 1.2
+          - console= clv addExp 50 %cp-player-name%
+          - console= eco give %cp-player-name% 400
+          - console= lp user %cp-player-name% permission settemp rewards.daily.vip true 24h
+          - msg= &b&l[VIP Rewards]
+          - "msg= &r"
+          - msg= &7You claimed your &b&lVIP Reward&7!
+          - msg= &a+50 XP &7and &6+400 Coins
+          - cpc
+
+        # NOT VIP → Show locked item
+        has0:
+          value0: 'NOT %cp-player-name% HASPERM'
+          compare0: 'rank.vip'
+          material: REDSTONE
+          stack: 1
+          name: '&#ff3333🔒 VIP Only'
+          lore:
+            - '&8Requires VIP rank'
+            - ''
+            - '&#ff3333Unlock Requirements'
+            - '&fThis reward is &#ff6666exclusive&f to &#ff6666VIP&f &#ff6666members&f.'
+            - '&fPurchase VIP to &#ff9999unlock&f &#ff9999enhanced&f &#ff9999rewards&f.'
+            - ''
+            - '&#ff3333• 🛒 &fstore.practicesrv.net'
+            - '&#ff3333• 💎 &fVIP Rank Required'
+            - ''
+            - '&#ff3333ℹ &#ff4d4dUpgrade &#ff6666to &#ff8080VIP &#ff9999today'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &c&l[VIP Rewards]
+            - "msg= &r"
+            - msg= &7This reward requires VIP rank!
+            - msg= &7Purchase at &fstore.practicesrv.net
+            - cpc
+
+        # VIP but already claimed
+        has1:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'rewards.daily.vip'
+          material: CLOCK
+          stack: 1
+          name: '&#4da6ff⏳ VIP Reward'
+          lore:
+            - '&8Already claimed today'
+            - ''
+            - '&#4da6ffNext Available'
+            - '&fYou have &#66b3ffalready&f &#66b3ffclaimed&f &#66b3ffthis&f &#66b3ffreward&f.'
+            - '&fCheck back in &#80c0fftwenty-four&f &#80c0ffhours&f &#80c0fffor&f &#80c0ffmore&f.'
+            - ''
+            - '&#4da6ff• ⏰ &fResets: %luckperms_expiry_time_rewards.daily.vip%'
+            - ''
+            - '&#4da6ffℹ &#5eb0ffCome &#6fbaffback &#80c4fftomorrow'
+          commands:
+            - sound= BLOCK_NOTE_BLOCK_BASS 1.0 0.5
+            - msg= &e&l[VIP Rewards]
+            - "msg= &r"
+            - msg= &7You already claimed this reward!
+            - msg= &7Come back in 24 hours.
+            - cpc
+
+      ####################################################################
+      #  MVP DAILY REWARD – SLOT 15
+      ####################################################################
+      '15':
+        material: EMERALD
+        stack: 1
+        name: '&#00ff88💚 MVP Reward'
+        lore:
+          - '&8Exclusive to MVP members'
+          - ''
+          - '&#00ff88Reward Contents'
+          - '&fClaim your &#33ff99premium&f &#33ff99MVP&f &#33ff99daily&f &#33ff99reward&f.'
+          - '&fEnjoy the highest &#66fffatier&f &#66fffabenefits&f &#66fffaevery&f &#66fffaday&f.'
+          - ''
+          - '&#00ff88• 💚 &f70 XP Reward'
+          - '&#00ff88• 💰 &f600 Coins'
+          - '&#00ff88• ⏰ &fResets in 24 Hours'
+          - ''
+          - '&#00ff88➥ &#19ff91Click &#33ff99to &#4dffa2claim &#66fffareward'
+        commands:
+          - sound= ENTITY_PLAYER_LEVELUP 1.0 1.5
+          - console= clv addExp 70 %cp-player-name%
+          - console= eco give %cp-player-name% 600
+          - console= lp user %cp-player-name% permission settemp rewards.daily.mvp true 24h
+          - msg= &a&l[MVP Rewards]
+          - "msg= &r"
+          - msg= &7You claimed your &a&lMVP Reward&7!
+          - msg= &a+70 XP &7and &6+600 Coins
+          - cpc
+
+        # NOT MVP → show locked item
+        has0:
+          value0: 'NOT %cp-player-name% HASPERM'
+          compare0: 'rank.mvp'
+          material: REDSTONE
+          stack: 1
+          name: '&#ff3333🔒 MVP Only'
+          lore:
+            - '&8Requires MVP rank'
+            - ''
+            - '&#ff3333Unlock Requirements'
+            - '&fThis reward is &#ff6666exclusive&f to &#ff6666MVP&f &#ff6666members&f.'
+            - '&fPurchase MVP to &#ff9999unlock&f &#ff9999premium&f &#ff9999rewards&f.'
+            - ''
+            - '&#ff3333• 🛒 &fstore.practicesrv.net'
+            - '&#ff3333• 💎 &fMVP Rank Required'
+            - ''
+            - '&#ff3333ℹ &#ff4d4dUpgrade &#ff6666to &#ff8080MVP &#ff9999today'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &c&l[MVP Rewards]
+            - "msg= &r"
+            - msg= &7This reward requires MVP rank!
+            - msg= &7Purchase at &fstore.practicesrv.net
+            - cpc
+
+        # MVP but claimed → show cooldown
+        has1:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'rewards.daily.mvp'
+          material: CLOCK
+          stack: 1
+          name: '&#00ff88⏳ MVP Reward'
+          lore:
+            - '&8Already claimed today'
+            - ''
+            - '&#00ff88Next Available'
+            - '&fYou have &#33ff99already&f &#33ff99claimed&f &#33ff99this&f &#33ff99reward&f.'
+            - '&fCheck back in &#66ffaatwenty-four&f &#66ffaahours&f &#66ffaafor&f &#66ffaamore&f.'
+            - ''
+            - '&#00ff88• ⏰ &fResets: %luckperms_expiry_time_rewards.daily.mvp%'
+            - ''
+            - '&#00ff88ℹ &#19ff91Come &#33ff99back &#4dffa2tomorrow'
+          commands:
+            - sound= BLOCK_NOTE_BLOCK_BASS 1.0 0.5
+            - msg= &e&l[MVP Rewards]
+            - "msg= &r"
+            - msg= &7You already claimed this reward!
+            - msg= &7Come back in 24 hours.
+            - cpc
+
+      ####################################################################
+      #  CLOSE BUTTON – SLOT 31
+      ####################################################################
+      '31':
+        material: BARRIER
+        stack: 1
+        name: '&#ff3333❌ Close Menu'
+        lore:
+          - '&8Return to game'
+          - ''
+          - '&#ff3333Menu Control'
+          - '&fClick to &#ff6666close&f &#ff6666this&f &#ff6666menu&f.'
+          - ''
+          - '&#ff3333➥ &#ff4d4dClick &#ff6666to &#ff8080close &#ff9999menu'
+        commands:
+          - sound= BLOCK_CHEST_CLOSE 1.0 1.0
+          - cpc

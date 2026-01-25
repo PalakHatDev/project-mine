@@ -1,0 +1,159 @@
+location: bwlobby:521.500:60.000:526.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+
+pages:
+- lines:
+  - content: '&#B266FF&l⏵ LEADERBOARD ⏴'
+    height: 0.3
+  - content: '&#AAAAAA(&oTop 10 players&#AAAAAA)'
+    height: 0.26
+  - content: ''
+    height: 0.12
+  - content: '&#C999FFBeds Broken &#AAAAAA(&oAll-Time&#AAAAAA)'
+    height: 0.28
+  - content: ''
+    height: 0.12
+  - content: '&#B266FF 1.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_1_alltime_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_1_alltime_value%'
+    height: 0.3
+  - content: '&#B266FF 2.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_2_alltime_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_2_alltime_value%'
+    height: 0.3
+  - content: '&#B266FF 3.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_3_alltime_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_3_alltime_value%'
+    height: 0.3
+  - content: '&#B266FF 4.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_4_alltime_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_4_alltime_value%'
+    height: 0.3
+  - content: '&#B266FF 5.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_5_alltime_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_5_alltime_value%'
+    height: 0.3
+  - content: '&#B266FF 6.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_6_alltime_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_6_alltime_value%'
+    height: 0.3
+  - content: '&#B266FF 7.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_7_alltime_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_7_alltime_value%'
+    height: 0.3
+  - content: '&#B266FF 8.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_8_alltime_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_8_alltime_value%'
+    height: 0.3
+  - content: '&#B266FF 9.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_9_alltime_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_9_alltime_value%'
+    height: 0.3
+  - content: '&#B266FF 10.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_10_alltime_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_10_alltime_value%'
+    height: 0.3
+  - content: ''
+    height: 0.12
+  - content: '&#B266FF[All-Time] &#B3B3B3[Monthly] &#B3B3B3[Daily]'
+    height: 0.26
+  actions:
+    LEFT:
+    - PREV_PAGE
+    RIGHT:
+    - NEXT_PAGE
+- lines:
+  - content: '&#B266FF&l⏵ LEADERBOARD ⏴'
+    height: 0.3
+  - content: '&#AAAAAA(&oTop 10 players&#AAAAAA)'
+    height: 0.26
+  - content: ''
+    height: 0.12
+  - content: '&#C999FFBeds Broken &#AAAAAA(&oMonthly&#AAAAAA)'
+    height: 0.28
+  - content: ''
+    height: 0.12
+  - content: '&#B266FF 1.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_1_monthly_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_1_monthly_value%'
+    height: 0.3
+  - content: '&#B266FF 2.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_2_monthly_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_2_monthly_value%'
+    height: 0.3
+  - content: '&#B266FF 3.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_3_monthly_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_3_monthly_value%'
+    height: 0.3
+  - content: '&#B266FF 4.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_4_monthly_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_4_monthly_value%'
+    height: 0.3
+  - content: '&#B266FF 5.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_5_monthly_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_5_monthly_value%'
+    height: 0.3
+  - content: '&#B266FF 6.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_6_monthly_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_6_monthly_value%'
+    height: 0.3
+  - content: '&#B266FF 7.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_7_monthly_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_7_monthly_value%'
+    height: 0.3
+  - content: '&#B266FF 8.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_8_monthly_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_8_monthly_value%'
+    height: 0.3
+  - content: '&#B266FF 9.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_9_monthly_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_9_monthly_value%'
+    height: 0.3
+  - content: '&#B266FF 10.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_10_monthly_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_10_monthly_value%'
+    height: 0.3
+  - content: ''
+    height: 0.12
+  - content: '&#B3B3B3[All-Time] &#B266FF[Monthly] &#B3B3B3[Daily]'
+    height: 0.26
+  actions:
+    LEFT:
+    - PREV_PAGE
+    RIGHT:
+    - NEXT_PAGE
+- lines:
+  - content: '&#B266FF&l⏵ LEADERBOARD ⏴'
+    height: 0.3
+  - content: '&#AAAAAA(&oTop 10 players&#AAAAAA)'
+    height: 0.26
+  - content: ''
+    height: 0.12
+  - content: '&#C999FFBeds Broken &#AAAAAA(&oDaily&#AAAAAA)'
+    height: 0.28
+  - content: ''
+    height: 0.12
+  - content: '&#B266FF 1.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_1_daily_name% &#AAAAAA→
+      &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_1_daily_value%'
+    height: 0.3
+  - content: '&#B266FF 2.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_2_daily_name% &#AAAAAA→
+      &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_2_daily_value%'
+    height: 0.3
+  - content: '&#B266FF 3.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_3_daily_name% &#AAAAAA→
+      &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_3_daily_value%'
+    height: 0.3
+  - content: '&#B266FF 4.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_4_daily_name% &#AAAAAA→
+      &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_4_daily_value%'
+    height: 0.3
+  - content: '&#B266FF 5.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_5_daily_name% &#AAAAAA→
+      &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_5_daily_value%'
+    height: 0.3
+  - content: '&#B266FF 6.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_6_daily_name% &#AAAAAA→
+      &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_6_daily_value%'
+    height: 0.3
+  - content: '&#B266FF 7.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_7_daily_name% &#AAAAAA→
+      &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_7_daily_value%'
+    height: 0.3
+  - content: '&#B266FF 8.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_8_daily_name% &#AAAAAA→
+      &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_8_daily_value%'
+    height: 0.3
+  - content: '&#B266FF 9.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_9_daily_name% &#AAAAAA→
+      &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_9_daily_value%'
+    height: 0.3
+  - content: '&#B266FF 10.&r &f%ajlb_lb_bw1058_stats_bedsdestroyed_10_daily_name%
+      &#AAAAAA→ &#C999FF%ajlb_lb_bw1058_stats_bedsdestroyed_10_daily_value%'
+    height: 0.3
+  - content: ''
+    height: 0.12
+  - content: '&#B3B3B3[All-Time] &#B3B3B3[Monthly] &#B266FF[Daily]'
+    height: 0.26
+  actions:
+    LEFT:
+    - PREV_PAGE
+    RIGHT:
+    - NEXT_PAGE

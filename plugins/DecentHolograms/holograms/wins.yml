@@ -1,0 +1,150 @@
+location: bwlobby:521.500:60.000:518.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+
+pages:
+- lines:
+  - content: '&#55FF55&l⏵ LEADERBOARD ⏴'
+    height: 0.3
+  - content: '&#AAAAAA(&oTop 10 players&#AAAAAA)'
+    height: 0.26
+  - content: ''
+    height: 0.12
+  - content: '&#99FF99Wins &#AAAAAA(&oAll-Time&#AAAAAA)'
+    height: 0.28
+  - content: ''
+    height: 0.12
+  - content: '&#55FF551.&r &f%ajlb_lb_bw1058_stats_wins_1_alltime_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_1_alltime_value%'
+    height: 0.3
+  - content: '&#55FF552.&r &f%ajlb_lb_bw1058_stats_wins_2_alltime_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_2_alltime_value%'
+    height: 0.3
+  - content: '&#55FF553.&r &f%ajlb_lb_bw1058_stats_wins_3_alltime_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_3_alltime_value%'
+    height: 0.3
+  - content: '&#55FF554.&r &f%ajlb_lb_bw1058_stats_wins_4_alltime_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_4_alltime_value%'
+    height: 0.3
+  - content: '&#55FF555.&r &f%ajlb_lb_bw1058_stats_wins_5_alltime_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_5_alltime_value%'
+    height: 0.3
+  - content: '&#55FF556.&r &f%ajlb_lb_bw1058_stats_wins_6_alltime_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_6_alltime_value%'
+    height: 0.3
+  - content: '&#55FF557.&r &f%ajlb_lb_bw1058_stats_wins_7_alltime_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_7_alltime_value%'
+    height: 0.3
+  - content: '&#55FF558.&r &f%ajlb_lb_bw1058_stats_wins_8_alltime_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_8_alltime_value%'
+    height: 0.3
+  - content: '&#55FF559.&r &f%ajlb_lb_bw1058_stats_wins_9_alltime_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_9_alltime_value%'
+    height: 0.3
+  - content: '&#55FF5510.&r &f%ajlb_lb_bw1058_stats_wins_10_alltime_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_10_alltime_value%'
+    height: 0.3
+  - content: ''
+    height: 0.12
+  - content: '&#55FF55[All-Time] &#B3B3B3[Monthly] &#B3B3B3[Daily]'
+    height: 0.26
+  actions:
+    LEFT:
+    - PREV_PAGE
+    RIGHT:
+    - NEXT_PAGE
+- lines:
+  - content: '&#55FF55&l⏵ LEADERBOARD ⏴'
+    height: 0.3
+  - content: '&#AAAAAA(&oTop 10 players&#AAAAAA)'
+    height: 0.26
+  - content: ''
+    height: 0.12
+  - content: '&#99FF99Wins &#AAAAAA(&oMonthly&#AAAAAA)'
+    height: 0.28
+  - content: ''
+    height: 0.12
+  - content: '&#55FF551.&r &f%ajlb_lb_bw1058_stats_wins_1_monthly_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_1_monthly_value%'
+    height: 0.3
+  - content: '&#55FF552.&r &f%ajlb_lb_bw1058_stats_wins_2_monthly_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_2_monthly_value%'
+    height: 0.3
+  - content: '&#55FF553.&r &f%ajlb_lb_bw1058_stats_wins_3_monthly_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_3_monthly_value%'
+    height: 0.3
+  - content: '&#55FF554.&r &f%ajlb_lb_bw1058_stats_wins_4_monthly_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_4_monthly_value%'
+    height: 0.3
+  - content: '&#55FF555.&r &f%ajlb_lb_bw1058_stats_wins_5_monthly_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_5_monthly_value%'
+    height: 0.3
+  - content: '&#55FF556.&r &f%ajlb_lb_bw1058_stats_wins_6_monthly_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_6_monthly_value%'
+    height: 0.3
+  - content: '&#55FF557.&r &f%ajlb_lb_bw1058_stats_wins_7_monthly_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_7_monthly_value%'
+    height: 0.3
+  - content: '&#55FF558.&r &f%ajlb_lb_bw1058_stats_wins_8_monthly_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_8_monthly_value%'
+    height: 0.3
+  - content: '&#55FF559.&r &f%ajlb_lb_bw1058_stats_wins_9_monthly_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_9_monthly_value%'
+    height: 0.3
+  - content: '&#55FF5510.&r &f%ajlb_lb_bw1058_stats_wins_10_monthly_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_10_monthly_value%'
+    height: 0.3
+  - content: ''
+    height: 0.12
+  - content: '&#B3B3B3[All-Time] &#55FF55[Monthly] &#B3B3B3[Daily]'
+    height: 0.26
+  actions:
+    LEFT:
+    - PREV_PAGE
+    RIGHT:
+    - NEXT_PAGE
+- lines:
+  - content: '&#55FF55&l⏵ LEADERBOARD ⏴'
+    height: 0.3
+  - content: '&#AAAAAA(&oTop 10 players&#AAAAAA)'
+    height: 0.26
+  - content: ''
+    height: 0.12
+  - content: '&#99FF99Wins &#AAAAAA(&oDaily&#AAAAAA)'
+    height: 0.28
+  - content: ''
+    height: 0.12
+  - content: '&#55FF551.&r &f%ajlb_lb_bw1058_stats_wins_1_daily_name% &#AAAAAA→ &#99FF99%ajlb_lb_bw1058_stats_wins_1_daily_value%'
+    height: 0.3
+  - content: '&#55FF552.&r &f%ajlb_lb_bw1058_stats_wins_2_daily_name% &#AAAAAA→ &#99FF99%ajlb_lb_bw1058_stats_wins_2_daily_value%'
+    height: 0.3
+  - content: '&#55FF553.&r &f%ajlb_lb_bw1058_stats_wins_3_daily_name% &#AAAAAA→ &#99FF99%ajlb_lb_bw1058_stats_wins_3_daily_value%'
+    height: 0.3
+  - content: '&#55FF554.&r &f%ajlb_lb_bw1058_stats_wins_4_daily_name% &#AAAAAA→ &#99FF99%ajlb_lb_bw1058_stats_wins_4_daily_value%'
+    height: 0.3
+  - content: '&#55FF555.&r &f%ajlb_lb_bw1058_stats_wins_5_daily_name% &#AAAAAA→ &#99FF99%ajlb_lb_bw1058_stats_wins_5_daily_value%'
+    height: 0.3
+  - content: '&#55FF556.&r &f%ajlb_lb_bw1058_stats_wins_6_daily_name% &#AAAAAA→ &#99FF99%ajlb_lb_bw1058_stats_wins_6_daily_value%'
+    height: 0.3
+  - content: '&#55FF557.&r &f%ajlb_lb_bw1058_stats_wins_7_daily_name% &#AAAAAA→ &#99FF99%ajlb_lb_bw1058_stats_wins_7_daily_value%'
+    height: 0.3
+  - content: '&#55FF558.&r &f%ajlb_lb_bw1058_stats_wins_8_daily_name% &#AAAAAA→ &#99FF99%ajlb_lb_bw1058_stats_wins_8_daily_value%'
+    height: 0.3
+  - content: '&#55FF559.&r &f%ajlb_lb_bw1058_stats_wins_9_daily_name% &#AAAAAA→ &#99FF99%ajlb_lb_bw1058_stats_wins_9_daily_value%'
+    height: 0.3
+  - content: '&#55FF5510.&r &f%ajlb_lb_bw1058_stats_wins_10_daily_name% &#AAAAAA→
+      &#99FF99%ajlb_lb_bw1058_stats_wins_10_daily_value%'
+    height: 0.3
+  - content: ''
+    height: 0.12
+  - content: '&#B3B3B3[All-Time] &#B3B3B3[Monthly] &#55FF55[Daily]'
+    height: 0.26
+  actions:
+    LEFT:
+    - PREV_PAGE
+    RIGHT:
+    - NEXT_PAGE

@@ -1,0 +1,410 @@
+panels:
+  # ==================================================
+  # TEXT MODIFIERS SHOP
+  # ==================================================
+  shop_chatcolors_modifiers:
+    perm: default
+    rows: 4
+    title: '&8Text Modifiers'
+    empty: BLACK_STAINED_GLASS_PANE
+    item:
+      # DECORATION - Top Row
+      '0':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '1':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '2':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '3':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '4':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '5':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '6':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '7':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '8':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # DECORATION - Bottom Row
+      '27':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '28':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '29':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '30':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '32':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '33':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '34':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '35':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # BACK BUTTON
+      '31':
+        material: ARROW
+        stack: 1
+        name: '&#4da6ff← Back to Colors'
+        lore:
+          - '&8Return to categories'
+          - ''
+          - '&#4da6ffNavigation'
+          - '&fGo back to &#5eb0ffchat&f &#6fbaffcolors&f category menu.'
+          - '&fBrowse &#5eb0ffother&f &#6fbaffcolor&f categories available.'
+          - ''
+          - '&#4da6ff➥ &#5eb0ffClick &#6fbaffto &#80c4ffgo &#91ceffback'
+        commands:
+          - sound= UI_BUTTON_CLICK 1.0 1.0
+          - cp shop_chatcolors
+
+      # ==================== ROW 2: TEXT MODIFIERS ====================
+
+      # BOLD - 2000
+      '11':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Bold Modifier'
+        lore:
+          - '&8Rare text modifier'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_2000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &62000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &62000 &7coins! You need &6$%math_2000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.modifier.bold'
+          material: IRON_BLOCK
+          stack: 1
+          name: '&#00ff88✓ Bold Modifier'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this bold modifier.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '1999'
+          material: IRON_INGOT
+          stack: 1
+          name: '&#ffaa00🔨 &lBold Modifier'
+          lore:
+            - '&8Rare text modifier'
+            - ''
+            - '&#ffaa00Modifier Preview'
+            - '&fMake text &lbold&f and &#ffb519strong&f for emphasis.'
+            - '&fStand out with &#ffc033thick&f &#ffcc4dimpactful&f text formatting.'
+            - ''
+            - '&#ffd700💰 Price: &62000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ffaa00➥ &#ffb519Click &#ffc033to &#ffcc4dpurchase &#ffd766modifier'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 2000
+            - console= lp user %cp-player-name% permission set chatcolor.modifier.bold
+            - msg= &a&l[Shop] &7Purchased &lBold Modifier&7! -2000 coins
+            - cpc
+
+      # ITALIC - 1500
+      '12':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Italic Modifier'
+        lore:
+          - '&8Uncommon text modifier'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_1500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &61500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &61500 &7coins! You need &6$%math_1500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.modifier.italic'
+          material: BOOK
+          stack: 1
+          name: '&#00ff88✓ Italic Modifier'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this italic modifier.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '1499'
+          material: WRITABLE_BOOK
+          stack: 1
+          name: '&#9999ff📖 &oItalic Modifier'
+          lore:
+            - '&8Uncommon text modifier'
+            - ''
+            - '&#9999ffModifier Preview'
+            - '&fMake text &oslanted&f for &#a3a3ffelegant&f stylish emphasis.'
+            - '&fAdd subtle &#adadffitalic&f &#b8b8ffflair&f to your messages.'
+            - ''
+            - '&#ffd700💰 Price: &61500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#9999ff➥ &#a3a3ffClick &#adadffto &#b8b8ffpurchase &#c2c2ffmodifier'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 1500
+            - console= lp user %cp-player-name% permission set chatcolor.modifier.italic
+            - msg= &a&l[Shop] &7Purchased &oItalic Modifier&7! -1500 coins
+            - cpc
+
+      # UNDERLINED - 1800
+      '13':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Underlined Modifier'
+        lore:
+          - '&8Uncommon text modifier'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_1800-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &61800 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &61800 &7coins! You need &6$%math_1800-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.modifier.underlined'
+          material: STRING
+          stack: 1
+          name: '&#00ff88✓ Underlined Modifier'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this underlined modifier.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '1799'
+          material: LEAD
+          stack: 1
+          name: '&#00aaaa✏ &nUnderlined Modifier'
+          lore:
+            - '&8Uncommon text modifier'
+            - ''
+            - '&#00aaaaModifier Preview'
+            - '&fMake text &nunderlined&f for &#19b3b3clear&f emphasis styling.'
+            - '&fHighlight important &#33bcbcwords&f with &#4dc6c6distinctive&f underlines.'
+            - ''
+            - '&#ffd700💰 Price: &61800 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#00aaaa➥ &#19b3b3Click &#33bcbcto &#4dc6c6purchase &#66cfcfmodifier'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 1800
+            - console= lp user %cp-player-name% permission set chatcolor.modifier.underlined
+            - msg= &a&l[Shop] &7Purchased &nUnderlined Modifier&7! -1800 coins
+            - cpc
+
+      # STRIKETHROUGH - 2500
+      '14':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Strikethrough Modifier'
+        lore:
+          - '&8Epic text modifier'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_2500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &62500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &62500 &7coins! You need &6$%math_2500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.modifier.strikethrough'
+          material: BARRIER
+          stack: 1
+          name: '&#00ff88✓ Strikethrough Modifier'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this strikethrough modifier.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2499'
+          material: SHEARS
+          stack: 1
+          name: '&#ff5555✂ &mStrikethrough Modifier'
+          lore:
+            - '&8Epic text modifier'
+            - ''
+            - '&#ff5555Modifier Preview'
+            - '&fMake text &mcrossed out&f with &#ff6666striking&f line effect.'
+            - '&fShow changes or &#ff7777corrections&f with &#ff8888unique&f crossed styling.'
+            - ''
+            - '&#ffd700💰 Price: &62500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ff5555➥ &#ff6666Click &#ff7777to &#ff8888purchase &#ff9999modifier'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 2500
+            - console= lp user %cp-player-name% permission set chatcolor.modifier.strikethrough
+            - msg= &a&l[Shop] &7Purchased &mStrikethrough Modifier&7! -2500 coins
+            - cpc
+
+      # OBFUSCATED - 5000
+      '15':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Obfuscated Modifier'
+        lore:
+          - '&8Legendary text modifier'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_5000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &65000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &65000 &7coins! You need &6$%math_5000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.modifier.obfuscated'
+          material: DRAGON_EGG
+          stack: 1
+          name: '&#00ff88✓ Obfuscated Modifier'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this obfuscated modifier.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '4999'
+          material: ENDER_EYE
+          stack: 1
+          name: '&#9900ff✨ &kObfuscated Modifier'
+          lore:
+            - '&8Legendary text modifier'
+            - ''
+            - '&#9900ffModifier Preview'
+            - '&fMake text &kanimated random&f with &#aa19ffmagical&f scrambling effect.'
+            - '&fCreate mysterious &#bb33ffglitchy&f &#cc4cffenchanted&f dynamic text style.'
+            - ''
+            - '&#ffd700💰 Price: &65000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#9900ff➥ &#aa19ffClick &#bb33ffto &#cc4cffpurchase &#dd66ffmodifier'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 5000
+            - console= lp user %cp-player-name% permission set chatcolor.modifier.obfuscated
+            - msg= &a&l[Shop] &7Purchased &kObfuscated Modifier&7! -5000 coins
+            - cpc
