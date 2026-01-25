@@ -1,13 +1,7 @@
 ======================================
    BedWars 1.20.4 Setup
-   Modern Minigame Series
+   Project MINE
 ======================================
-
-Thank you for purchasing my BedWars 1.20.4 setup,
-part of the Modern Minigame Series!
-
-This setup is designed to be modern, clean, and
-easy to customize while remaining performance-friendly.
 
 --------------------------------------
 BEFORE STARTING YOUR SERVER
@@ -20,18 +14,6 @@ BEFORE STARTING YOUR SERVER
    - Alternative: Paper → https://serverjars.com
 
 3. Place the server jar in your server root directory.
-
---------------------------------------
-DEPENDENCIES
---------------------------------------
-
-- TAB → https://github.com/NEZNAMY/TAB
-- Citizens2 → https://ci.citizensnpcs.co/job/Citizens2/3382/
-
-Note:
-FancyNPCs is used as the primary NPC system.
-Citizens2 is included only to support the
-BedWars1058 cosmetics plugin.
 
 --------------------------------------
 THINGS TO EDIT / CUSTOMIZE
@@ -100,24 +82,3 @@ Only the most important plugins are listed here:
 - TAB → Scoreboard & tablist
 - CyberLevels → Battle Pass system
 
---------------------------------------
-SUPPORT
---------------------------------------
-
-For support or if you face any issues,
-please join our Discord:
-https://discord.gg/5aysHK6fw6
-
-Please open a ticket for assistance.
-I do not entertain low-rated reviews for
-issues that can be easily fixed by
-contacting me first.
-
-I am always available and happy to help
-resolve any problems if you open a ticket
-instead of leaving a negative review.
-
-Thank you for your support and enjoy
-your BedWars setup!
-
---------------------------------------
