@@ -1,0 +1,25 @@
+Owner:
+  tabprefix: '&0&l[&a&lOwner&0&l] &a'
+  tagprefix: '&2&lOwner &a'
+Admin:
+  tabprefix: '&0&l[&4&lAdmin&0&l] &1'
+  tagprefix: '&4&lAdmin &a'
+Player:
+  tabprefix: '&0&l[&7&lPlayer&0&l] &3'
+  tagprefix: '&2&lPlayer &3'
+example_group:
+  header:
+  - This is an example of per-group header/footer
+  footer:
+  - applied to a group
+_DEFAULT_:
+  tabprefix: '%condition:rankOrTeam%'
+  tagprefix: '%condition:rankOrTeam%'
+  customtabname: '%essentials_nickname%'
+  tabsuffix: '%luckperms-suffix%'
+  tagsuffix: '%luckperms-suffix%'
+per-world:
+  world1:
+    Owner:
+      tabprefix: '&0&l[&a&lOwner&0&l] &a'
+      tagprefix: '&2&lOwner &a'

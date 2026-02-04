@@ -1,0 +1,159 @@
+location: bwlobby:521.500:60.000:522.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+
+pages:
+- lines:
+  - content: '&#FF5555&l⏵ LEADERBOARD ⏴'
+    height: 0.3
+  - content: '&#AAAAAA(&oTop 10 players&#AAAAAA)'
+    height: 0.26
+  - content: ''
+    height: 0.12
+  - content: '&#FF9999Kills &#AAAAAA(&oAll-Time&#AAAAAA)'
+    height: 0.28
+  - content: ''
+    height: 0.12
+  - content: '&#FF5555 1.&r &f%ajlb_lb_bw1058_stats_total_kills_1_alltime_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_1_alltime_value%'
+    height: 0.3
+  - content: '&#FF5555 2.&r &f%ajlb_lb_bw1058_stats_total_kills_2_alltime_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_2_alltime_value%'
+    height: 0.3
+  - content: '&#FF5555 3.&r &f%ajlb_lb_bw1058_stats_total_kills_3_alltime_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_3_alltime_value%'
+    height: 0.3
+  - content: '&#FF5555 4.&r &f%ajlb_lb_bw1058_stats_total_kills_4_alltime_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_4_alltime_value%'
+    height: 0.3
+  - content: '&#FF5555 5.&r &f%ajlb_lb_bw1058_stats_total_kills_5_alltime_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_5_alltime_value%'
+    height: 0.3
+  - content: '&#FF5555 6.&r &f%ajlb_lb_bw1058_stats_total_kills_6_alltime_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_6_alltime_value%'
+    height: 0.3
+  - content: '&#FF5555 7.&r &f%ajlb_lb_bw1058_stats_total_kills_7_alltime_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_7_alltime_value%'
+    height: 0.3
+  - content: '&#FF5555 8.&r &f%ajlb_lb_bw1058_stats_total_kills_8_alltime_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_8_alltime_value%'
+    height: 0.3
+  - content: '&#FF5555 9.&r &f%ajlb_lb_bw1058_stats_total_kills_9_alltime_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_9_alltime_value%'
+    height: 0.3
+  - content: '&#FF5555 10.&r &f%ajlb_lb_bw1058_stats_total_kills_10_alltime_name%
+      &#AAAAAA→ &#FF9999%ajlb_lb_bw1058_stats_total_kills_10_alltime_value%'
+    height: 0.3
+  - content: ''
+    height: 0.12
+  - content: '&#FF5555[All-Time] &#B3B3B3[Monthly] &#B3B3B3[Daily]'
+    height: 0.26
+  actions:
+    LEFT:
+    - PREV_PAGE
+    RIGHT:
+    - NEXT_PAGE
+- lines:
+  - content: '&#FF5555&l⏵ LEADERBOARD ⏴'
+    height: 0.3
+  - content: '&#AAAAAA(&oTop 10 players&#AAAAAA)'
+    height: 0.26
+  - content: ''
+    height: 0.12
+  - content: '&#FF9999Kills &#AAAAAA(&oMonthly&#AAAAAA)'
+    height: 0.28
+  - content: ''
+    height: 0.12
+  - content: '&#FF5555 1.&r &f%ajlb_lb_bw1058_stats_total_kills_1_monthly_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_1_monthly_value%'
+    height: 0.3
+  - content: '&#FF5555 2.&r &f%ajlb_lb_bw1058_stats_total_kills_2_monthly_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_2_monthly_value%'
+    height: 0.3
+  - content: '&#FF5555 3.&r &f%ajlb_lb_bw1058_stats_total_kills_3_monthly_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_3_monthly_value%'
+    height: 0.3
+  - content: '&#FF5555 4.&r &f%ajlb_lb_bw1058_stats_total_kills_4_monthly_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_4_monthly_value%'
+    height: 0.3
+  - content: '&#FF5555 5.&r &f%ajlb_lb_bw1058_stats_total_kills_5_monthly_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_5_monthly_value%'
+    height: 0.3
+  - content: '&#FF5555 6.&r &f%ajlb_lb_bw1058_stats_total_kills_6_monthly_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_6_monthly_value%'
+    height: 0.3
+  - content: '&#FF5555 7.&r &f%ajlb_lb_bw1058_stats_total_kills_7_monthly_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_7_monthly_value%'
+    height: 0.3
+  - content: '&#FF5555 8.&r &f%ajlb_lb_bw1058_stats_total_kills_8_monthly_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_8_monthly_value%'
+    height: 0.3
+  - content: '&#FF5555 9.&r &f%ajlb_lb_bw1058_stats_total_kills_9_monthly_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_9_monthly_value%'
+    height: 0.3
+  - content: '&#FF5555 10.&r &f%ajlb_lb_bw1058_stats_total_kills_10_monthly_name%
+      &#AAAAAA→ &#FF9999%ajlb_lb_bw1058_stats_total_kills_10_monthly_value%'
+    height: 0.3
+  - content: ''
+    height: 0.12
+  - content: '&#B3B3B3[All-Time] &#FF5555[Monthly] &#B3B3B3[Daily]'
+    height: 0.26
+  actions:
+    LEFT:
+    - PREV_PAGE
+    RIGHT:
+    - NEXT_PAGE
+- lines:
+  - content: '&#FF5555&l⏵ LEADERBOARD ⏴'
+    height: 0.3
+  - content: '&#AAAAAA(&oTop 10 players&#AAAAAA)'
+    height: 0.26
+  - content: ''
+    height: 0.12
+  - content: '&#FF9999Kills &#AAAAAA(&oDaily&#AAAAAA)'
+    height: 0.28
+  - content: ''
+    height: 0.12
+  - content: '&#FF5555 1.&r &f%ajlb_lb_bw1058_stats_total_kills_1_daily_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_1_daily_value%'
+    height: 0.3
+  - content: '&#FF5555 2.&r &f%ajlb_lb_bw1058_stats_total_kills_2_daily_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_2_daily_value%'
+    height: 0.3
+  - content: '&#FF5555 3.&r &f%ajlb_lb_bw1058_stats_total_kills_3_daily_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_3_daily_value%'
+    height: 0.3
+  - content: '&#FF5555 4.&r &f%ajlb_lb_bw1058_stats_total_kills_4_daily_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_4_daily_value%'
+    height: 0.3
+  - content: '&#FF5555 5.&r &f%ajlb_lb_bw1058_stats_total_kills_5_daily_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_5_daily_value%'
+    height: 0.3
+  - content: '&#FF5555 6.&r &f%ajlb_lb_bw1058_stats_total_kills_6_daily_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_6_daily_value%'
+    height: 0.3
+  - content: '&#FF5555 7.&r &f%ajlb_lb_bw1058_stats_total_kills_7_daily_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_7_daily_value%'
+    height: 0.3
+  - content: '&#FF5555 8.&r &f%ajlb_lb_bw1058_stats_total_kills_8_daily_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_8_daily_value%'
+    height: 0.3
+  - content: '&#FF5555 9.&r &f%ajlb_lb_bw1058_stats_total_kills_9_daily_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_9_daily_value%'
+    height: 0.3
+  - content: '&#FF5555 10.&r &f%ajlb_lb_bw1058_stats_total_kills_10_daily_name% &#AAAAAA→
+      &#FF9999%ajlb_lb_bw1058_stats_total_kills_10_daily_value%'
+    height: 0.3
+  - content: ''
+    height: 0.12
+  - content: '&#B3B3B3[All-Time] &#B3B3B3[Monthly] &#FF5555[Daily]'
+    height: 0.26
+  actions:
+    LEFT:
+    - PREV_PAGE
+    RIGHT:
+    - NEXT_PAGE

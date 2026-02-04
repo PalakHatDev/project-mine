@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 122.172.81.106
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1762028482862
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1765819886935
+  login: 1765819633937
+money: '6200'
+last-account-name: GreenArrow99
+logoutlocation:
+  world: 79b4ae4d-dbc4-4ba4-9779-4416fe3d7ca5
+  world-name: bwlobby
+  x: 486.9307800670471
+  y: 55.0
+  z: 521.4644283794845
+  yaw: 40.3670654296875
+  pitch: 10.820685386657715
+lastlocation:
+  world: 79b4ae4d-dbc4-4ba4-9779-4416fe3d7ca5
+  world-name: bwlobby
+  x: 0.0
+  y: 11.0
+  z: 58.0
+  yaw: 0.0
+  pitch: 0.0
+nickname: Dream

@@ -1,0 +1,797 @@
+panels:
+# ==================================================
+  # PLAYER GLOWS SHOP - With proper math placeholders
+  # ==================================================
+  shop_glows:
+    perm: default
+    rows: 6
+    title: '&8Player Glows Shop'
+    empty: BLACK_STAINED_GLASS_PANE
+    item:
+      # DECORATION - Top Row
+      '0':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '1':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '2':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '3':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '4':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '5':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '6':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '7':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '8':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # DECORATION - Bottom Row
+      '45':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '46':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '47':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '48':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '50':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '51':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '52':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '53':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # BACK BUTTON
+      '49':
+        material: ARROW
+        stack: 1
+        name: '&#4da6ff← Back to Shop'
+        lore:
+          - '&8Return to main shop'
+          - ''
+          - '&#4da6ffNavigation'
+          - '&fGo back to &#5eb0ffmain&f &#6fbaffshop&f menu.'
+          - '&fBrowse &#5eb0ffother&f &#6fbaffcosmetic&f categories available.'
+          - ''
+          - '&#4da6ff➥ &#5eb0ffClick &#6fbaffto &#80c4ffgo &#91ceffback'
+        commands:
+          - sound= UI_BUTTON_CLICK 1.0 1.0
+          - cp shop
+
+      # ==================== ROW 2: COMMON GLOWS (CENTERED) ====================
+
+      # WHITE GLOW - 1000
+      '11':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ White Glow'
+        lore:
+          - '&8Common glow effect'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_1000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &61000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop]
+          - "msg= &r"
+          - msg= &7You don't have enough coins!
+          - msg= &7Required: &61000 coins
+          - msg= &7Your balance: &6%vault_eco_balance_formatted% coins
+          - msg= &7You need &6$%math_1000-{vault_eco_balance}% more coins&7!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'fancyglow.white'
+          material: BONE_MEAL
+          stack: 1
+          name: '&#00ff88✓ White Glow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this white glow.'
+            - '&fUse the &#4dffa2glow&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7You already own this item!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '999'
+          material: WHITE_DYE
+          stack: 1
+          name: '&#ffffff✨ White Glow'
+          lore:
+            - '&8Common glow effect'
+            - ''
+            - '&#ffffffGlow Preview'
+            - '&fClean and &#f2f2f2simple&f white outline effect.'
+            - '&fStand out with &#e6e6e6minimal&f &#d9d9d9bright&f visibility.'
+            - ''
+            - '&#ffd700💰 Price: &61000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ffffff➥ &#f2f2f2Click &#e6e6e6to &#d9d9d9purchase &#ccccccglow'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 1000
+            - console= lp user %cp-player-name% permission set fancyglow.white
+            - msg= &a&l[Shop]
+            - "msg= &r"
+            - msg= &7You purchased &fWhite Glow&7!
+            - msg= &7-1000 coins
+            - msg= &7Use &a/glow &7to equip it!
+            - cpc
+
+      # GRAY GLOW - 1250
+      '12':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Gray Glow'
+        lore:
+          - '&8Uncommon glow effect'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_1250-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &61250 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &61250 &7coins! You need &6$%math_1250-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'fancyglow.gray'
+          material: LIGHT_GRAY_DYE
+          stack: 1
+          name: '&#00ff88✓ Gray Glow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this gray glow.'
+            - '&fUse the &#4dffa2glow&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '1249'
+          material: GRAY_DYE
+          stack: 1
+          name: '&#808080✨ Gray Glow'
+          lore:
+            - '&8Uncommon glow effect'
+            - ''
+            - '&#808080Glow Preview'
+            - '&fSubtle and &#8c8c8cdark&f gray outline effect.'
+            - '&fPerfect for &#999999sneaky&f players who &#a6a6a6lurk&f around.'
+            - ''
+            - '&#ffd700💰 Price: &61250 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#808080➥ &#8c8c8cClick &#999999to &#a6a6a6purchase &#b3b3b3glow'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 1250
+            - console= lp user %cp-player-name% permission set fancyglow.gray
+            - msg= &a&l[Shop] &7Purchased &7Gray Glow&7! -1250 coins
+            - cpc
+
+      # GREEN GLOW - 1500
+      '13':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Green Glow'
+        lore:
+          - '&8Uncommon glow effect'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_1500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &61500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &61500 &7coins! You need &6$%math_1500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'fancyglow.green'
+          material: EMERALD
+          stack: 1
+          name: '&#00ff88✓ Green Glow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this green glow.'
+            - '&fUse the &#4dffa2glow&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '1499'
+          material: LIME_DYE
+          stack: 1
+          name: '&#00ff00✨ Green Glow'
+          lore:
+            - '&8Uncommon glow effect'
+            - ''
+            - '&#00ff00Glow Preview'
+            - '&fVibrant and &#19ff19fresh&f green outline effect.'
+            - '&fShow your &#33ff33nature&f vibes and energy off.'
+            - ''
+            - '&#ffd700💰 Price: &61500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#00ff00➥ &#19ff19Click &#33ff33to &#4dff4dpurchase &#66ff66glow'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 1500
+            - console= lp user %cp-player-name% permission set fancyglow.green
+            - msg= &a&l[Shop] &7Purchased &aGreen Glow&7! -1500 coins
+            - cpc
+
+      # AQUA GLOW - 2000
+      '14':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Aqua Glow'
+        lore:
+          - '&8Rare glow effect'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_2000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &62000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &62000 &7coins! You need &6$%math_2000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'fancyglow.aqua'
+          material: DIAMOND
+          stack: 1
+          name: '&#00ff88✓ Aqua Glow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this aqua glow.'
+            - '&fUse the &#4dffa2glow&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '1999'
+          material: CYAN_DYE
+          stack: 1
+          name: '&#00ffff✨ Aqua Glow'
+          lore:
+            - '&8Rare glow effect'
+            - ''
+            - '&#00ffffGlow Preview'
+            - '&fCool and &#19ffffrefreshing&f aqua outline effect.'
+            - '&fDive into &#33ffffocean&f vibes with &#4dffffcyan&f style.'
+            - ''
+            - '&#ffd700💰 Price: &62000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#00ffff➥ &#19ffffClick &#33ffffto &#4dffffpurchase &#66ffffglow'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 2000
+            - console= lp user %cp-player-name% permission set fancyglow.aqua
+            - msg= &a&l[Shop] &7Purchased &bAqua Glow&7! -2000 coins
+            - cpc
+
+      # RED GLOW - 2500
+      '15':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Red Glow'
+        lore:
+          - '&8Rare glow effect'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_2500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &62500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &62500 &7coins! You need &6$%math_2500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'fancyglow.red'
+          material: REDSTONE_BLOCK
+          stack: 1
+          name: '&#00ff88✓ Red Glow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this red glow.'
+            - '&fUse the &#4dffa2glow&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2499'
+          material: RED_DYE
+          stack: 1
+          name: '&#ff0000✨ Red Glow'
+          lore:
+            - '&8Rare glow effect'
+            - ''
+            - '&#ff0000Glow Preview'
+            - '&fBold and &#ff1919intense&f red outline effect.'
+            - '&fCommand attention with &#ff3333fierce&f &#ff4d4dcrimson&f power.'
+            - ''
+            - '&#ffd700💰 Price: &62500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ff0000➥ &#ff1919Click &#ff3333to &#ff4d4dpurchase &#ff6666glow'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 2500
+            - console= lp user %cp-player-name% permission set fancyglow.red
+            - msg= &a&l[Shop] &7Purchased &cRed Glow&7! -2500 coins
+            - cpc
+
+      # ==================== ROW 3: EPIC GLOWS (CENTERED) ====================
+
+      # GOLD GLOW - 3000
+      '21':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Gold Glow'
+        lore:
+          - '&8Epic glow effect'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_3000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &63000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &63000 &7coins! You need &6$%math_3000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'fancyglow.gold'
+          material: GOLD_BLOCK
+          stack: 1
+          name: '&#00ff88✓ Gold Glow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this gold glow.'
+            - '&fUse the &#4dffa2glow&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2999'
+          material: ORANGE_DYE
+          stack: 1
+          name: '&#ffaa00✨ Gold Glow'
+          lore:
+            - '&8Epic glow effect'
+            - ''
+            - '&#ffaa00Glow Preview'
+            - '&fLuxurious and &#ffb519shimmering&f gold outline effect.'
+            - '&fFlaunt your &#ffc033wealth&f with stunning &#ffcc4dgolden&f radiance.'
+            - ''
+            - '&#ffd700💰 Price: &63000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ffaa00➥ &#ffb519Click &#ffc033to &#ffcc4dpurchase &#ffd766glow'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 3000
+            - console= lp user %cp-player-name% permission set fancyglow.gold
+            - msg= &a&l[Shop] &7Purchased &6Gold Glow&7! -3000 coins
+            - cpc
+
+      # PINK GLOW - 3500
+      '22':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Pink Glow'
+        lore:
+          - '&8Epic glow effect'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_3500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &63500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &63500 &7coins! You need &6$%math_3500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'fancyglow.light_purple'
+          material: AMETHYST_SHARD
+          stack: 1
+          name: '&#00ff88✓ Pink Glow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this pink glow.'
+            - '&fUse the &#4dffa2glow&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '3499'
+          material: PINK_DYE
+          stack: 1
+          name: '&#ff88ff✨ Pink Glow'
+          lore:
+            - '&8Epic glow effect'
+            - ''
+            - '&#ff88ffGlow Preview'
+            - '&fStylish and &#ff99ffvibrant&f pink outline effect.'
+            - '&fExpress yourself with &#ffaafffffabulous&f &#ffbbffmagenta&f flair.'
+            - ''
+            - '&#ffd700💰 Price: &63500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ff88ff➥ &#ff99ffClick &#ffaaffto &#ffbbffpurchase &#ffccffglow'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 3500
+            - console= lp user %cp-player-name% permission set fancyglow.light_purple
+            - msg= &a&l[Shop] &7Purchased &dPink Glow&7! -3500 coins
+            - cpc
+
+      # DARK RED GLOW - 4000
+      '23':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Dark Red Glow'
+        lore:
+          - '&8Epic glow effect'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_4000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &64000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &64000 &7coins! You need &6$%math_4000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'fancyglow.dark_red'
+          material: RED_NETHER_BRICKS
+          stack: 1
+          name: '&#00ff88✓ Dark Red Glow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this dark red glow.'
+            - '&fUse the &#4dffa2glow&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '3999'
+          material: RED_CONCRETE
+          stack: 1
+          name: '&#990000✨ Dark Red Glow'
+          lore:
+            - '&8Epic glow effect'
+            - ''
+            - '&#990000Glow Preview'
+            - '&fMenacing and &#aa1919powerful&f dark red effect.'
+            - '&fInstill fear with &#bb3333crimson&f blood &#cc4c4cred&f power.'
+            - ''
+            - '&#ffd700💰 Price: &64000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#990000➥ &#aa1919Click &#bb3333to &#cc4c4cpurchase &#dd6666glow'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 4000
+            - console= lp user %cp-player-name% permission set fancyglow.dark_red
+            - msg= &a&l[Shop] &7Purchased &4Dark Red Glow&7! -4000 coins
+            - cpc
+
+      # ==================== ROW 4: LEGENDARY GLOW (CENTERED) ====================
+
+      # PURPLE GLOW - 5000
+      '31':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Purple Glow'
+        lore:
+          - '&8Legendary glow effect'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_5000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &65000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &65000 &7coins! You need &6$%math_5000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'fancyglow.dark_purple'
+          material: PURPLE_GLAZED_TERRACOTTA
+          stack: 1
+          name: '&#00ff88✓ Purple Glow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this purple glow.'
+            - '&fUse the &#4dffa2glow&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '4999'
+          material: PURPLE_DYE
+          stack: 1
+          name: '&#9900ff✨ Purple Glow'
+          lore:
+            - '&8Legendary glow effect'
+            - ''
+            - '&#9900ffGlow Preview'
+            - '&fRoyal and &#aa19ffmajestic&f purple outline effect.'
+            - '&fRule with &#bb33ffimperial&f violet &#cc4cffsupreme&f elegance.'
+            - ''
+            - '&#ffd700💰 Price: &65000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#9900ff➥ &#aa19ffClick &#bb33ffto &#cc4cffpurchase &#dd66ffglow'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 5000
+            - console= lp user %cp-player-name% permission set fancyglow.dark_purple
+            - msg= &a&l[Shop] &7Purchased &5Purple Glow&7! -5000 coins
+            - cpc
+
+      # ==================== ROW 5: MYTHIC SPECIAL GLOWS ====================
+
+      # RAINBOW GLOW - 7000
+      '38':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Rainbow Glow'
+        lore:
+          - '&8Mythic glow effect'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_7000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &67000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &67000 &7coins! You need &6$%math_7000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'fancyglow.rainbow'
+          material: PRISMARINE_SHARD
+          stack: 1
+          name: '&#00ff88✓ Rainbow Glow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this rainbow glow.'
+            - '&fUse the &#4dffa2glow&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '6999'
+          material: PRISMARINE_CRYSTALS
+          stack: 1
+          name: '&#ff0000R&#ff7700a&#ffff00i&#00ff00n&#0000ffb&#9900ffo&#ff00ffw ✨'
+          lore:
+            - '&8Mythic glow effect'
+            - ''
+            - '&#ff0000G&#ff7700l&#ffff00o&#00ff00w &#0000ffP&#9900ffr&#ff00ffe&#ff00ffv&#ff00ffi&#ff00ffe&#ff00ffw'
+            - '&fMulticolor cycling &#ff7700rainbow&f outline that changes constantly.'
+            - '&fA mesmerizing &#00ff00spectacle&f that &#0000ffcaptures&f all attention.'
+            - ''
+            - '&#ffd700💰 Price: &67000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ff0000➥ &#ff7700C&#ffff00l&#00ff00i&#0000ffc&#9900ffk &#ff00fft&#ff00ffo &#ff00ffp&#ff00ffu&#ff00ffr&#ff00ffc&#ff00ffh&#ff00ffa&#ff00ffs&#ff00ffe'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 7000
+            - console= lp user %cp-player-name% permission set fancyglow.rainbow
+            - msg= &a&l[Shop] &7Purchased &cR&6a&ei&an&bb&do&5w Glow&7! -7000 coins
+            - cpc
+
+      # FLASHING GLOW - 7500
+      '42':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Flashing Glow'
+        lore:
+          - '&8Mythic glow effect'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_7500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &67500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &67500 &7coins! You need &6$%math_7500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'fancyglow.flashing'
+          material: END_CRYSTAL
+          stack: 1
+          name: '&#00ff88✓ Flashing Glow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this flashing glow.'
+            - '&fUse the &#4dffa2glow&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '7499'
+          material: BEACON
+          stack: 1
+          name: '&#ffff00⚡ Flashing Glow'
+          lore:
+            - '&8Mythic glow effect'
+            - ''
+            - '&#ffff00Glow Preview'
+            - '&fAnimated pulsing &#ffff33flashing&f outline for maximum visibility.'
+            - '&fThe ultimate &#ffff66flex&f to &#ffff99show&f dominance and prestige.'
+            - ''
+            - '&#ffd700💰 Price: &67500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ffff00➥ &#ffff33Click &#ffff66to &#ffff99purchase &#ffffccglow'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 7500
+            - console= lp user %cp-player-name% permission set fancyglow.flashing
+            - msg= &a&l[Shop] &7Purchased &eFlashing Glow&7! -7500 coins
+            - cpc

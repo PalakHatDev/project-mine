@@ -1,0 +1,240 @@
+# BedWars1058-MapSelector v1.5.0 made by [itz_leoo].
+# Dependencies: [].
+# Soft Dependencies: [BedWarsProxy, BedWars1058, PlaceholderAPI].
+# Read the wiki: https://leo18bernese.gitbook.io/bedwars1058-mapselector/
+# Join my discord for support: https://pixelstudios.dev/discord
+# Storage methods: MySQL / SQLite.
+
+map-selector:
+  debug: false
+  update-checker: true
+  storage: SQLite
+  last-date: 2
+  messages:
+    open:
+      group-doesnt-exists: '&cThis group doesn''t exists'
+      missing: '&cUse: /bwmenu <group>'
+      missing2: '&cUse: /bwmap <group>'
+    reload:
+      success: '&aConfiguration reloaded!'
+    reset-uses:
+      missing: '&cUse: /bwselector resetuses <player>'
+      not-found: '&cPlayer not found!'
+      success: '&aReset uses of {player}!'
+    set-uses:
+      missing: '&cUse: /bwselector setuses <player> <uses>'
+      not-found: '&cPlayer not found!'
+      success: '&aSet uses of {player} to {uses}!'
+    limit-reached: '&cYou''ve reached your limit of daily map selections today!'
+    no-favorites-maps: '&cYou don''t have any favorite maps'
+    no-maps: '&cThere aren''t any available arenas of this group'
+    not-party-leader: '&cYou can''t join arenas because your aren''t the leader of
+      your party'
+  selections:
+    permission: bwselector.selector
+    unlimited-message: Unlimited
+    selections:
+      default:
+        permission: bwselector.default
+        daily-uses: 3
+        unlimited: false
+      mvp+:
+        permission: bwselector.mvp+
+        daily-uses: 0
+        unlimited: true
+      admin:
+        permission: bwselector.admin
+        daily-uses: 0
+        unlimited: true
+  menus:
+    bedwars-menu:
+      title: '&8Play Bed Wars '
+      slots: 36
+      items:
+        join-random:
+          material: BED_BLOCK:14
+          slot: 12
+          name: '&#ff4d4d🛏 Bed Wars {groupName}'
+          lore:
+          - '&8Quick Join Option'
+          - ''
+          - '&#ff4d4dMode Info'
+          - '&fPlay &#ff4d4dBedWars&f join &#ff4d4d{groupName}&f.'
+          - '&fCurrently &#ff4d4d%bw1058_group_count_{groupName}%&f players &#ff4d4donline&f.'
+          - ''
+          - ' &#ff4d4d➤ Click to join now'
+        
+        
+        map-selector:
+          material: SIGN_POST
+          slot: 14
+          name: '&#ff66cc📜 Map Selector ({groupName})'
+          lore:
+          - '&8Choose Your Map'
+          - ''
+          - '&#ff66ccMode Info'
+          - '&fPick a &#ff66ccmap&f from &#ff66ccoptions&f.'
+          - '&fView &#ff66ccavailable&f games before &#ff66ccjoining&f.'
+          - ''
+          - ' &#ff66cc➤ Click to browse maps'
+        
+        close:
+          material: BARRIER
+          slot: 31
+          name: '&#ff3333❌ Close'
+          lore:
+          - '&8Exit Menu'
+          - ''
+          - '&#ff3333Action Info'
+          - '&fUse this to &#ff3333exit&f the menu.'
+          - '&fCloses the menu &#ff3333instantly&f.'
+          - ''
+          - ' &#ff3333➤ Click to close menu'
+        rejoin:
+          material: ENDER_PEARL
+          slot: 35
+          name: '&#00e6e6🌀 Rejoin'
+          lore:
+          - '&8Quick Return Option'
+          - ''
+          - '&#00e6e6Mode Info'
+          - '&fInstantly &#00e6e6rejoin&f your last &#00e6e6game&f.'
+          - '&fContinue without &#00e6e6waiting&f in lobbies.'
+          - ''
+          - ' &#00e6e6➤ Click to rejoin now'
+        practice:
+          material: BED_BLOCK:14
+          slot: 27
+          name: '&#1abc9c🎯 Practice'
+          lore:
+          - '&8Training Grounds'
+          - ''
+          - '&#1abc9cMode Info'
+          - '&fPractice &#1abc9cclutching&f and &#1abc9cbridging&f skills.'
+          - '&fSharpen your &#1abc9cPvP&f before real &#1abc9cmatches&f.'
+          - ''
+          - ' &#1abc9c➤ Click to view modes'
+    maps-menu:
+      title: '&8Bed Wars '
+      slots: 54
+      maps-slots: 10,11,12,13,14,15,16,19,20,21,22,23,24,25,28,29,30,31,32,33,34
+      items:
+        map:
+          material: PAPER
+          slot: 0
+          name: '&#ffaa00🗺 {mapName}'
+          lore:
+          - '&8{groupName}'
+          - ''
+          - '&#ffaa00Map Info'
+          - '&f&#ffaa00Available Games:&f {availableGames}'
+          - '&f&#ffaa00Times Joined:&f {timesJoined}'
+          - '&f&#ffaa00Selections:&f {selectionsType}'
+          - ''
+          - ' &#ffaa00➤ Click to play this map'
+          - ' &#ffaa00⭐ Right click to toggle favorite'
+        map-favorite:
+          material: EMPTY_MAP
+          slot: 0
+          name: '&#55ffff⭐ {mapName}'
+          lore:
+          - '&8{groupName}'
+          - ''
+          - '&#55ffffMap Info'
+          - '&f&#55ffffAvailable Games:&f {availableGames}'
+          - '&f&#55ffffTimes Joined:&f {timesJoined}'
+          - '&f&#55ffffSelections:&f {selectionsType}'
+          - ''
+          - ' &#55ffff➤ Click to play this map'
+          - ' &#55ffff➤ Right click to unfavorite'
+        
+        map-no-permissions-no-uses:
+          material: GUNPOWDER
+          slot: 0
+          name: '&#ff4d4d✘ {mapName}'
+          lore:
+          - '&8{groupName}'
+          - ''
+          - '&#ff4d4dMap Info'
+          - '&f&#ff4d4dAvailable Games:&f {availableGames}'
+          - '&f&#ff4d4dTimes Joined:&f {timesJoined}'
+          - '&f&#ff4d4dSelections:&f {selectionsType}'
+          - ''
+          - '&#ff4d4d✘ You lack the required rank'
+          - '&#ff4d4d✘ Or you hit daily limit'
+          - ''
+          - ' &#ff4d4d➤ Unlock access to play'
+        
+        random-map:
+          material: FIREWORK_ROCKET
+          slot: 39
+          name: '&#ffaa00🎲 Random Map'
+          lore:
+          - '&8{groupName}'
+          - ''
+          - '&#ffaa00Map Info'
+          - '&f&#ffaa00Selection Type:&f {selectionsType}'
+          - ''
+          - ' &#ffaa00➤ Click to play random'
+        
+        random-favourite:
+          material: DIAMOND
+          slot: 41
+          name: '&#ff66cc💎 Random Favourite'
+          lore:
+          - '&8Quick Pick Option'
+          - ''
+          - '&#ff66ccMap Info'
+          - '&fPlay from &#ff66ccfavorite&f maps &#ff66cclist&f.'
+          - '&fSelections &#ff66cctype&f: {selectionsType}'
+          - ''
+          - ' &#ff66cc➤ Click to play favorite'
+        
+        back:
+          material: ARROW
+          slot: 49
+          name: '&#aaaaaa⬅ Back'
+          lore:
+          - '&8Menu Navigation'
+          - ''
+          - '&#aaaaaaAction Info'
+          - '&fReturn to &#aaaaaaprevious&f selection &#aaaaaamenu&f.'
+          - ''
+          - ' &#aaaaaa➤ Click to go back'
+        
+        next-page:
+          material: ARROW
+          slot: 26
+          name: '&#55ff55➡ Next Page'
+          lore:
+          - '&8Menu Navigation'
+          - ''
+          - '&#55ff55Page Info'
+          - '&fOpen page &#55ff55{nextPage}&f for maps.'
+          - ''
+          - ' &#55ff55➤ Click to continue forward'
+        
+        previous-page:
+          material: ARROW
+          slot: 18
+          name: '&#ff5555⬅ Previous Page'
+          lore:
+          - '&8Menu Navigation'
+          - ''
+          - '&#ff5555Page Info'
+          - '&fReturn to page &#ff5555{previousPage}&f maps.'
+          - ''
+          - ' &#ff5555➤ Click to go back'
+        
+        book:
+          material: BOOK
+          slot: 53
+          name: '&#ffaa00📖 Map Selection'
+          lore:
+          - '&8Daily Selection Rules'
+          - ''
+          - '&#ffaa00Info'
+          - '&fEach day choose &#ffaa001&f map free.'
+          - '&fUnlock &#ffaa00unlimited&f picks with &#ffaa00MVP&c+&f.'
+          - ''
+          - ' &#ffaa00➤ Visit store.myserver.net'

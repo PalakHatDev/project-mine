@@ -1,0 +1,93 @@
+panels:
+  staff-guide:
+    perm: staffguide
+    rows: '5'
+    title: '&8Staff Guide'
+    empty: BLACK_STAINED_GLASS_PANE
+    commands:
+      - staffguide
+      - staff-guide
+      - staff-mod
+    item:
+      '11':
+        material: LIGHT_BLUE_SHULKER_BOX
+        stack: 1
+        name: '&#00ff00Helper Guide'
+        lore:
+          - ''
+          - '&#00ff00◆ CHAT MODERATION'
+          - '  &f/chat mute &7Silence a player'
+          - ''
+          - '&#00ff00◆ PLAYER MANAGEMENT'
+          - '  &f/kick &7Remove from server'
+          - '  &f/warn &7Issue a warning'
+          - '  &f/note &7Add player note'
+          - '  &f/check &7View player info'
+          - ''
+          - '&#00ff00⭐ Your starter rank'
+          - ''
+          - '&#00ff00🔓 Foundation of moderation'
+
+      '13':
+        material: PURPLE_SHULKER_BOX
+        stack: 1
+        name: '&#9933ffMod Guide'
+        lore:
+          - ''
+          - '&#9933ff◆ STAFF MODE'
+          - '  &f/staffmode &7Enter inspection'
+          - '  &f/vanish &7Hide from players'
+          - '  &f/invsee &7View inventories'
+          - '  &f/freeze &7Immobilize player'
+          - '  &f/fly &7Movement control'
+          - '  &f/s &7Teleport player to you'
+          - '  &f/staffchat &7Staff communication'
+          - '  &f/reports &7Manage reports'
+          - ''
+          - '&#9933ff◆ CHAT CONTROL'
+          - '  &f/chat clear &7Purge chat'
+          - ''
+          - '&#9933ff◆ PUNISHMENTS'
+          - '  &f/tempban &7Temporary ban'
+          - '  &f/mute &7Mute player'
+          - ''
+          - '&#9933ff◆ MANAGEMENT'
+          - '  &f/undo &7Revert actions'
+          - '  &f/history &7View logs'
+          - ''
+          - '&#9933ff⚔ Proper moderation'
+          - ''
+          - '&#9933ff🔓 Inherits Helper perms'
+
+      '15':
+        material: RED_SHULKER_BOX
+        stack: 1
+        name: '&#ff6b6bAdmin Guide'
+        lore:
+          - ''
+          - '&#ff6b6b◆ PERMANENT ACTIONS'
+          - '  &f/ban &7Permanent ban'
+          - '  &f/ipban &7IP ban'
+          - ''
+          - '&#ff6b6b◆ ADVANCED TOOLS'
+          - '  &f/unpunish &7Undo anything'
+          - '  &f/banlist &7View all bans'
+          - '  &f/systemprefs &7Config system'
+          - ''
+          - '&#ff6b6b👑 Full server authority'
+          - ''
+          - '&#ff6b6b🔓 Inherits Mod & Helper perms'
+
+      '31':
+        material: BARRIER
+        name: '&#ff3333❌ Close'
+        lore:
+          - '&8Exit Menu'
+          - ''
+          - '&#ff3333Action Info'
+          - '&fUse this to &#ff3333exit&f the menu.'
+          - '&fCloses the menu &#ff3333instantly&f.'
+          - ''
+          - ' &#ff3333➤ Click to close menu'
+        commands:
+          - cpc

@@ -1,0 +1,11 @@
+# Bedwars1058-LeaveDelay Addon for Bedwars1058 by Zuyte!
+# Documentation: https://zuyte.netlify.app/docs/Welcome
+
+# Bedwars1058-LeaveDelay Addon for Bedwars1058 by Zuyte!
+# Documentation: https://zuyte.netlify.app/docs/Welcome
+# start: '&a⏩ &fTeleporting to &alobby&f in 3 seconds &7(&oRight-click to cancel&7)'
+# cancel: '&c✘ &fTeleport &ccancelled&f.'
+start: '&x&0&0&f&f&f&f⏩ &x&f&f&f&f&f&fTeleporting to &x&0&0&f&f&0&0lobby &x&f&f&f&f&f&fin
+  3 seconds &7(&oRight-click to cancel&7)'
+cancel: '&x&f&f&0&0&0&0✘ &x&f&f&f&f&f&fTeleport &x&f&f&0&0&0&0cancelled&x&f&f&f&f&f&f.'
+

@@ -1,0 +1,156 @@
+# |------------------------------------------------------------------------
+# |                       CommandPanels Template File
+# |                          Shop Menu System - Main Shop
+# | https://www.spigotmc.org/resources/command-panels-custom-guis.67788/
+# |------------------------------------------------------------------------
+panels:
+  # ==================================================
+  # MAIN SHOP MENU
+  # ==================================================
+  shop:
+    perm: default
+    rows: 5
+    title: '&8Cosmetics Shop'
+    empty: BLACK_STAINED_GLASS_PANE
+    commands:
+      - shop
+      - store
+      - buy
+    item:
+      # DECORATION - Top Row
+      '0':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '1':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '2':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '3':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '4':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '5':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '6':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '7':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '8':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # DECORATION - Bottom Row
+      '36':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '37':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '38':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '39':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '41':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '42':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '43':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '44':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # PLAYER INFO - Balance Display
+      '40':
+        material: GOLD_INGOT
+        stack: 1
+        name: '&#ffd700💰 Your Balance'
+        lore:
+          - '&8Current coins display'
+          - ''
+          - '&#ffd700Balance Info'
+          - '&fYou currently have &#ffe14d%vault_eco_balance_formatted%&f &#ffe666coins&f available.'
+          - '&fEarn more through &#ffea80games&f, &#ffef99rewards&f, and passes.'
+          - ''
+          - '&#ffd700ℹ &#ffe14dCheck &#ffe666your &#ffea80current &#ffef99coin &#fff4b3balance'
+
+      # CHAT COLORS CATEGORY
+      '20':
+        material: NAME_TAG
+        stack: 1
+        name: '&#ffdd33💬 Chat Colors Shop'
+        lore:
+          - '&8Browse chat colors'
+          - ''
+          - '&#ffdd33Available Colors'
+          - '&fPurchase unique &#ffe14dchat&f &#ffe666colors&f to customize.'
+          - '&fMake your &#ffea80messages&f &#ffef99stand&f out from crowd.'
+          - ''
+          - '&#ffdd33➥ &#ffe14dClick &#ffe666to &#ffea80browse &#ffef99colors'
+        commands:
+          - sound= UI_BUTTON_CLICK 1.0 1.0
+          - cp shop_chatcolors
+
+      # PLAYER GLOWS CATEGORY
+      '22':
+        material: SPECTRAL_ARROW
+        stack: 1
+        name: '&#00ff88✨ Player Glows Shop'
+        lore:
+          - '&8Browse player glows'
+          - ''
+          - '&#00ff88Available Glows'
+          - '&fPurchase glowing &#19ff91effects&f &#33ff99to&f make yourself visible.'
+          - '&fShow off with &#4dffa2unique&f &#66ffaaoutline&f effects around you.'
+          - ''
+          - '&#00ff88➥ &#19ff91Click &#33ff99to &#4dffa2browse &#66ffaaglows'
+        commands:
+          - sound= UI_BUTTON_CLICK 1.0 1.0
+          - cp shop_glows
+
+      # BEDWARS COSMETICS LINK
+      '24':
+        material: RED_BED
+        stack: 1
+        name: '&#ffaa00🛏 Bedwars Cosmetics'
+        lore:
+          - '&8In-game customization'
+          - ''
+          - '&#ffaa00Game Cosmetics'
+          - '&fCustomize your &#ffb519Bedwars&f &#ffc033experience&f with unique items.'
+          - '&fUnlock through &#ffcc4dBattle&f &#ffd766Pass&f levels and rewards.'
+          - ''
+          - '&#ffaa00➥ &#ffb519Click &#ffc033to &#ffcc4dopen &#ffd766menu'
+        commands:
+          - sound= BLOCK_NOTE_BLOCK_PLING 1.0 1.5
+          - bwcosmetics menu
+          - cpc

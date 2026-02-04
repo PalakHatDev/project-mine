@@ -1,0 +1,313 @@
+npcs:
+  c21ebcc1-3608-403c-ab20-462bd7cdc409:
+    name: Squads
+    creator: bda819af-dfac-435f-b0e5-f7bc99542271
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: bwlobby
+      x: 495.5
+      y: 56.0
+      z: 532.5
+      yaw: -178.67159
+      pitch: 2.1290748
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: https://minesk.in/0e18583bd76e46b5a8400f43d7582e2d
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: bwmenu 4v4v4v4
+  bf319482-3536-4fbc-86e6-87dd22ce7367:
+    name: Doubles
+    creator: bda819af-dfac-435f-b0e5-f7bc99542271
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: bwlobby
+      x: 505.5
+      y: 56.0
+      z: 532.5
+      yaw: -178.88734
+      pitch: 0.8352808
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: https://minesk.in/f113e10c89c94306bdb6b3ad919665ea
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: bwmenu Doubles
+  51ffbba2-2e7d-41eb-86a6-e869a1777551:
+    name: Solo
+    creator: bda819af-dfac-435f-b0e5-f7bc99542271
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: bwlobby
+      x: 510.5
+      y: 56.0
+      z: 531.5
+      yaw: 178.84828
+      pitch: 5.14791
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: https://minesk.in/b2bde54aa48441c0ab8a6d4ed24ecbe9
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: bwmenu Solo
+  1148d8fa-0682-4046-8751-13aea82ef65b:
+    name: Triples
+    creator: bda819af-dfac-435f-b0e5-f7bc99542271
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: bwlobby
+      x: 500.5
+      y: 56.0
+      z: 533.5
+      yaw: -178.02473
+      pitch: 3.5306735
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: https://minesk.in/5e7098e790dd4963a006ac1889fdb60b
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: bwmenu 3v3v3v3
+  0d743d9f-d8c9-46a6-b958-f28c952675f4:
+    name: 4v4
+    creator: bda819af-dfac-435f-b0e5-f7bc99542271
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: bwlobby
+      x: 490.5
+      y: 56.0
+      z: 530.5
+      yaw: 178.84691
+      pitch: 1.5899298
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: https://minesk.in/1d95c023cc7b4b6c89be5619f57863b6
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: bwmenu 4v4
+  26f1880d-e4a9-4177-8282-18ceae1baae4:
+    name: Stats
+    creator: bda819af-dfac-435f-b0e5-f7bc99542271
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: bwlobby
+      x: 519.5
+      y: 56.0
+      z: 533.5
+      yaw: 142.62189
+      pitch: 0.9430428
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: true
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      mirrorSkin: true
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: cp stats-menu
+  5ee0f7e7-dc57-450b-be5a-32bdb06792c1:
+    name: Cosmetics
+    creator: bda819af-dfac-435f-b0e5-f7bc99542271
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: bwlobby
+      x: 481.5
+      y: 56.0
+      z: 533.5
+      yaw: -155.71309
+      pitch: 3.6384976
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      mirrorSkin: false
+      identifier: https://mineskin.org/af290507c2214b328c7032ddec3d6148
+      variant: AUTO
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: cosmetics
+      LEFT_CLICK:
+        '1':
+          action: player_command
+          value: cosmetics
+  757f1333-a0c2-431f-bacb-84ba577510b5:
+    name: Ranks
+    creator: bda819af-dfac-435f-b0e5-f7bc99542271
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: bwlobby
+      x: 481.5
+      y: 56.0
+      z: 526.5
+      yaw: -90.524765
+      pitch: 0.6483011
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: https://mineskin.org/ca16777c36694d97b67e06f8b44cc93b
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      RIGHT_CLICK:
+        '1':
+          action: player_command
+          value: cp ranks
+  a9d1d813-bcf0-431b-abce-3b94256cc1f5:
+    name: Rewards
+    creator: bda819af-dfac-435f-b0e5-f7bc99542271
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: bwlobby
+      x: 494.5
+      y: 60.0
+      z: 507.5
+      yaw: -138.24901
+      pitch: 0.005848363
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 100
+    skin:
+      identifier: https://www.minecraftskins.com/uploads/skins/2025/12/14/---poinsettia----23718539.png?v938
+      variant: SLIM
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: rewards
+  6166a51b-dc30-46f2-9622-cf88ae39d6f0:
+    name: ShopNPC
+    creator: bda819af-dfac-435f-b0e5-f7bc99542271
+    displayName: <empty>
+    type: PLAYER
+    location:
+      world: bwlobby
+      x: 481.5
+      y: 56.0
+      z: 518.5
+      yaw: -87.90626
+      pitch: 1.8742357
+    showInTab: false
+    spawnEntity: true
+    collidable: true
+    glowing: false
+    glowingColor: white
+    turnToPlayer: false
+    turnToPlayerDistance: -1
+    interactionCooldown: 0.0
+    scale: 1.0
+    visibility_distance: 2147483647
+    skin:
+      identifier: https://www.minecraftskins.com/uploads/skins/2024/01/07/villager-shop-keeper-22239649.png?v938
+      variant: AUTO
+      mirrorSkin: false
+    actions:
+      ANY_CLICK:
+        '1':
+          action: player_command
+          value: shop

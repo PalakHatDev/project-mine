@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.253.10.244
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1770086646393
+  login: 1770086593704
+money: '395.0'
+last-account-name: RealMasterSlayer
+logoutlocation:
+  world: 79b4ae4d-dbc4-4ba4-9779-4416fe3d7ca5
+  world-name: bwlobby
+  x: 510.45873510458
+  y: 60.0
+  z: 502.651992821345
+  yaw: -144.50778198242188
+  pitch: 14.077543258666992

@@ -1,0 +1,110 @@
+panels:
+  quickplay:
+    title: '&8Quickplay Menu'
+    rows: 5
+    perm: default
+    empty: GRAY_STAINED_GLASS_PANE
+    item:
+      '10':
+        material: LIME_BED
+        name: '&#00cc66🛏 Solo'
+        lore:
+          - '&8Single Player Mode'
+          - ''
+          - '&#00cc66Mode Info'
+          - '&fStand with &#00cc66courage&f against &#00cc66islands&f.'
+          - '&fCurrently &#00cc66%bw1058_group_count_Solo%&f players &#00cc66online&f.'
+          - ''
+          - ' &#00cc66➤ Click to join Solo'
+        commands:
+          - bwmenu Solo
+
+      '11':
+        material: LIGHT_BLUE_BED
+        name: '&#00ccff🛏 Doubles'
+        lore:
+          - '&8Two Player Teams'
+          - ''
+          - '&#00ccffMode Info'
+          - '&fSurvive with &#00ccffteammate&f on &#00ccffisland&f.'
+          - '&fCurrently &#00ccff%bw1058_group_count_Doubles%&f players &#00ccffonline&f.'
+          - ''
+          - ' &#00ccff➤ Click to join Doubles'
+        commands:
+          - bwmenu Doubles
+
+      '12':
+        material: ORANGE_BED
+        name: '&#ff9900🛏 Trios'
+        lore:
+          - '&83 Player Squads'
+          - ''
+          - '&#ff9900Mode Info'
+          - '&fShare &#ff9900resources&f control the &#ff9900mid&f.'
+          - '&fCurrently &#ff9900%bw1058_group_count_3v3v3v3%&f players &#ff9900online&f.'
+          - ''
+          - ' &#ff9900➤ Click to join Trios'
+        commands:
+          - bwmenu 3v3v3v3
+
+      '13':
+        material: PURPLE_BED
+        name: '&#b266ff🛏 Squads'
+        lore:
+          - '&84 Player Squads'
+          - ''
+          - '&#b266ffMode Info'
+          - '&fPush with &#b266fffriends&f claim &#b266ffislands&f.'
+          - '&fCurrently &#b266ff%bw1058_group_count_4v4v4v4%&f players &#b266ffonline&f.'
+          - ''
+          - ' &#b266ff➤ Click to join Squads'
+        commands:
+          - bwmenu 4v4v4v4
+
+      '14':
+        material: YELLOW_BED
+        name: '&#f1c40f🛏 4v4'
+        lore:
+          - '&84v4 Team Battle'
+          - ''
+          - '&#f1c40fMode Info'
+          - '&fClash using &#f1c40fteamwork&f gain &#f1c40fcontrol&f.'
+          - '&fCurrently &#f1c40f%bw1058_group_count_4v4%&f players &#f1c40fonline&f.'
+          - ''
+          - ' &#f1c40f➤ Click to join 4v4'
+        commands:
+          - bwmenu 4v4
+
+      '16':
+        material: COMPASS
+        name: '&#00e6e6🌀 Rejoin'
+        lore:
+          - '&8Quick Return Option'
+          - ''
+          - '&#00e6e6Mode Info'
+          - '&fInstantly &#00e6e6rejoin&f your last &#00e6e6game&f.'
+          - '&fContinue without &#00e6e6waiting&f in lobbies.'
+          - ''
+          - ' &#00e6e6➤ Click to rejoin now'
+        commands:
+          - rejoin
+
+
+      # Close item (bottom center)
+      '31':
+        material: BARRIER
+        name: '&#ff3333❌ Close'
+        lore:
+          - '&8Exit Menu'
+          - ''
+          - '&#ff3333Action Info'
+          - '&fUse this to &#ff3333exit&f the menu.'
+          - '&fCloses the menu &#ff3333instantly&f.'
+          - ''
+          - ' &#ff3333➤ Click to close menu'
+        commands:
+          - cpc
+
+
+    commands:
+      - quickplay

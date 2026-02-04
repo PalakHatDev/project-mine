@@ -1,0 +1,33 @@
+levels:
+
+  # What level and experience should players start with? This will
+  # also be treated as the minimum level/exp a player can get to.
+  starting:
+    level: 1
+    experience: 0
+
+  # Maximum level a player can achieve.
+  maximum:
+    level: 50
+
+  # {level} {playerEXP} {maxLevel} {minLevel} {minEXP}
+  experience:
+
+    # What general formula should each level's requirements follow?
+    # Can be a formula or just a number. Refer to internal placeholder
+    # mentioned above experience.
+    general-formula: '100 * {level}'
+
+    # Specific level requirements. Overrides general formula for
+    # specific levels. All levels without specific formulas/values
+    # will follow the general formula.
+    level:
+      # You can customize specific levels if needed
+      # For example, making early levels easier:
+      1: 50
+      2: 150
+      3: 300
+      4: 500
+      5: 750
+      # After level 5, it follows the general formula (100 * level)
+      # So level 6 = 600 exp, level 7 = 700 exp, etc.

@@ -1,0 +1,62 @@
+# BedWars1058-MapSelector v1.5.0 made by [itz_leoo].
+# Dependencies: [].
+# SoftDependencies: [BedWarsProxy, BedWars1058, PlaceholderAPI].
+# Join my discord for support: https://pixelstudios.dev/discord
+
+bda819af-dfac-435f-b0e5-f7bc99542271:
+  favorite-maps:
+    lemurs: false
+    knaul: false
+    fishnchips: false
+    thecave2: false
+    knaul2: true
+    lemurs2: true
+  per-map-times-joined:
+    thecave: 1
+    clozey: 3
+    newwheat: 1
+    brickhome: 1
+    hillground: 1
+    lemurs2: 1
+    techno2: 1
+    thecave2: 1
+    brickhome2: 1
+    grassy4v4: 2
+    castlesiege4v4: 2
+    space4v4: 1
+    mushroom4v4: 1
+    newwheat2: 1
+383cdfaa-b954-4f6d-aea4-66b1e9f4ebb9:
+  favorite-maps: []
+  per-map-times-joined:
+    thecave: 1
+a4dccb5b-dc2f-405b-acc4-ea629fda6c03:
+  favorite-maps: []
+  per-map-times-joined:
+    lemurs: 1
+    brickhome: 1
+68dc21d6-beb9-4692-99b4-6651debe0ee7:
+  favorite-maps: []
+  per-map-times-joined:
+    fishnchips: 1
+    thecave2: 1
+    carlin2: 1
+    hillground2: 1
+74d81837-db8f-4e0e-9f62-7db79fc6a591:
+  favorite-maps: []
+  per-map-times-joined:
+    fishnchips: 1
+    thecave2: 1
+    carlin2: 1
+b8029287-3618-4012-8795-d5f85c57436f:
+  favorite-maps: []
+  per-map-times-joined:
+    hillground2: 1
+253980be-f4e4-4c68-af7d-2887c7a658bc:
+  favorite-maps: []
+  per-map-times-joined:
+    hillground2: 1
+ac7bd8cb-3ec1-434b-b0a4-2c511b18602c:
+  favorite-maps: []
+  per-map-times-joined:
+    hillground2: 1

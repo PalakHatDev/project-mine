@@ -1,0 +1,20 @@
+# Bedwars1058-LeaveDelay Addon for Bedwars1058 by Zuyte!
+# Documentation: https://zuyte.netlify.app/docs/Welcome
+
+# Bedwars1058-LeaveDelay Addon for Bedwars1058 by Zuyte!
+# Documentation: https://zuyte.netlify.app/docs/Welcome
+item:
+  material: RED_BED
+  slot: 8
+  name: '&x&f&f&3&3&3&3🏠 Leave Waiting Lobby &7(&oRight Click&7)'
+  lore:
+  - '&8Exit Option'
+  - ''
+  - '&x&f&f&3&3&3&3Action Info'
+  - '&fLeave the &x&f&f&3&3&3&3waiting area&f instantly.'
+  - '&fHead back to the &x&f&f&3&3&3&3main lobby&f.'
+  - ''
+  - ' &x&f&f&3&3&3&3➤ Right-Click to return'
+
+settings:
+  delay: 3

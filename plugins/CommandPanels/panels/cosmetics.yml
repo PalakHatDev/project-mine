@@ -1,0 +1,340 @@
+# |------------------------------------------------------------------------
+# |                       CommandPanels Template File
+# |                          Official Panel v1.1
+# | https://www.spigotmc.org/resources/command-panels-custom-guis.67788/
+# |------------------------------------------------------------------------
+panels:
+  cosmetics:
+    perm: default
+    rows: 5
+    title: '&8Cosmetics Menu'
+    empty: BLACK_STAINED_GLASS_PANE
+    commands:
+      - cosmetics
+      - cosmeticmenu
+      - cosmeticsmenu
+      - colors
+    item:
+      # ==================================================
+      # DECORATION - Top Row (Gold/Yellow/Blue gradient)
+      # ==================================================
+      '0':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '1':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '2':
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '3':
+        material: CYAN_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '4':
+        material: LIME_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '5':
+        material: CYAN_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '6':
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '7':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '8':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # ==================================================
+      # DECORATION - Side Borders
+      # ==================================================
+      '9':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '17':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '18':
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '26':
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # ==================================================
+      # DECORATION - Bottom Row
+      # ==================================================
+      '36':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '37':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '38':
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '39':
+        material: CYAN_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '41':
+        material: CYAN_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '42':
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '43':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '44':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # ==================================================
+      # CENTER HEAD (Player's Skin)
+      # ==================================================
+      '13':
+        material: cps= self
+        stack: 1
+        name: '&#ffd700✨ %cp-player-name%''s Style'
+        lore:
+          - '&8Customize your appearance'
+          - ''
+          - '&#ffd700Style Options'
+          - '&fPersonalize your &#ffdd33look&f with &#ffdd33unique&f &#ffdd33effects&f.'
+          - '&fStand out in &#ffe666lobbies&f and &#ffe666arenas&f &#ffe666today&f.'
+          - ''
+          - '&#ffd700💡 &#ffdd33Unlock &#ffe666cosmetics &#ffef99through:'
+          - '&f  • &#00ff88Battle Pass &7(/battlepass)'
+          - '&f  • &#4da6ffShop Purchases &7(/shops)'
+          - ''
+          - '&#ffd700ℹ &#ffdd19Choose &#ffe333cosmetics &#ffe94dbelow'
+
+      # ==================================================
+      # CATEGORY 1: CHAT COLORS (Slot 29)
+      # Logic: Default = Locked | has0 = Unlocked
+      # ==================================================
+      '29':
+        material: GRAY_DYE
+        stack: 1
+        name: '&#808080💬 Chat Colors'
+        lore:
+          - '&8Locked cosmetic'
+          - ''
+          - '&#808080Unlock Requirements'
+          - '&fReach &#a0a0a0Level&f &#a0a0a01&f to &#a0a0a0unlock&f &#a0a0a0this&f.'
+          - '&fPlay more to &#b8b8b8gain&f &#b8b8b8experience&f &#b8b8b8points&f.'
+          - ''
+          - '&#808080🔒 &#8c8c8cLocked &#999999until &#a6a6a6Level &#b3b3b31'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Cosmetics]
+          - "msg= &r"
+          - msg= &7You need to reach Level 1 to unlock Chat Colors!
+          - cpc
+
+        # LOGIC SECTION: If player has permission, show this instead
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: chatcolor.unlocked
+          material: NAME_TAG
+          stack: 1
+          name: '&#ffdd33💬 Chat Colors'
+          lore:
+            - '&8Change message colors'
+            - ''
+            - '&#ffdd33Color Options'
+            - '&fCustomize your &#ffe466chat&f &#ffe466messages&f with &#ffe466colors&f.'
+            - '&fAdd style with &#ffeb99bold&f, &#ffeb99italic&f & &#ffeb99underline&f.'
+            - ''
+            - '&#ffdd33• 💬 &f16+ Colors Available'
+            - '&#ffdd33• ✨ &fStyle Formatting Included'
+            - ''
+            - '&#ffdd33➥ &#ffe14dClick &#ffe666to &#ffea80open &#ffef99menu'
+          commands:
+            - sound= UI_CARTOGRAPHY_TABLE_TAKE_RESULT 1.0 1.0
+            - chatcolor gui
+            - cpc
+
+      # ==================================================
+      # CATEGORY 2: PLAYER GLOW (Slot 31)
+      # Logic: Default = Locked | has0 = Unlocked
+      # ==================================================
+      '31':
+        material: GRAY_DYE
+        stack: 1
+        name: '&#808080✨ Player Glow'
+        lore:
+          - '&8Locked cosmetic'
+          - ''
+          - '&#808080Unlock Requirements'
+          - '&fReach &#a0a0a0Level&f &#a0a0a01&f to &#a0a0a0unlock&f &#a0a0a0this&f.'
+          - '&fPlay more to &#b8b8b8gain&f &#b8b8b8experience&f &#b8b8b8points&f.'
+          - ''
+          - '&#808080🔒 &#8c8c8cLocked &#999999until &#a6a6a6Level &#b3b3b31'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Cosmetics]
+          - "msg= &r"
+          - msg= &7You need to reach Level 1 to unlock Player Glow!
+          - cpc
+
+        # LOGIC SECTION
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: glows.unlocked
+          material: SPECTRAL_ARROW
+          stack: 1
+          name: '&#00ff88✨ Player Glow'
+          lore:
+            - '&8Shine with outlines'
+            - ''
+            - '&#00ff88Glow Effects'
+            - '&fMake yourself &#33ff99shine&f with &#33ff99colorful&f &#33ff99outlines&f.'
+            - '&fBe visible from &#66ffaafar&f &#66ffaaaway&f &#66ffaainstantly&f.'
+            - ''
+            - '&#00ff88• ✨ &f12 Colors Available'
+            - '&#00ff88• 🌟 &fVisible Through Walls'
+            - ''
+            - '&#00ff88➥ &#19ff91Click &#33ff99to &#4dffa2equip &#66ffaaglow'
+          commands:
+            - sound= ITEM_ARMOR_EQUIP_DIAMOND 1.0 1.0
+            - glow
+            - cpc
+
+      # ==================================================
+      # CATEGORY 3: BEDWARS IN-GAME COSMETICS (Slot 33)
+      # Logic: Default = Locked | has0 = Unlocked
+      # ==================================================
+      '33':
+        material: GRAY_DYE
+        stack: 1
+        name: '&#808080🛏 Bedwars In-game Cosmetics'
+        lore:
+          - '&8Locked cosmetic'
+          - ''
+          - '&#808080Unlock Requirements'
+          - '&fReach &#a0a0a0Level&f &#a0a0a05&f to &#a0a0a0unlock&f &#a0a0a0this&f.'
+          - '&fPlay more to &#b8b8b8gain&f &#b8b8b8experience&f &#b8b8b8points&f.'
+          - ''
+          - '&#808080🔒 &#8c8c8cLocked &#999999until &#a6a6a6Level &#b3b3b35'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Cosmetics]
+          - "msg= &r"
+          - msg= &7You need to reach Level 5 to unlock Bedwars In-game Cosmetics!
+          - cpc
+
+        # LOGIC SECTION
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: bwcosmetics.unlocked
+          material: RED_BED
+          stack: 1
+          name: '&#ffaa00🛏 Bedwars In-game Cosmetics'
+          lore:
+            - '&8Customize your Bedwars experience'
+            - ''
+            - '&#ffaa00Game Customization'
+            - '&fPersonalize your &#ffbb33Bedwars&f &#ffbb33matches&f with &#ffbb33unique&f &#ffbb33cosmetics&f.'
+            - '&fShowcase your style &#ffcc66during&f &#ffcc66victories&f and &#ffcc66eliminations&f.'
+            - ''
+            - '&#ffaa00Available Cosmetics:'
+            - '&f  • &#ffd700Shopkeeper Skins'
+            - '&f  • &#00ff88Projectile Trails'
+            - '&f  • &#4da6ffVictory Dances'
+            - '&f  • &#ff6666Final Kill Effects'
+            - '&f  • &#ffdd33Bed Destroy Effects'
+            - '&f  • &#99ff99Wood Skins'
+            - '&f  • &#ff88ffKill Messages'
+            - ''
+            - '&#ffaa00➥ &#ffb519Click &#ffc033to &#ffcc4dbrowse &#ffd766cosmetics'
+          commands:
+            - sound= BLOCK_NOTE_BLOCK_PLING 1.0 1.5
+            - bwcosmetics menu
+            - cpc
+        material: GRAY_DYE
+        stack: 1
+        name: '&#808080🛏 Bedwars In-game Cosmetics'
+        lore:
+          - '&8Locked cosmetic'
+          - ''
+          - '&#808080Unlock Requirements'
+          - '&fReach &#a0a0a0Level&f &#a0a0a05&f to &#a0a0a0unlock&f &#a0a0a0this&f.'
+          - '&fPlay more to &#b8b8b8gain&f &#b8b8b8experience&f &#b8b8b8points&f.'
+          - ''
+          - '&#808080🔒 &#8c8c8cLocked &#999999until &#a6a6a6Level &#b3b3b35'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Cosmetics]
+          - "msg= &r"
+          - msg= &7You need to reach Level 5 to unlock Bedwars In-game Cosmetics!
+          - cpc
+
+        # LOGIC SECTION
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: bwcosmetics.unlocked
+          material: RED_BED
+          stack: 1
+          name: '&#ffaa00🛏 Bedwars In-game Cosmetics'
+          lore:
+            - '&8Customize your Bedwars experience'
+            - ''
+            - '&#ffaa00Game Customization'
+            - '&fPersonalize your &#ffbb33Bedwars&f &#ffbb33matches&f with &#ffbb33unique&f &#ffbb33cosmetics&f.'
+            - '&fShowcase your style &#ffcc66during&f &#ffcc66victories&f and &#ffcc66eliminations&f.'
+            - ''
+            - '&#ffaa00Available Cosmetics:'
+            - '&f  • &#ffd700Shopkeeper Skins'
+            - '&f  • &#00ff88Projectile Trails'
+            - '&f  • &#4da6ffVictory Dances'
+            - '&f  • &#ff6666Final Kill Effects'
+            - '&f  • &#ffdd33Bed Destroy Effects'
+            - '&f  • &#99ff99Wood Skins'
+            - '&f  • &#ff88ffKill Messages'
+            - ''
+            - '&#ffaa00➥ &#ffb519Click &#ffc033to &#ffcc4dbrowse &#ffd766cosmetics'
+          commands:
+            - sound= BLOCK_NOTE_BLOCK_PLING 1.0 1.5
+            - bwcosmetics menu
+            - cpc
+
+      # ==================================================
+      # CLOSE BUTTON (Slot 40)
+      # ==================================================
+      '40':
+        material: BARRIER
+        stack: 1
+        name: '&#ff3333❌ Close Menu'
+        lore:
+          - '&8Return to game'
+          - ''
+          - '&#ff3333Menu Control'
+          - '&fClick to &#ff6666close&f &#ff6666this&f &#ff6666menu&f.'
+          - ''
+          - '&#ff3333➥ &#ff4d4dClick &#ff6666to &#ff8080close &#ff9999menu'
+        commands:
+          - sound= BLOCK_CHEST_CLOSE 1.0 1.0
+          - cpc

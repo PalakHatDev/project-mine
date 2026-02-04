@@ -1,0 +1,848 @@
+panels:
+  # ==================================================
+  # GRADIENT COLORS SHOP
+  # ==================================================
+  shop_chatcolors_gradients:
+    perm: default
+    rows: 6
+    title: '&8Gradient Colors'
+    empty: BLACK_STAINED_GLASS_PANE
+    item:
+      # DECORATION - Top Row
+      '0':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '1':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '2':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '3':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '4':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '5':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '6':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '7':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '8':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # DECORATION - Bottom Row
+      '45':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '46':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '47':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '48':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '50':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '51':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '52':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '53':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # BACK BUTTON
+      '49':
+        material: ARROW
+        stack: 1
+        name: '&#4da6ff← Back to Colors'
+        lore:
+          - '&8Return to categories'
+          - ''
+          - '&#4da6ffNavigation'
+          - '&fGo back to &#5eb0ffchat&f &#6fbaffcolors&f category menu.'
+          - '&fBrowse &#5eb0ffother&f &#6fbaffcolor&f categories available.'
+          - ''
+          - '&#4da6ff➥ &#5eb0ffClick &#6fbaffto &#80c4ffgo &#91ceffback'
+        commands:
+          - sound= UI_BUTTON_CLICK 1.0 1.0
+          - cp shop_chatcolors
+
+      # ==================== ROW 2: RAINBOW GRADIENTS ====================
+
+      # BLUE RAINBOW - 4500
+      '11':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Blue Rainbow'
+        lore:
+          - '&8Epic gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_4500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &64500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &64500 &7coins! You need &6$%math_4500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.blue-rainbow'
+          material: PRISMARINE_SHARD
+          stack: 1
+          name: '&#00ff88✓ Blue Rainbow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this blue rainbow gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '4499'
+          material: LAPIS_LAZULI
+          stack: 1
+          name: '&#0055ff🌈 Blue Rainbow'
+          lore:
+            - '&8Epic gradient'
+            - ''
+            - '&#0055ffGradient Preview'
+            - '&fStunning blue &#1166ffspectrum&f &#2277ffgradient&f text effect.'
+            - '&fShimmer with &#3388ffsapphire&f &#4499fftones&f and ocean hues.'
+            - ''
+            - '&#ffd700💰 Price: &64500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#0055ff➥ &#1166ffClick &#2277ffto &#3388ffpurchase &#4499ffgradient'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 4500
+            - console= lp user %cp-player-name% permission set chatcolor.custom.blue-rainbow
+            - msg= &a&l[Shop] &7Purchased &9Blue Rainbow Gradient&7! -4500 coins
+            - cpc
+
+      # BRIGHT RAINBOW - 5500
+      '12':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Bright Rainbow'
+        lore:
+          - '&8Legendary gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_5500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &65500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &65500 &7coins! You need &6$%math_5500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.bright-rainbow'
+          material: PRISMARINE_CRYSTALS
+          stack: 1
+          name: '&#00ff88✓ Bright Rainbow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this bright rainbow gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '5499'
+          material: GLOWSTONE_DUST
+          stack: 1
+          name: '&#ff0000B&#ff7700r&#ffff00i&#00ff00g&#0000ffh&#9900fft &#ff00ff🌈'
+          lore:
+            - '&8Legendary gradient'
+            - ''
+            - '&#ff0000G&#ff7700r&#ffff00a&#00ff00d&#0000ffi&#9900ffe&#ff00ffn&#ff00fft &#ff00ffP&#ff00ffr&#ff00ffe&#ff00ffv&#ff00ffi&#ff00ffe&#ff00ffw'
+            - '&fVibrant full &#ff7700rainbow&f &#ffff00spectrum&f with maximum brightness.'
+            - '&fDazzle everyone with &#00ff00colorful&f &#0000ffmesmerizing&f &#9900fftext&f effects.'
+            - ''
+            - '&#ffd700💰 Price: &65500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ff0000➥ &#ff7700C&#ffff00l&#00ff00i&#0000ffc&#9900ffk &#ff00fft&#ff00ffo &#ff00ffp&#ff00ffu&#ff00ffr&#ff00ffc&#ff00ffh&#ff00ffa&#ff00ffs&#ff00ffe'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 5500
+            - console= lp user %cp-player-name% permission set chatcolor.custom.bright-rainbow
+            - msg= &a&l[Shop] &7Purchased Bright Rainbow Gradient! -5500 coins
+            - cpc
+
+      # PASTEL RAINBOW - 6500
+      '13':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Pastel Rainbow'
+        lore:
+          - '&8Legendary gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_6500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &66500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &66500 &7coins! You need &6$%math_6500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.pastel-rainbow'
+          material: PINK_PETALS
+          stack: 1
+          name: '&#00ff88✓ Pastel Rainbow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this pastel rainbow gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '6499'
+          material: GLOW_BERRIES
+          stack: 1
+          name: '&#ffccccP&#ffd9b3a&#ffe699s&#fff380t&#ffff66e&#e6ff80l &#ccff99🌈'
+          lore:
+            - '&8Legendary gradient'
+            - ''
+            - '&#ffccccGradient Preview'
+            - '&fSoft delicate &#ffd9b3pastel&f &#ffe699rainbow&f gradient text.'
+            - '&fGentle colors with &#fff380dreamy&f &#ffff66aesthetic&f messaging style.'
+            - ''
+            - '&#ffd700💰 Price: &66500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ffcccc➥ &#ffd9b3Click &#ffe699to &#fff380purchase &#ffff66gradient'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 6500
+            - console= lp user %cp-player-name% permission set chatcolor.custom.pastel-rainbow
+            - msg= &a&l[Shop] &7Purchased Pastel Rainbow Gradient! -6500 coins
+            - cpc
+
+      # VIBRANT RAINBOW - 7000
+      '14':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Vibrant Rainbow'
+        lore:
+          - '&8Mythic gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_7000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &67000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &67000 &7coins! You need &6$%math_7000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.vibrant-rainbow-gradient'
+          material: BEACON
+          stack: 1
+          name: '&#00ff88✓ Vibrant Rainbow'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this vibrant rainbow gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '6999'
+          material: NETHER_STAR
+          stack: 1
+          name: '&#ff0000V&#ff7700i&#ffff00b&#00ff00r&#0000ffa&#9900ffn&#ff00fft 🌈'
+          lore:
+            - '&8Mythic gradient'
+            - ''
+            - '&#ff0000G&#ff7700r&#ffff00a&#00ff00d&#0000ffi&#9900ffe&#ff00ffn&#ff00fft &#ff00ffP&#ff00ffr&#ff00ffe&#ff00ffv&#ff00ffi&#ff00ffe&#ff00ffw'
+            - '&fIntense electric &#ff7700vibrant&f &#ffff00rainbow&f with maximum saturation.'
+            - '&fUltimate colorful &#00ff00bold&f &#0000ffspectrum&f &#9900fffull&f rainbow effect.'
+            - ''
+            - '&#ffd700💰 Price: &67000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ff0000➥ &#ff7700C&#ffff00l&#00ff00i&#0000ffc&#9900ffk &#ff00fft&#ff00ffo &#ff00ffp&#ff00ffu&#ff00ffr&#ff00ffc&#ff00ffh&#ff00ffa&#ff00ffs&#ff00ffe'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 7000
+            - console= lp user %cp-player-name% permission set chatcolor.custom.vibrant-rainbow-gradient
+            - msg= &a&l[Shop] &7Purchased Vibrant Rainbow Gradient! -7000 coins
+            - cpc
+
+      # PASTEL RAINBOW GRADIENT - 6800
+      '15':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Pastel Rainbow Gradient'
+        lore:
+          - '&8Mythic gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_6800-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &66800 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &66800 &7coins! You need &6$%math_6800-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.pastel-rainbow-gradient'
+          material: GLOW_BERRIES
+          stack: 1
+          name: '&#00ff88✓ Pastel Rainbow Gradient'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this pastel rainbow gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '6799'
+          material: PINK_PETALS
+          stack: 1
+          name: '&#ffaaccP&#ffccaaa&#ffeeb3s&#ffff99t&#e6ff99e&#ccffa9l &#b3ffcc🌈'
+          lore:
+            - '&8Mythic gradient'
+            - ''
+            - '&#ffaaccGradient Preview'
+            - '&fEnhanced smooth &#ffccaapastel&f &#ffeeb3rainbow&f with refined colors.'
+            - '&fUltimate gentle &#ffff99spectrum&f with &#e6ff99dreamy&f aesthetic styling.'
+            - ''
+            - '&#ffd700💰 Price: &66800 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ffaacc➥ &#ffccaaClick &#ffeeb3to &#ffff99purchase &#e6ff99gradient'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 6800
+            - console= lp user %cp-player-name% permission set chatcolor.custom.pastel-rainbow-gradient
+            - msg= &a&l[Shop] &7Purchased Pastel Rainbow Gradient! -6800 coins
+            - cpc
+
+      # ==================== ROW 3: NATURE/ELEMENT GRADIENTS ====================
+
+      # SUNSET - 6000
+      '20':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Sunset Gradient'
+        lore:
+          - '&8Legendary gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_6000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &66000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &66000 &7coins! You need &6$%math_6000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.sunset'
+          material: BLAZE_POWDER
+          stack: 1
+          name: '&#00ff88✓ Sunset Gradient'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this sunset gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '5999'
+          material: ORANGE_DYE
+          stack: 1
+          name: '&#ff4400🌅 Sunset Gradient'
+          lore:
+            - '&8Legendary gradient'
+            - ''
+            - '&#ff4400Gradient Preview'
+            - '&fWarm beautiful &#ff6622sunset&f &#ff8844colors&f gradient text.'
+            - '&fCapture the &#ffaa66horizon&f with &#ffcc88orange&f amber hues.'
+            - ''
+            - '&#ffd700💰 Price: &66000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ff4400➥ &#ff6622Click &#ff8844to &#ffaa66purchase &#ffcc88gradient'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 6000
+            - console= lp user %cp-player-name% permission set chatcolor.custom.sunset
+            - msg= &a&l[Shop] &7Purchased Sunset Gradient! -6000 coins
+            - cpc
+
+      # ICE - 5000
+      '21':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Ice Gradient'
+        lore:
+          - '&8Legendary gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_5000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &65000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &65000 &7coins! You need &6$%math_5000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.ice'
+          material: ICE
+          stack: 1
+          name: '&#00ff88✓ Ice Gradient'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this ice gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '4999'
+          material: PACKED_ICE
+          stack: 1
+          name: '&#99ddff❄ Ice Gradient'
+          lore:
+            - '&8Legendary gradient'
+            - ''
+            - '&#99ddffGradient Preview'
+            - '&fCool frosty &#aaddffice&f &#bbeeffblue&f gradient text effect.'
+            - '&fChannel winter &#cceefffrost&f with &#ddeeffglacier&f cyan styling.'
+            - ''
+            - '&#ffd700💰 Price: &65000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#99ddff➥ &#aaddffClick &#bbeeffto &#cceeffpurchase &#ddeeffgradient'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 5000
+            - console= lp user %cp-player-name% permission set chatcolor.custom.ice
+            - msg= &a&l[Shop] &7Purchased Ice Gradient! -5000 coins
+            - cpc
+
+      # HOT - 3000
+      '22':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Hot Gradient'
+        lore:
+          - '&8Epic gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_3000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &63000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &63000 &7coins! You need &6$%math_3000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.hot'
+          material: MAGMA_CREAM
+          stack: 1
+          name: '&#00ff88✓ Hot Gradient'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this hot gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '2999'
+          material: FIRE_CHARGE
+          stack: 1
+          name: '&#ff2200🔥 Hot Gradient'
+          lore:
+            - '&8Epic gradient'
+            - ''
+            - '&#ff2200Gradient Preview'
+            - '&fFiery blazing &#ff4422red&f &#ff6644orange&f gradient text.'
+            - '&fBurn bright with &#ff8866intense&f &#ffaa88flame&f colored messages.'
+            - ''
+            - '&#ffd700💰 Price: &63000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ff2200➥ &#ff4422Click &#ff6644to &#ff8866purchase &#ffaa88gradient'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 3000
+            - console= lp user %cp-player-name% permission set chatcolor.custom.hot
+            - msg= &a&l[Shop] &7Purchased Hot Gradient! -3000 coins
+            - cpc
+
+      # EARTH - 3500
+      '23':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Earth Gradient'
+        lore:
+          - '&8Epic gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_3500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &63500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &63500 &7coins! You need &6$%math_3500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.earth'
+          material: ROOTED_DIRT
+          stack: 1
+          name: '&#00ff88✓ Earth Gradient'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this earth gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '3499'
+          material: MOSS_BLOCK
+          stack: 1
+          name: '&#664422🌍 Earth Gradient'
+          lore:
+            - '&8Epic gradient'
+            - ''
+            - '&#664422Gradient Preview'
+            - '&fNatural earthy &#775533brown&f &#886644green&f gradient text.'
+            - '&fGrounded tones with &#997755forest&f &#aa8866soil&f natural styling.'
+            - ''
+            - '&#ffd700💰 Price: &63500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#664422➥ &#775533Click &#886644to &#997755purchase &#aa8866gradient'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 3500
+            - console= lp user %cp-player-name% permission set chatcolor.custom.earth
+            - msg= &a&l[Shop] &7Purchased Earth Gradient! -3500 coins
+            - cpc
+
+      # ==================== ROW 4: SPECIAL GRADIENTS ====================
+
+      # MAGIC - 7500
+      '29':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Magic Gradient'
+        lore:
+          - '&8Mythic gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_7500-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &67500 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &67500 &7coins! You need &6$%math_7500-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.magic'
+          material: ENCHANTED_BOOK
+          stack: 1
+          name: '&#00ff88✓ Magic Gradient'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this magic gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '7499'
+          material: NETHER_STAR
+          stack: 1
+          name: '&#8800ff✨ Magic Gradient'
+          lore:
+            - '&8Mythic gradient'
+            - ''
+            - '&#8800ffGradient Preview'
+            - '&fMystical enchanted &#9922ffpurple&f &#aa44ffviolet&f gradient text.'
+            - '&fWeave spells with &#bb66ffarcane&f &#cc88ffmystical&f magical styling.'
+            - ''
+            - '&#ffd700💰 Price: &67500 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#8800ff➥ &#9922ffClick &#aa44ffto &#bb66ffpurchase &#cc88ffgradient'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 7500
+            - console= lp user %cp-player-name% permission set chatcolor.custom.magic
+            - msg= &a&l[Shop] &7Purchased Magic Gradient! -7500 coins
+            - cpc
+
+      # CHERRY BLOSSOM - 4000
+      '30':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Cherry Blossom'
+        lore:
+          - '&8Epic gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_4000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &64000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &64000 &7coins! You need &6$%math_4000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.cherry-blossom'
+          material: PINK_PETALS
+          stack: 1
+          name: '&#00ff88✓ Cherry Blossom'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this cherry blossom gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '3999'
+          material: CHERRY_SAPLING
+          stack: 1
+          name: '&#ff99cc🌸 Cherry Blossom'
+          lore:
+            - '&8Epic gradient'
+            - ''
+            - '&#ff99ccGradient Preview'
+            - '&fDelicate beautiful &#ffaaddcherry&f &#ffbbddpink&f gradient text.'
+            - '&fBlossom with &#ffcceespringtime&f &#ffddeepetal&f soft styling.'
+            - ''
+            - '&#ffd700💰 Price: &64000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#ff99cc➥ &#ffaaddClick &#ffbbddto &#ffcceepurchase &#ffddeegradient'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 4000
+            - console= lp user %cp-player-name% permission set chatcolor.custom.cherry-blossom
+            - msg= &a&l[Shop] &7Purchased Cherry Blossom Gradient! -4000 coins
+            - cpc
+
+      # ROSE - 4000
+      '31':
+        material: BARRIER
+        stack: 1
+        name: '&#ff6b6b❌ Rose Gradient'
+        lore:
+          - '&8Epic gradient'
+          - ''
+          - '&#ff6b6bInsufficient Funds'
+          - '&fYou need &#ff8080$%math_4000-{vault_eco_balance}%&f &#ff9999more&f coins to purchase.'
+          - '&fEarn coins through &#ffb3b3games&f, &#ffccccrewards&f, and passes.'
+          - ''
+          - '&#ffd700💰 Your Balance: &6%vault_eco_balance_formatted% coins'
+          - '&#ff6b6b💵 Required: &64000 coins'
+          - ''
+          - '&#ff6b6bℹ &#ff8080Play &#ff9999more &#ffb3b3games &#ffccccto &#ffe6e6earn'
+        commands:
+          - sound= ENTITY_VILLAGER_NO 1.0 1.0
+          - msg= &c&l[Shop] &7Need &64000 &7coins! You need &6$%math_4000-{vault_eco_balance}% &7more!
+          - cpc
+        has0:
+          value0: '%cp-player-name% HASPERM'
+          compare0: 'chatcolor.custom.rose'
+          material: ROSE_BUSH
+          stack: 1
+          name: '&#00ff88✓ Rose Gradient'
+          lore:
+            - '&8Already owned'
+            - ''
+            - '&#00ff88Ownership Status'
+            - '&fYou already &#19ff91own&f this rose gradient.'
+            - '&fUse the &#4dffa2color&f command to &#66ffaaequip&f it.'
+            - ''
+            - '&#00ff88ℹ &#19ff91Already &#33ff99in &#4dffa2your &#66ffaacollection'
+          commands:
+            - sound= ENTITY_VILLAGER_NO 1.0 1.0
+            - msg= &e&l[Shop] &7Already owned!
+            - cpc
+        has1:
+          value0: '%vault_eco_balance% ISGREATER'
+          compare0: '3999'
+          material: POPPY
+          stack: 1
+          name: '&#cc0044🌹 Rose Gradient'
+          lore:
+            - '&8Epic gradient'
+            - ''
+            - '&#cc0044Gradient Preview'
+            - '&fRomantic deep &#dd2255rose&f &#ee4466red&f gradient text.'
+            - '&fExpress passion with &#ff6677crimson&f &#ff8888burgundy&f romantic styling.'
+            - ''
+            - '&#ffd700💰 Price: &64000 Coins'
+            - '&#00ff88✓ You can afford this!'
+            - ''
+            - '&#cc0044➥ &#dd2255Click &#ee4466to &#ff6677purchase &#ff8888gradient'
+          commands:
+            - sound= ENTITY_PLAYER_LEVELUP 1.0 1.0
+            - console= eco take %cp-player-name% 4000
+            - console= lp user %cp-player-name% permission set chatcolor.custom.rose
+            - msg= &a&l[Shop] &7Purchased Rose Gradient! -4000 coins
+            - cpc

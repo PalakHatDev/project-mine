@@ -1,0 +1,3 @@
+GOLDEN-GG:
+  TEXT-COLOR: '&6'
+  TEXT-AUTO-GG: '{Level}{Team Color} %vault_prefix%{Player}&f: &6gg'

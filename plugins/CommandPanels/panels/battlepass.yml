@@ -1,0 +1,809 @@
+# |------------------------------------------------------------------------
+# |                       CommandPanels Template File
+# |                          Official Panel v1.1
+# | https://www.spigotmc.org/resources/command-panels-custom-guis.67788/
+# |------------------------------------------------------------------------
+panels:
+  battlepass:
+    perm: default
+    rows: 6
+    title: '&8Bedwars Battle Pass &7• Level %clv_player_level%'
+    empty: BLACK_STAINED_GLASS_PANE
+    commands:
+      - battlepass
+      - bp
+      - pass
+    item:
+      # ==================================================
+      # DECORATION - Top Row (Gold/Yellow/Blue gradient)
+      # ==================================================
+      '0':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '1':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '2':
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '3':
+        material: CYAN_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '5':
+        material: CYAN_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '6':
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '7':
+        material: ORANGE_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+      '8':
+        material: YELLOW_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # ==================================================
+      # CENTER - PLAYER LEVEL (SLOT 4)
+      # ==================================================
+      '4':
+        material: NETHER_STAR
+        stack: 1
+        name: '&#ffd700⭐ Level %clv_player_level%'
+        lore:
+          - '&8Your current progression'
+          - ''
+          - '&#ffd700Progress Stats'
+          - '&fYou are &#ffdd33currently&f at &#ffdd33Level&f &#ffdd33%clv_player_level%&f &#ffdd33of&f &#ffdd33%clv_level_maximum%&f.'
+          - '&fKeep playing to &#ffe666unlock&f &#ffe666amazing&f &#ffe666cosmetic&f &#ffe666rewards&f.'
+          - ''
+          - '&#ffd700• 📊 &fLevel: &#ffdd33%clv_player_level%/%clv_level_maximum%'
+          - '&#ffd700• ✨ &fTotal XP: &#00ff88%clv_player_exp%'
+          - '&#ffd700• 🎯 &fNext Level: &#ffaa00%clv_player_exp_remaining% XP'
+          - ''
+          - '&#ffd700ℹ &#ffdd19Keep &#ffe333playing &#ffe94dto &#ffef66level'
+
+      # ==================================================
+      # INFO ITEMS - ROW 2
+      # ==================================================
+      '9':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      '10':
+        material: EXPERIENCE_BOTTLE
+        stack: 1
+        name: '&#00ff88📊 Progress Bar'
+        lore:
+          - '&8Experience to next level'
+          - ''
+          - '&#00ff88Your Progress'
+          - '&fYou have &#33ff99earned&f &#33ff99%clv_player_exp_percent%%&f of &#33ff99the&f &#33ff99XP&f &#33ff99needed&f.'
+          - '&fOnly &#66ffaa%clv_player_exp_remaining%&f &#66ffaaXP&f &#66ffaamore&f &#66ffaato&f &#66ffaalevel&f &#66ffaaup&f.'
+          - ''
+          - '%clv_player_exp_progress_bar%'
+          - ''
+          - '&#00ff88• 📈 &fProgress: &#66ffaa%clv_player_exp_percent%%'
+          - '&#00ff88• 🎯 &fRequired: &#ffdd33%clv_player_exp_required% XP'
+          - '&#00ff88• ⏳ &fRemaining: &#ffaa00%clv_player_exp_remaining% XP'
+          - ''
+          - '&#00ff88ℹ &#19ff91Almost &#33ff99there&f &#4dffa2keep &#66ffaagoing'
+
+      '11':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      '12':
+        material: GOLDEN_HELMET
+        stack: 1
+        name: '&#ffaa00🏆 Top Players'
+        lore:
+          - '&8Battle Pass leaderboard'
+          - ''
+          - '&#ffaa00Global Rankings'
+          - '&fSee who &#ffbb33has&f &#ffbb33leveled&f &#ffbb33up&f &#ffbb33the&f &#ffbb33most&f.'
+          - '&fCompete for the &#ffcc66top&f &#ffcc66spot&f &#ffcc66today&f.'
+          - ''
+          - '&#ffaa00• #1 &f%ajlb_lb_clv_player_level_1_alltime_name% &7• &bLvl %ajlb_lb_clv_player_level_1_alltime_value%'
+          - '&#ffaa00• #2 &f%ajlb_lb_clv_player_level_2_alltime_name% &7• &bLvl %ajlb_lb_clv_player_level_2_alltime_value%'
+          - '&#ffaa00• #3 &f%ajlb_lb_clv_player_level_3_alltime_name% &7• &bLvl %ajlb_lb_clv_player_level_3_alltime_value%'
+          - '&#ffbb33• #4 &f%ajlb_lb_clv_player_level_4_alltime_name% &7• &3Lvl %ajlb_lb_clv_player_level_4_alltime_value%'
+          - '&#ffbb33• #5 &f%ajlb_lb_clv_player_level_5_alltime_name% &7• &3Lvl %ajlb_lb_clv_player_level_5_alltime_value%'
+          - ''
+          - '&#ffaa00ℹ &#ffb519Climb &#ffc033the &#ffcc4dranks'
+        itemType:
+        - noAttributes #this will hide the attributes of the items.
+
+      '13':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      '14':
+        material: BOOK
+        stack: 1
+        name: '&#4da6ff📖 Rewards Info'
+        lore:
+          - '&8What you can unlock'
+          - ''
+          - '&#4da6ffReward Tiers'
+          - '&fUnlock cosmetics &#66b3ffas&f &#66b3ffyou&f &#66b3fflevel&f &#66b3ffup&f.'
+          - '&fCheck what rewards &#80c0ffawait&f &#80c0ffyou&f &#80c0ffbelow&f.'
+          - ''
+          - '&#4da6ff• 🎨 &#00ff88Lvl 1-10&f: Chat Colors & Glows'
+          - '&#4da6ff• ✨ &#66ccffLvl 11-20&f: More Colors & Coins'
+          - '&#4da6ff• 🌈 &#ffdd33Lvl 21-30&f: Text Styles & Coins'
+          - '&#4da6ff• 💎 &#3399ffLvl 31-40&f: Gradients & Coins'
+          - '&#4da6ff• 🔥 &#ffaa00Lvl 41-50&f: Legendary Items'
+          - ''
+          - '&#4da6ffℹ &#5eb0ffType &#6fbaff/cosmetics &#80c4ffto &#91ceffview'
+
+      '15':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      '16':
+        material: EMERALD
+        stack: 1
+        name: '&#ffd700💰 XP Earnings'
+        lore:
+          - '&8How to gain experience'
+          - ''
+          - '&#ffd700Earning Methods'
+          - '&fWin games to &#ffdd33earn&f &#ffdd33bonus&f &#ffdd33XP&f &#ffdd33rewards&f.'
+          - '&fHigher ranks get &#ffe666more&f &#ffe666XP&f &#ffe666per&f &#ffe666victory&f.'
+          - ''
+          - '&#ffd700• 🏆 &fWins (Default): &a+30 XP'
+          - '&#ffd700• 💎 &fWins (VIP): &6+50 XP'
+          - '&#ffd700• 💠 &fWins (MVP): &b+75 XP'
+          - '&#ffd700• 🛏 &fBed Destroyer: &a+10 XP'
+          - '&#ffd700• 👥 &fDestroyer Team: &e+2 XP'
+          - ''
+          - '&#ffd700ℹ &#ffdd19Play &#ffe333more &#ffe94dto &#ffef66level'
+
+      '17':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # ==================================================
+      # LEVEL TIERS - STARTING ROW 3
+      # ==================================================
+      '18':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      '19':
+        material: GRAY_DYE
+        stack: 5
+        name: '&#808080🔒 Level 1-5'
+        lore:
+          - '&8Locked tier'
+          - ''
+          - '&#808080Tier Rewards'
+          - '&fReach &#a0a0a0Level&f &#a0a0a01&f to &#a0a0a0unlock&f &#a0a0a0these&f &#a0a0a0items&f.'
+          - '&fStart your journey &#b8b8b8with&f &#b8b8b8basic&f &#b8b8b8cosmetics&f &#b8b8b8today&f.'
+          - ''
+          - '&#808080• 💬 &fGray Chat Color'
+          - '&#808080• ⚪ &fWhite Glow'
+          - '&#808080• 💰 &f500 Coins'
+          - ''
+          - '&#808080ℹ &#8c8c8cLevel &#999999up &#a6a6a6to &#b3b3b3unlock'
+        has0:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '0 AND'
+          value1: 'NOT %clv_player_level% ISGREATER'
+          compare1: '5'
+          material: YELLOW_DYE
+          stack: 5
+          name: '&#ffdd33◆ Level 1-5'
+          lore:
+            - '&8In progress'
+            - ''
+            - '&#ffdd33Tier Rewards'
+            - '&fYou are &#ffe466currently&f &#ffe466working&f &#ffe466on&f &#ffe466this&f &#ffe466tier&f.'
+            - '&fKeep playing to &#ffeb99unlock&f &#ffeb99all&f &#ffeb99these&f &#ffeb99items&f.'
+            - ''
+            - '&#ffdd33• 💬 &eGray Chat Color'
+            - '&#ffdd33• ⚪ &eWhite Glow'
+            - '&#ffdd33• 💰 &e500 Coins'
+            - ''
+            - '&#ffdd33ℹ &#ffe14dAlmost &#ffe666done &#ffea80keep &#ffef99going'
+        has1:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '5'
+          material: LIME_DYE
+          stack: 5
+          name: '&#00ff88✓ Level 1-5'
+          lore:
+            - '&8Completed'
+            - ''
+            - '&#00ff88Tier Rewards'
+            - '&fYou have &#33ff99successfully&f &#33ff99completed&f &#33ff99this&f &#33ff99tier&f.'
+            - '&fAll rewards are &#66ffaanow&f &#66ffaaunlocked&f &#66ffaafor&f &#66ffaause&f.'
+            - ''
+            - '&#00ff88• 💬 &a✓ Gray Chat Color'
+            - '&#00ff88• ⚪ &a✓ White Glow'
+            - '&#00ff88• 💰 &a✓ 500 Coins'
+            - ''
+            - '&#00ff88ℹ &#19ff91Tier &#33ff99complete &#4dffa2well &#66ffaadone'
+
+      '20':
+        material: GRAY_DYE
+        stack: 10
+        name: '&#808080🔒 Level 6-10'
+        lore:
+          - '&8Locked tier'
+          - ''
+          - '&#808080Tier Rewards'
+          - '&fReach &#a0a0a0Level&f &#a0a0a06&f to &#a0a0a0unlock&f &#a0a0a0these&f &#a0a0a0items&f.'
+          - '&fExpand your collection &#b8b8b8with&f &#b8b8b8more&f &#b8b8b8cosmetics&f &#b8b8b8here&f.'
+          - ''
+          - '&#808080• 💚 &fGreen Chat Color'
+          - '&#808080• ◯ &fGray Glow'
+          - '&#808080• 💙 &fAqua Chat Color'
+          - '&#808080• 💰 &f750 Coins'
+          - ''
+          - '&#808080ℹ &#8c8c8cLevel &#999999up &#a6a6a6to &#b3b3b3unlock'
+        has0:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '5 AND'
+          value1: 'NOT %clv_player_level% ISGREATER'
+          compare1: '10'
+          material: YELLOW_DYE
+          stack: 10
+          name: '&#ffdd33◆ Level 6-10'
+          lore:
+            - '&8In progress'
+            - ''
+            - '&#ffdd33Tier Rewards'
+            - '&fYou are &#ffe466currently&f &#ffe466working&f &#ffe466on&f &#ffe466this&f &#ffe466tier&f.'
+            - '&fKeep playing to &#ffeb99unlock&f &#ffeb99all&f &#ffeb99these&f &#ffeb99items&f.'
+            - ''
+            - '&#ffdd33• 💚 &eGreen Chat Color'
+            - '&#ffdd33• ◯ &eGray Glow'
+            - '&#ffdd33• 💙 &eAqua Chat Color'
+            - '&#ffdd33• 💰 &e750 Coins'
+            - ''
+            - '&#ffdd33ℹ &#ffe14dAlmost &#ffe666done &#ffea80keep &#ffef99going'
+        has1:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '10'
+          material: LIME_DYE
+          stack: 10
+          name: '&#00ff88✓ Level 6-10'
+          lore:
+            - '&8Completed'
+            - ''
+            - '&#00ff88Tier Rewards'
+            - '&fYou have &#33ff99successfully&f &#33ff99completed&f &#33ff99this&f &#33ff99tier&f.'
+            - '&fAll rewards are &#66ffaanow&f &#66ffaaunlocked&f &#66ffaafor&f &#66ffaause&f.'
+            - ''
+            - '&#00ff88• 💚 &a✓ Green Chat Color'
+            - '&#00ff88• ◯ &a✓ Gray Glow'
+            - '&#00ff88• 💙 &a✓ Aqua Chat Color'
+            - '&#00ff88• 💰 &a✓ 750 Coins'
+            - ''
+            - '&#00ff88ℹ &#19ff91Tier &#33ff99complete &#4dffa2well &#66ffaadone'
+
+      '21':
+        material: GRAY_DYE
+        stack: 15
+        name: '&#808080🔒 Level 11-15'
+        lore:
+          - '&8Locked tier'
+          - ''
+          - '&#808080Tier Rewards'
+          - '&fReach &#a0a0a0Level&f &#a0a0a011&f to &#a0a0a0unlock&f &#a0a0a0these&f &#a0a0a0items&f.'
+          - '&fContinue your progress &#b8b8b8with&f &#b8b8b8better&f &#b8b8b8cosmetics&f &#b8b8b8here&f.'
+          - ''
+          - '&#808080• 💚 &fGreen Glow'
+          - '&#808080• 💛 &fYellow Chat Color'
+          - '&#808080• 💰 &f1000 Coins'
+          - ''
+          - '&#808080ℹ &#8c8c8cLevel &#999999up &#a6a6a6to &#b3b3b3unlock'
+        has0:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '10 AND'
+          value1: 'NOT %clv_player_level% ISGREATER'
+          compare1: '15'
+          material: YELLOW_DYE
+          stack: 15
+          name: '&#ffdd33◆ Level 11-15'
+          lore:
+            - '&8In progress'
+            - ''
+            - '&#ffdd33Tier Rewards'
+            - '&fYou are &#ffe466currently&f &#ffe466working&f &#ffe466on&f &#ffe466this&f &#ffe466tier&f.'
+            - '&fKeep playing to &#ffeb99unlock&f &#ffeb99all&f &#ffeb99these&f &#ffeb99items&f.'
+            - ''
+            - '&#ffdd33• 💚 &eGreen Glow'
+            - '&#ffdd33• 💛 &eYellow Chat Color'
+            - '&#ffdd33• 💰 &e1000 Coins'
+            - ''
+            - '&#ffdd33ℹ &#ffe14dAlmost &#ffe666done &#ffea80keep &#ffef99going'
+        has1:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '15'
+          material: LIME_DYE
+          stack: 15
+          name: '&#00ff88✓ Level 11-15'
+          lore:
+            - '&8Completed'
+            - ''
+            - '&#00ff88Tier Rewards'
+            - '&fYou have &#33ff99successfully&f &#33ff99completed&f &#33ff99this&f &#33ff99tier&f.'
+            - '&fAll rewards are &#66ffaanow&f &#66ffaaunlocked&f &#66ffaafor&f &#66ffaause&f.'
+            - ''
+            - '&#00ff88• 💚 &a✓ Green Glow'
+            - '&#00ff88• 💛 &a✓ Yellow Chat Color'
+            - '&#00ff88• 💰 &a✓ 1000 Coins'
+            - ''
+            - '&#00ff88ℹ &#19ff91Tier &#33ff99complete &#4dffa2well &#66ffaadone'
+
+      '22':
+        material: GRAY_DYE
+        stack: 20
+        name: '&#808080🔒 Level 16-20'
+        lore:
+          - '&8Locked tier'
+          - ''
+          - '&#808080Tier Rewards'
+          - '&fReach &#a0a0a0Level&f &#a0a0a016&f to &#a0a0a0unlock&f &#a0a0a0these&f &#a0a0a0items&f.'
+          - '&fGain access to &#b8b8b8exclusive&f &#b8b8b8mid-tier&f &#b8b8b8cosmetics&f &#b8b8b8here&f.'
+          - ''
+          - '&#808080• 💙 &fAqua Glow'
+          - '&#808080• ❤ &fRed Chat Color'
+          - '&#808080• 🔴 &fRed Glow'
+          - '&#808080• 💰 &f1250 Coins'
+          - ''
+          - '&#808080ℹ &#8c8c8cLevel &#999999up &#a6a6a6to &#b3b3b3unlock'
+        has0:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '15 AND'
+          value1: 'NOT %clv_player_level% ISGREATER'
+          compare1: '20'
+          material: YELLOW_DYE
+          stack: 20
+          name: '&#ffdd33◆ Level 16-20'
+          lore:
+            - '&8In progress'
+            - ''
+            - '&#ffdd33Tier Rewards'
+            - '&fYou are &#ffe466currently&f &#ffe466working&f &#ffe466on&f &#ffe466this&f &#ffe466tier&f.'
+            - '&fKeep playing to &#ffeb99unlock&f &#ffeb99all&f &#ffeb99these&f &#ffeb99items&f.'
+            - ''
+            - '&#ffdd33• 💙 &eAqua Glow'
+            - '&#ffdd33• ❤ &eRed Chat Color'
+            - '&#ffdd33• 🔴 &eRed Glow'
+            - '&#ffdd33• 💰 &e1250 Coins'
+            - ''
+            - '&#ffdd33ℹ &#ffe14dAlmost &#ffe666done &#ffea80keep &#ffef99going'
+        has1:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '20'
+          material: LIME_DYE
+          stack: 20
+          name: '&#00ff88✓ Level 16-20'
+          lore:
+            - '&8Completed'
+            - ''
+            - '&#00ff88Tier Rewards'
+            - '&fYou have &#33ff99successfully&f &#33ff99completed&f &#33ff99this&f &#33ff99tier&f.'
+            - '&fAll rewards are &#66ffaanow&f &#66ffaaunlocked&f &#66ffaafor&f &#66ffaause&f.'
+            - ''
+            - '&#00ff88• 💙 &a✓ Aqua Glow'
+            - '&#00ff88• ❤ &a✓ Red Chat Color'
+            - '&#00ff88• 🔴 &a✓ Red Glow'
+            - '&#00ff88• 💰 &a✓ 1250 Coins'
+            - ''
+            - '&#00ff88ℹ &#19ff91Tier &#33ff99complete &#4dffa2well &#66ffaadone'
+
+      '23':
+        material: GRAY_DYE
+        stack: 25
+        name: '&#808080🔒 Level 21-25'
+        lore:
+          - '&8Locked tier'
+          - ''
+          - '&#808080Tier Rewards'
+          - '&fReach &#a0a0a0Level&f &#a0a0a021&f to &#a0a0a0unlock&f &#a0a0a0these&f &#a0a0a0items&f.'
+          - '&fUnlock premium cosmetics &#b8b8b8with&f &#b8b8b8advanced&f &#b8b8b8effects&f &#b8b8b8here&f.'
+          - ''
+          - '&#808080• 💛 &fGold Chat Color'
+          - '&#808080• 🟡 &fGold Glow'
+          - '&#808080• 💪 &fBold Text Style'
+          - '&#808080• 💰 &f1500 Coins'
+          - ''
+          - '&#808080ℹ &#8c8c8cLevel &#999999up &#a6a6a6to &#b3b3b3unlock'
+        has0:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '20 AND'
+          value1: 'NOT %clv_player_level% ISGREATER'
+          compare1: '25'
+          material: YELLOW_DYE
+          stack: 25
+          name: '&#ffdd33◆ Level 21-25'
+          lore:
+            - '&8In progress'
+            - ''
+            - '&#ffdd33Tier Rewards'
+            - '&fYou are &#ffe466currently&f &#ffe466working&f &#ffe466on&f &#ffe466this&f &#ffe466tier&f.'
+            - '&fKeep playing to &#ffeb99unlock&f &#ffeb99all&f &#ffeb99these&f &#ffeb99items&f.'
+            - ''
+            - '&#ffdd33• 💛 &eGold Chat Color'
+            - '&#ffdd33• 🟡 &eGold Glow'
+            - '&#ffdd33• 💪 &eBold Text Style'
+            - '&#ffdd33• 💰 &e1500 Coins'
+            - ''
+            - '&#ffdd33ℹ &#ffe14dAlmost &#ffe666done &#ffea80keep &#ffef99going'
+        has1:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '25'
+          material: LIME_DYE
+          stack: 25
+          name: '&#00ff88✓ Level 21-25'
+          lore:
+            - '&8Completed'
+            - ''
+            - '&#00ff88Tier Rewards'
+            - '&fYou have &#33ff99successfully&f &#33ff99completed&f &#33ff99this&f &#33ff99tier&f.'
+            - '&fAll rewards are &#66ffaanow&f &#66ffaaunlocked&f &#66ffaafor&f &#66ffaause&f.'
+            - ''
+            - '&#00ff88• 💛 &a✓ Gold Chat Color'
+            - '&#00ff88• 🟡 &a✓ Gold Glow'
+            - '&#00ff88• 💪 &a✓ Bold Text Style'
+            - '&#00ff88• 💰 &a✓ 1500 Coins'
+            - ''
+            - '&#00ff88ℹ &#19ff91Tier &#33ff99complete &#4dffa2well &#66ffaadone'
+
+      '24':
+        material: GRAY_DYE
+        stack: 30
+        name: '&#808080🔒 Level 26-30'
+        lore:
+          - '&8Locked tier'
+          - ''
+          - '&#808080Tier Rewards'
+          - '&fReach &#a0a0a0Level&f &#a0a0a026&f to &#a0a0a0unlock&f &#a0a0a0these&f &#a0a0a0items&f.'
+          - '&fAccess special colors &#b8b8b8and&f &#b8b8b8styles&f &#b8b8b8at&f &#b8b8b8this&f &#b8b8b8tier&f.'
+          - ''
+          - '&#808080• 💜 &fLight Purple Chat'
+          - '&#808080• 💗 &fPink Glow'
+          - '&#808080• 📝 &fItalic Text Style'
+          - '&#808080• 💰 &f1750 Coins'
+          - ''
+          - '&#808080ℹ &#8c8c8cLevel &#999999up &#a6a6a6to &#b3b3b3unlock'
+        has0:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '25 AND'
+          value1: 'NOT %clv_player_level% ISGREATER'
+          compare1: '30'
+          material: YELLOW_DYE
+          stack: 30
+          name: '&#ffdd33◆ Level 26-30'
+          lore:
+            - '&8In progress'
+            - ''
+            - '&#ffdd33Tier Rewards'
+            - '&fYou are &#ffe466currently&f &#ffe466working&f &#ffe466on&f &#ffe466this&f &#ffe466tier&f.'
+            - '&fKeep playing to &#ffeb99unlock&f &#ffeb99all&f &#ffeb99these&f &#ffeb99items&f.'
+            - ''
+            - '&#ffdd33• 💜 &eLight Purple Chat'
+            - '&#ffdd33• 💗 &ePink Glow'
+            - '&#ffdd33• 📝 &eItalic Text Style'
+            - '&#ffdd33• 💰 &e1750 Coins'
+            - ''
+            - '&#ffdd33ℹ &#ffe14dAlmost &#ffe666done &#ffea80keep &#ffef99going'
+        has1:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '30'
+          material: LIME_DYE
+          stack: 30
+          name: '&#00ff88✓ Level 26-30'
+          lore:
+            - '&8Completed'
+            - ''
+            - '&#00ff88Tier Rewards'
+            - '&fYou have &#33ff99successfully&f &#33ff99completed&f &#33ff99this&f &#33ff99tier&f.'
+            - '&fAll rewards are &#66ffaanow&f &#66ffaaunlocked&f &#66ffaafor&f &#66ffaause&f.'
+            - ''
+            - '&#00ff88• 💜 &a✓ Light Purple Chat'
+            - '&#00ff88• 💗 &a✓ Pink Glow'
+            - '&#00ff88• 📝 &a✓ Italic Text Style'
+            - '&#00ff88• 💰 &a✓ 1750 Coins'
+            - ''
+            - '&#00ff88ℹ &#19ff91Tier &#33ff99complete &#4dffa2well &#66ffaadone'
+
+      '25':
+        material: GRAY_DYE
+        stack: 35
+        name: '&#808080🔒 Level 31-35'
+        lore:
+          - '&8Locked tier'
+          - ''
+          - '&#808080Tier Rewards'
+          - '&fReach &#a0a0a0Level&f &#a0a0a031&f to &#a0a0a0unlock&f &#a0a0a0these&f &#a0a0a0items&f.'
+          - '&fUnlock gradient colors &#b8b8b8and&f &#b8b8b8advanced&f &#b8b8b8effects&f &#b8b8b8here&f.'
+          - ''
+          - '&#808080• ❄ &fIce Gradient'
+          - '&#808080• 🔴 &fDark Red Glow'
+          - '&#808080• 💰 &f2000 Coins'
+          - ''
+          - '&#808080ℹ &#8c8c8cLevel &#999999up &#a6a6a6to &#b3b3b3unlock'
+        has0:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '30 AND'
+          value1: 'NOT %clv_player_level% ISGREATER'
+          compare1: '35'
+          material: LIGHT_BLUE_DYE
+          stack: 35
+          name: '&#4da6ff◆ Level 31-35'
+          lore:
+            - '&8In progress'
+            - ''
+            - '&#4da6ffTier Rewards'
+            - '&fYou are &#66b3ffcurrently&f &#66b3ffworking&f &#66b3ffon&f &#66b3ffthis&f &#66b3fftier&f.'
+            - '&fKeep playing to &#80c0ffunlock&f &#80c0ffall&f &#80c0ffthese&f &#80c0ffitems&f.'
+            - ''
+            - '&#4da6ff• ❄ &bIce Gradient'
+            - '&#4da6ff• 🔴 &bDark Red Glow'
+            - '&#4da6ff• 💰 &b2000 Coins'
+            - ''
+            - '&#4da6ffℹ &#5eb0ffAlmost &#6fbaffdone &#80c4ffkeep &#91cegoing'
+        has1:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '35'
+          material: LIME_DYE
+          stack: 35
+          name: '&#00ff88✓ Level 31-35'
+          lore:
+            - '&8Completed'
+            - ''
+            - '&#00ff88Tier Rewards'
+            - '&fYou have &#33ff99successfully&f &#33ff99completed&f &#33ff99this&f &#33ff99tier&f.'
+            - '&fAll rewards are &#66ffaanow&f &#66ffaaunlocked&f &#66ffaafor&f &#66ffaause&f.'
+            - ''
+            - '&#00ff88• ❄ &a✓ Ice Gradient'
+            - '&#00ff88• 🔴 &a✓ Dark Red Glow'
+            - '&#00ff88• 💰 &a✓ 2000 Coins'
+            - ''
+            - '&#00ff88ℹ &#19ff91Tier &#33ff99complete &#4dffa2well &#66ffaadone'
+
+      '26':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      '27':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      '28':
+        material: GRAY_DYE
+        stack: 40
+        name: '&#808080🔒 Level 36-40'
+        lore:
+          - '&8Locked tier'
+          - ''
+          - '&#808080Tier Rewards'
+          - '&fReach &#a0a0a0Level&f &#a0a0a036&f to &#a0a0a0unlock&f &#a0a0a0these&f &#a0a0a0items&f.'
+          - '&fObtain epic gradients &#b8b8b8and&f &#b8b8b8glows&f &#b8b8b8at&f &#b8b8b8this&f &#b8b8b8tier&f.'
+          - ''
+          - '&#808080• 🌅 &fSunset Gradient'
+          - '&#808080• 💜 &fPurple Glow'
+          - '&#808080• __ &fUnderlined Text'
+          - '&#808080• ✨ &fMagic Gradient'
+          - '&#808080• 💰 &f1500 Coins'
+          - ''
+          - '&#808080ℹ &#8c8c8cLevel &#999999up &#a6a6a6to &#b3b3b3unlock'
+        has0:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '35 AND'
+          value1: 'NOT %clv_player_level% ISGREATER'
+          compare1: '40'
+          material: LIGHT_BLUE_DYE
+          stack: 40
+          name: '&#4da6ff◆ Level 36-40'
+          lore:
+            - '&8In progress'
+            - ''
+            - '&#4da6ffTier Rewards'
+            - '&fYou are &#66b3ffcurrently&f &#66b3ffworking&f &#66b3ffon&f &#66b3ffthis&f &#66b3fftier&f.'
+            - '&fKeep playing to &#80c0ffunlock&f &#80c0ffall&f &#80c0ffthese&f &#80c0ffitems&f.'
+            - ''
+            - '&#4da6ff• 🌅 &bSunset Gradient'
+            - '&#4da6ff• 💜 &bPurple Glow'
+            - '&#4da6ff• __ &bUnderlined Text'
+            - '&#4da6ff• ✨ &bMagic Gradient'
+            - '&#4da6ff• 💰 &b1500 Coins'
+            - ''
+            - '&#4da6ffℹ &#5eb0ffAlmost &#6fbaffdone &#80c4ffkeep &#91cegoing'
+        has1:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '40'
+          material: LIME_DYE
+          stack: 40
+          name: '&#00ff88✓ Level 36-40'
+          lore:
+            - '&8Completed'
+            - ''
+            - '&#00ff88Tier Rewards'
+            - '&fYou have &#33ff99successfully&f &#33ff99completed&f &#33ff99this&f &#33ff99tier&f.'
+            - '&fAll rewards are &#66ffaanow&f &#66ffaaunlocked&f &#66ffaafor&f &#66ffaause&f.'
+            - ''
+            - '&#00ff88• 🌅 &a✓ Sunset Gradient'
+            - '&#00ff88• 💜 &a✓ Purple Glow'
+            - '&#00ff88• __ &a✓ Underlined Text'
+            - '&#00ff88• ✨ &a✓ Magic Gradient'
+            - '&#00ff88• 💰 &a✓ 1500 Coins'
+            - ''
+            - '&#00ff88ℹ &#19ff91Tier &#33ff99complete &#4dffa2well &#66ffaadone'
+
+      '29':
+        material: GRAY_DYE
+        stack: 45
+        name: '&#808080🔒 Level 41-45'
+        lore:
+          - '&8Locked tier'
+          - ''
+          - '&#808080Tier Rewards'
+          - '&fReach &#a0a0a0Level&f &#a0a0a041&f to &#a0a0a0unlock&f &#a0a0a0these&f &#a0a0a0items&f.'
+          - '&fAccess legendary effects &#b8b8b8and&f &#b8b8b8rare&f &#b8b8b8cosmetics&f &#b8b8b8here&f.'
+          - ''
+          - '&#808080• 🌈 &fRainbow Glow'
+          - '&#808080• 🎨 &fSpecial Color Codes'
+          - '&#808080• 💰 &f1750 Coins'
+          - ''
+          - '&#808080ℹ &#8c8c8cLevel &#999999up &#a6a6a6to &#b3b3b3unlock'
+        has0:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '40 AND'
+          value1: 'NOT %clv_player_level% ISGREATER'
+          compare1: '45'
+          material: ORANGE_DYE
+          stack: 45
+          name: '&#ffaa00◆ Level 41-45'
+          lore:
+            - '&8In progress'
+            - ''
+            - '&#ffaa00Tier Rewards'
+            - '&fYou are &#ffbb33currently&f &#ffbb33working&f &#ffbb33on&f &#ffbb33this&f &#ffbb33tier&f.'
+            - '&fKeep playing to &#ffcc66unlock&f &#ffcc66all&f &#ffcc66these&f &#ffcc66items&f.'
+            - ''
+            - '&#ffaa00• 🌈 &6Rainbow Glow'
+            - '&#ffaa00• 🎨 &6Special Color Codes'
+            - '&#ffaa00• 💰 &61750 Coins'
+            - ''
+            - '&#ffaa00ℹ &#ffb519Almost &#ffc033done &#ffcc4dkeep &#ffd766going'
+        has1:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '45'
+          material: LIME_DYE
+          stack: 45
+          name: '&#00ff88✓ Level 41-45'
+          lore:
+            - '&8Completed'
+            - ''
+            - '&#00ff88Tier Rewards'
+            - '&fYou have &#33ff99successfully&f &#33ff99completed&f &#33ff99this&f &#33ff99tier&f.'
+            - '&fAll rewards are &#66ffaanow&f &#66ffaaunlocked&f &#66ffaafor&f &#66ffaause&f.'
+            - ''
+            - '&#00ff88• 🌈 &a✓ Rainbow Glow'
+            - '&#00ff88• 🎨 &a✓ Special Color Codes'
+            - '&#00ff88• 💰 &a✓ 1750 Coins'
+            - ''
+            - '&#00ff88ℹ &#19ff91Tier &#33ff99complete &#4dffa2well &#66ffaadone'
+
+      '30':
+        material: GRAY_DYE
+        stack: 50
+        name: '&#808080🔒 Level 46-50'
+        lore:
+          - '&8Locked tier'
+          - ''
+          - '&#808080Tier Rewards'
+          - '&fReach &#a0a0a0Level&f &#a0a0a046&f to &#a0a0a0unlock&f &#a0a0a0these&f &#a0a0a0items&f.'
+          - '&fComplete the battle &#b8b8b8pass&f with &#b8b8b8ultimate&f &#b8b8b8legendary&f &#b8b8b8rewards&f.'
+          - ''
+          - '&#808080• ⚡ &fFlashing Glow'
+          - '&#808080• ✨ &fMagic Text Effect'
+          - '&#808080• 🌈 &fRainbow Gradient'
+          - '&#808080• 💰 &f2000 Coins'
+          - ''
+          - '&#808080ℹ &#8c8c8cLevel &#999999up &#a6a6a6to &#b3b3b3unlock'
+        has0:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '45 AND'
+          value1: 'NOT %clv_player_level% ISGREATER'
+          compare1: '50'
+          material: ORANGE_DYE
+          stack: 50
+          name: '&#ffaa00◆ Level 46-50'
+          lore:
+            - '&8Final stretch'
+            - ''
+            - '&#ffaa00Tier Rewards'
+            - '&fYou are &#ffbb33almost&f &#ffbb33at&f &#ffbb33max&f &#ffbb33level&f &#ffbb33now&f.'
+            - '&fFinish strong to &#ffcc66unlock&f &#ffcc66the&f &#ffcc66best&f &#ffcc66cosmetics&f.'
+            - ''
+            - '&#ffaa00• ⚡ &6Flashing Glow'
+            - '&#ffaa00• ✨ &6Magic Text Effect'
+            - '&#ffaa00• 🌈 &6Rainbow Gradient'
+            - '&#ffaa00• 💰 &62000 Coins'
+            - ''
+            - '&#ffaa00ℹ &#ffb519Final &#ffc033push &#ffcc4dkeep &#ffd766going'
+        has1:
+          value0: '%clv_player_level% ISGREATER'
+          compare0: '49'
+          material: GOLD_INGOT
+          stack: 50
+          name: '&#ffd700★ LEVEL 50 ★'
+          lore:
+            - '&8Maximum level reached'
+            - ''
+            - '&#ffd700Legendary Status'
+            - '&fYou have &#ffdd33reached&f &#ffdd33the&f &#ffdd33maximum&f &#ffdd33level&f.'
+            - '&fAll legendary rewards &#ffe666are&f &#ffe666now&f &#ffe666unlocked&f &#ffe666forever&f.'
+            - ''
+            - '&#ffd700• ⚡ &e✓ Flashing Glow'
+            - '&#ffd700• ✨ &e✓ Magic Text Effect'
+            - '&#ffd700• 🌈 &e✓ Rainbow Gradient'
+            - '&#ffd700• 💰 &e✓ 2000 Coins'
+            - ''
+            - '&#ffd700ℹ &#ffdd19Congratulations &#ffe333legendary &#ffe94dplayer'
+
+      '31':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      '32':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      '33':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      '34':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      '35':
+        material: BLACK_STAINED_GLASS_PANE
+        stack: 1
+        name: ''
+
+      # ==================================================
+      # CLOSE BUTTON - SLOT 49
+      # ==================================================
+      '49':
+        material: BARRIER
+        stack: 1
+        name: '&#ff3333❌ Close Menu'
+        lore:
+          - '&8Return to game'
+          - ''
+          - '&#ff3333Menu Control'
+          - '&fClick to &#ff6666close&f &#ff6666this&f &#ff6666menu&f.'
+          - ''
+          - '&#ff3333➥ &#ff4d4dClick &#ff6666to &#ff8080close &#ff9999menu'
+        commands:
+          - sound= BLOCK_CHEST_CLOSE 1.0 1.0
+          - cpc

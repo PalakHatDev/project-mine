@@ -1,0 +1,36 @@
+# RankRewarder Configuration
+# 
+# This plugin rewards players based on their highest LuckPerms group weight.
+# Configure rewards for each rank below.
+
+# Default group to use if player has no matching group
+default-group: "default"
+
+# Group-specific rewards
+# {player} will be replaced with the player's name
+groups:
+  default:
+    commands:
+      - "clv addExp 30 {player}"
+      - "eco give {player} 100"
+      - "tellraw {player} {\"text\":\"Default Rank Bonus: +30 Battle Pass XP & 100 Coins!\",\"color\":\"yellow\"}"
+  
+  vip:
+    commands:
+      - "clv addExp 50 {player}"
+      - "eco give {player} 150"
+      - "tellraw {player} {\"text\":\"VIP Rank Bonus: +50 Battle Pass XP & 150 Coins!\",\"color\":\"aqua\"}"
+  
+  mvp:
+    commands:
+      - "clv addExp 70 {player}"
+      - "eco give {player} 200"
+      - "tellraw {player} {\"text\":\"MVP Rank Bonus: +70 Battle Pass XP & 200 Coins!\",\"color\":\"gold\"}"
+
+# Message settings
+messages:
+  reward-applied: "&aYour rank reward has been applied!"
+  player-offline: "&cPlayer {player} is not online!"
+  no-permission: "&cYou don't have permission to use this command!"
+  reload-success: "&aRankRewarder configuration reloaded successfully!"
+  invalid-usage: "&cUsage: /specialwin <player>"
