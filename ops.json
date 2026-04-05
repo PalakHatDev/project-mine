@@ -1,7 +1,19 @@
 [
   {
+    "uuid": "383cdfaa-b954-4f6d-aea4-66b1e9f4ebb9",
+    "name": "Nubbelium",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
     "uuid": "bda819af-dfac-435f-b0e5-f7bc99542271",
     "name": "GreenArrow99",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "68dc21d6-beb9-4692-99b4-6651debe0ee7",
+    "name": "AboundTV",
     "level": 4,
     "bypassesPlayerLimit": false
   }

@@ -9,7 +9,7 @@ map-selector:
   debug: false
   update-checker: true
   storage: SQLite
-  last-date: 26
+  last-date: 3
   messages:
     open:
       group-doesnt-exists: '&cThis group doesn''t exists'

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.53.214.189
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1770163244499
+  login: 1770159956984
+money: '1085.0'
+last-account-name: AboundTV
+logoutlocation:
+  world: 79b4ae4d-dbc4-4ba4-9779-4416fe3d7ca5
+  world-name: bwlobby
+  x: 513.2145661783657
+  y: 55.0
+  z: 513.3000000119209
+  yaw: 179.26914978027344
+  pitch: 13.989450454711914
+lastlocation:
+  world: 79b4ae4d-dbc4-4ba4-9779-4416fe3d7ca5
+  world-name: bwlobby
+  x: 525.8713041808841
+  y: 83.77693484479772
+  z: 579.5646292243893
+  yaw: 173.70262145996094
+  pitch: 52.48267364501953
