@@ -1,13 +1,3 @@
-======================================
-   BedWars 1.20.4 Setup
-   Modern Minigame Series
-======================================
-
-Thank you for purchasing my BedWars 1.20.4 setup,
-part of the Modern Minigame Series!
-
-This setup is designed to be modern, clean, and
-easy to customize while remaining performance-friendly.
 
 --------------------------------------
 BEFORE STARTING YOUR SERVER
@@ -99,25 +89,3 @@ Only the most important plugins are listed here:
 - CommandPanels → Menus & GUIs
 - TAB → Scoreboard & tablist
 - CyberLevels → Battle Pass system
-
---------------------------------------
-SUPPORT
---------------------------------------
-
-For support or if you face any issues,
-please join our Discord:
-https://discord.gg/5aysHK6fw6
-
-Please open a ticket for assistance.
-I do not entertain low-rated reviews for
-issues that can be easily fixed by
-contacting me first.
-
-I am always available and happy to help
-resolve any problems if you open a ticket
-instead of leaving a negative review.
-
-Thank you for your support and enjoy
-your BedWars setup!
-
---------------------------------------
